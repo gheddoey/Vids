@@ -85,11 +85,12 @@ export type Look = {
 	pants: string; shoes: string;
 	vest?: string; apron?: string; pocket?: string;
 	belly?: number; width?: number;
-	hat?: {kind: 'boater' | 'cloche' | 'beret' | 'cap' | 'none'; color: string; band?: string};
-	hair?: {kind: 'slick' | 'tuft' | 'bob' | 'fringe' | 'none'; color: string};
+	hat?: {kind: 'boater' | 'cloche' | 'beret' | 'cap' | 'peaked' | 'beanie' | 'flatcap' | 'fedora' | 'none'; color: string; band?: string};
+	hair?: {kind: 'slick' | 'tuft' | 'bob' | 'fringe' | 'sides' | 'short' | 'none'; color: string};
 	mustache?: {kind: 'handlebar' | 'pencil' | 'walrus'; color: string};
 	brows?: string;
 	monocle?: boolean; blush?: boolean; pearls?: boolean; towel?: boolean;
+	glasses?: string; headlamp?: boolean; stubble?: string; gloves?: string; coat?: string; plain?: boolean; badge?: boolean;
 	pupil?: string;
 };
 
@@ -231,6 +232,42 @@ const Hat: React.FC<{look: Look}> = ({look}) => {
 			</g>
 		);
 	}
+	if (h.kind === 'peaked') {
+		return (
+			<g>
+				<path d={`M-118,${yb + 12} Q-128,${yb - 70} 0,${yb - 84} Q128,${yb - 70} 118,${yb + 12}Z`} fill={h.color} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
+				<rect x={-120} y={yb - 8} width={240} height={26} fill={h.band ?? '#1a1a22'} stroke={INK} strokeWidth={6} />
+				<path d={`M-104,${yb + 16} Q0,${yb + 60} 104,${yb + 16} Q0,${yb + 30} -104,${yb + 16}Z`} fill="#15151a" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+				<path d={`M0,${yb - 60} l14,10 l-4,18 l-20,0 l-4,-18Z`} fill="#e8c35a" stroke={INK} strokeWidth={4} />
+			</g>
+		);
+	}
+	if (h.kind === 'beanie') {
+		return (
+			<g>
+				<path d={`M-132,${yb + 30} Q-140,${yb - 110} 0,${yb - 116} Q140,${yb - 110} 132,${yb + 30}Z`} fill={h.color} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
+				<rect x={-136} y={yb - 6} width={272} height={44} rx={14} fill={h.color} stroke={INK} strokeWidth={6} />
+				{[-100, -60, -20, 20, 60, 100].map((x) => <line key={x} x1={x} y1={yb} x2={x} y2={yb + 32} stroke="rgba(0,0,0,0.25)" strokeWidth={5} />)}
+			</g>
+		);
+	}
+	if (h.kind === 'flatcap') {
+		return (
+			<g>
+				<path d={`M-124,${yb + 10} Q-130,${yb - 70} 10,${yb - 78} Q140,${yb - 70} 128,${yb + 4} Q170,${yb + 18} 176,${yb + 30} Q60,${yb + 30} -124,${yb + 10}Z`} fill={h.color} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
+				<path d={`M-110,${yb - 30} Q0,${yb - 50} 120,${yb - 20}`} stroke="rgba(0,0,0,0.2)" strokeWidth={5} fill="none" />
+			</g>
+		);
+	}
+	if (h.kind === 'fedora') {
+		return (
+			<g>
+				<ellipse cx={0} cy={yb + 8} rx={176} ry={30} fill={h.color} stroke={INK} strokeWidth={OUT} />
+				<path d={`M-108,${yb + 4} L-96,${yb - 96} Q-50,${yb - 120} 0,${yb - 96} Q50,${yb - 120} 96,${yb - 96} L108,${yb + 4}Z`} fill={h.color} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
+				<rect x={-106} y={yb - 30} width={212} height={30} fill={h.band ?? '#2a2020'} />
+			</g>
+		);
+	}
 	if (h.kind === 'beret') {
 		return (
 			<g>
@@ -265,6 +302,18 @@ const Hair: React.FC<{look: Look}> = ({look}) => {
 		return (
 			<path d={`M-150,${HEAD_Y + 60} Q-160,${top - 30} 0,${top - 20} Q160,${top - 30} 150,${HEAD_Y + 60} L110,${HEAD_Y + 60} L112,${HEAD_Y - 50} Q0,${HEAD_Y - 70} -112,${HEAD_Y - 50} L-110,${HEAD_Y + 60}Z`} fill={h.color} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
 		);
+	}
+	if (h.kind === 'sides') {
+		return (
+			<g>
+				{[-1, 1].map((sd) => (
+					<path key={sd} d={`M${sd * 112},${HEAD_Y + 40} Q${sd * 150},${HEAD_Y - 30} ${sd * 104},${HEAD_Y - 74} Q${sd * 120},${HEAD_Y - 10} ${sd * 112},${HEAD_Y + 40}Z`} fill={h.color} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+				))}
+			</g>
+		);
+	}
+	if (h.kind === 'short') {
+		return <path d={`M-128,${HEAD_Y + 4} Q-132,${top - 18} 0,${top - 16} Q132,${top - 18} 128,${HEAD_Y + 4} L114,${HEAD_Y - 44} Q0,${HEAD_Y - 92} -114,${HEAD_Y - 44}Z`} fill={h.color} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />;
 	}
 	if (h.kind === 'fringe') {
 		return <path d={`M-126,${HEAD_Y} Q-130,${top - 16} 0,${top - 14} Q130,${top - 16} 126,${HEAD_Y} L110,${HEAD_Y - 60} L70,${HEAD_Y - 50} L40,${HEAD_Y - 70} L0,${HEAD_Y - 56} L-40,${HEAD_Y - 72} L-80,${HEAD_Y - 54} L-112,${HEAD_Y - 62}Z`} fill={h.color} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />;
@@ -308,7 +357,7 @@ export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR
 	const hand = (node?: React.ReactNode) => (
 		<g>
 			{node}
-			<circle cx={0} cy={4} r={21} fill={skin} stroke={INK} strokeWidth={OUT} />
+			<circle cx={0} cy={4} r={21} fill={look.gloves ?? skin} stroke={INK} strokeWidth={OUT} />
 		</g>
 	);
 	const torso = `M${-tw / 2},${shY} Q${-bw / 2 - belly * 60},${(shY + hipY) / 2 + 10} ${-bw / 2},${hipY} L${bw / 2},${hipY} Q${bw / 2 + belly * 60},${(shY + hipY) / 2 + 10} ${tw / 2},${shY} Q0,${shY - 14} ${-tw / 2},${shY}Z`;
@@ -327,7 +376,13 @@ export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR
 					{look.vest && (
 						<path d={`M${-tw / 2 + 4},${shY + 8} L-24,${shY + 6} L0,${shY + 80} L24,${shY + 6} L${tw / 2 - 4},${shY + 8} Q${bw / 2 + belly * 40},${hipY - 60} ${bw / 2 - 2},${hipY + 6} L0,${hipY + 20} L${-bw / 2 + 2},${hipY + 6} Q${-bw / 2 - belly * 40},${hipY - 60} ${-tw / 2 + 4},${shY + 8}Z`} fill={look.vest} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
 					)}
-					{!look.vest && (
+					{look.plain && (
+						<>
+							<path d={`M-40,${shY - 6} Q0,${shY + 22} 40,${shY - 6}`} stroke={look.suitDark} strokeWidth={16} fill="none" strokeLinecap="round" />
+							<line x1={-bw / 2 + 8} y1={hipY - 14} x2={bw / 2 - 8} y2={hipY - 14} stroke={look.suitDark} strokeWidth={12} />
+						</>
+					)}
+					{!look.vest && !look.plain && (
 						<>
 							<path d={`M-34,${shY - 4} L0,${shY + 84} L34,${shY - 4}Z`} fill={look.shirt} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
 							<path d={`M-34,${shY - 4} L-8,${shY + 74} L-44,${shY + 44}Z`} fill={look.suitDark} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
@@ -357,6 +412,14 @@ export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR
 					)}
 					{look.tie?.kind === 'long' && <path d={`M-10,${shY + 4} L10,${shY + 4} L16,${shY + 80} L0,${shY + 98} L-16,${shY + 80}Z`} fill={look.tie.color} stroke={INK} strokeWidth={5} strokeLinejoin="round" />}
 					{look.pearls && <path d={`M-40,${shY + 4} Q0,${shY + 60} 40,${shY + 4}`} stroke="#fff" strokeWidth={10} strokeDasharray="1 13" strokeLinecap="round" fill="none" />}
+					{look.badge && <path d={`M${tw / 2 - 40},${shY + 40} l14,-10 l14,10 l-4,22 l-20,0Z`} fill="#e8c35a" stroke={INK} strokeWidth={4} />}
+					{look.coat && (
+						<g>
+							<path d={`M${-bw / 2 - 8},${hipY - 40} L${bw / 2 + 8},${hipY - 40} L${bw / 2 + 26},${hipY + 104} L${6},${hipY + 104} L0,${hipY + 20} L-6,${hipY + 104} L${-bw / 2 - 26},${hipY + 104}Z`} fill={look.coat} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
+							<rect x={-bw / 2 - 6} y={hipY - 34} width={bw + 12} height={20} fill={look.suitDark} stroke={INK} strokeWidth={5} />
+							<rect x={-14} y={hipY - 38} width={28} height={28} fill="none" stroke="#c9a24a" strokeWidth={5} />
+						</g>
+					)}
 					{look.apron && (
 						<g>
 							<path d={`M${-bw / 2 - 6},${hipY - 26} L${bw / 2 + 6},${hipY - 26} L${bw / 2 + 22},${hipY + 118} Q0,${hipY + 128} ${-bw / 2 - 22},${hipY + 118}Z`} fill={look.apron} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
@@ -402,6 +465,18 @@ export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR
 						{[-1, 1].map((sd) => (
 							<Eye key={sd} cx={sd * 44 + fx} cy={HEAD_Y - 18} kind={p.eyes} lx={p.lookX} ly={p.lookY} side={sd} pupil={look.pupil ?? INK} />
 						))}
+						{look.stubble && (
+							<g opacity={0.45}>
+								<path d={`M${-96 + fx * 0.4},${HEAD_Y + 20} Q${fx},${HEAD_Y + 150} ${96 + fx * 0.4},${HEAD_Y + 20} Q${fx},${HEAD_Y + 100} ${-96 + fx * 0.4},${HEAD_Y + 20}Z`} fill={look.stubble} />
+							</g>
+						)}
+						{look.glasses && (
+							<g>
+								{[-1, 1].map((sd) => <rect key={sd} x={sd * 44 + fx - 32} y={HEAD_Y - 46} width={64} height={54} rx={14} fill="rgba(210,235,255,0.22)" stroke={look.glasses} strokeWidth={8} />)}
+								<line x1={fx - 12} y1={HEAD_Y - 26} x2={fx + 12} y2={HEAD_Y - 26} stroke={look.glasses} strokeWidth={7} />
+								<path d={`M${-44 + fx - 30},${HEAD_Y - 36} Q${-34 + fx - 30},${HEAD_Y - 40} ${-24 + fx - 30},${HEAD_Y - 40}`} stroke="rgba(255,255,255,0.8)" strokeWidth={5} fill="none" />
+							</g>
+						)}
 						{look.monocle && (
 							<g>
 								<circle cx={44 + fx} cy={HEAD_Y - 18} r={34} fill="rgba(200,230,255,0.25)" stroke="#d8a93a" strokeWidth={7} />
@@ -412,6 +487,13 @@ export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR
 						<MouthShape k={p.mouth} x={fx} y={HEAD_Y + 56} />
 						<Stache look={look} x={fx} y={HEAD_Y + 36} />
 						<Hat look={look} />
+						{look.headlamp && (
+							<g>
+								<path d={`M-130,${HEAD_Y - 70} Q0,${HEAD_Y - 100} 130,${HEAD_Y - 70}`} stroke="#222" strokeWidth={16} fill="none" />
+								<rect x={-34} y={HEAD_Y - 122} width={68} height={44} rx={10} fill="#3a3a40" stroke={INK} strokeWidth={6} />
+								<circle cx={0} cy={HEAD_Y - 100} r={15} fill="#fff6c8" stroke={INK} strokeWidth={4} />
+							</g>
+						)}
 						{p.sweat > 0 && (
 							<path d={`M${HRX - 4},${HEAD_Y - 70 + p.sweat * 30} q-14,26 0,34 q14,-8 0,-34Z`} fill="#8fd3ff" stroke={INK} strokeWidth={4} opacity={Math.min(1, p.sweat * 3)} />
 						)}
