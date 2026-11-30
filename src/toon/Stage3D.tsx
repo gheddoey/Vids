@@ -2,6 +2,18 @@
 // World: x right, y down (ground = 0, up is negative), z toward the camera.
 // The camera sits at (x, y, z) looking toward -z; objects P px in front of it appear at scale 1.
 import React from 'react';
+import {continueRender, delayRender, useCurrentFrame} from 'remotion';
+
+/** CSS-3D layers rasterise asynchronously: hold each frame for a few animation frames so none are captured half-drawn. */
+export const useSettle = (ticks = 4) => {
+	const frame = useCurrentFrame();
+	React.useLayoutEffect(() => {
+		const h = delayRender('settle-3d');
+		let n = 0;
+		const step = () => (++n >= ticks ? continueRender(h) : requestAnimationFrame(step));
+		requestAnimationFrame(step);
+	}, [frame, ticks]);
+};
 
 export const P = 2000; // focal distance in px (vertical fov ≈ 51°)
 export type Cam3 = {x: number; y: number; z: number; yaw?: number; pitch?: number; roll?: number; focus?: number; dof?: number};

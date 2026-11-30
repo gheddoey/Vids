@@ -3,7 +3,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, continueRender, delayRender, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {CaptionsFor} from '../lebron/common';
-import {Card, Cam3, ellipseXZ, lerpCam, Poly, quadXY, quadXZ, quadZY, Stage3D, V3} from '../toon/Stage3D';
+import {useSettle, Card, Cam3, ellipseXZ, lerpCam, Poly, quadXY, quadXZ, quadZY, Stage3D, V3} from '../toon/Stage3D';
 import {ease, Ease, Grade, INK, Look, onTwos, Pose, pose, ramp, Sparkle, SpeedLines, Toon, walk} from '../toon/Toon';
 import {Bill, COLETTE, Deed, GASTON, HENRI, Key_, Newspaper, PAPA} from './Cafe';
 import {BreakfastTower, CafeBack, Chair, Croissant, Cup, Defs, Egg, Facade, Jar, Lamp, Lamppost, Palm, Pigeon, Plate, Shop, Baguette, Table} from './sets';
@@ -510,6 +510,7 @@ const CUES: {at: number; src: string; v: number; len?: number}[] = [
 ];
 
 export const Cafe25: React.FC = () => {
+	useSettle(4);
 	const [h] = React.useState(() => delayRender('fonts'));
 	React.useEffect(() => {
 		const fonts = [new FontFace('Limelight', `url(${staticFile('fonts/Limelight-Regular.ttf')})`), new FontFace('Lilita One', `url(${staticFile('fonts/LilitaOne-Regular.ttf')})`)];
