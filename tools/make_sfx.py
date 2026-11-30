@@ -1172,6 +1172,148 @@ def bed_cafe():
     return out
 
 
+def night_forest():
+    dur = 6.0
+    tt = t_axis(dur)
+    wind = band(noise(dur), 200, 900) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.15 * tt)) * 0.25
+    out = wind.copy()
+    rng = np.random.default_rng(4)
+    for k in range(10):
+        at = rng.uniform(0, dur - 0.3)
+        f0 = rng.uniform(3800, 4600)
+        ln = 0.12
+        t2 = t_axis(ln)
+        chirp = np.sin(2 * np.pi * f0 * t2) * env(ln, 0.005, 0.08) * 0.06
+        for r in range(3):
+            place(out, chirp, at + r * 0.16)
+    return out
+
+
+def flies():
+    dur = 4.0
+    tt = t_axis(dur)
+    f = 210 + 30 * np.sin(2 * np.pi * 0.7 * tt) + 15 * np.sin(2 * np.pi * 2.3 * tt)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sign(np.sin(ph)) * 0.5 + np.sin(2 * ph) * 0.3
+    am = 0.4 + 0.6 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.9 * tt)) ** 2
+    return band(x, 150, 3000) * am * 0.3
+
+
+def spray():
+    dur = 1.1
+    return band(noise(dur), 3000, 12000) * env(dur, 0.03, 0.9) * 0.6
+
+
+def tape():
+    dur = 0.6
+    tt = t_axis(dur)
+    x = band(noise(dur), 1500, 7000) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 38 * tt))) * env(dur, 0.01, 0.5)
+    return x * 0.6
+
+
+def vaultdoor():
+    dur = 2.2
+    tt = t_axis(dur)
+    hum = (np.sin(2 * np.pi * 55 * tt) + 0.5 * np.sin(2 * np.pi * 82 * tt)) * env(dur, 0.3, 1.6) * 0.4
+    grind = band(noise(dur), 200, 1200) * env(dur, 0.2, 1.8) * 0.25
+    out = hum + grind
+    clunk = band(noise(0.25), 60, 400) * env(0.25, 0.002, 0.2) * 1.2
+    place(out, clunk, 1.6)
+    return out
+
+
+def keys():
+    dur = 0.9
+    out = np.zeros(int(SR * dur))
+    rng = np.random.default_rng(7)
+    for k in range(9):
+        ln = 0.18
+        t2 = t_axis(ln)
+        f0 = rng.uniform(3000, 6500)
+        x = (np.sin(2 * np.pi * f0 * t2) + 0.6 * np.sin(2 * np.pi * f0 * 1.51 * t2)) * env(ln, 0.001, 0.15) * 0.18
+        place(out, x, rng.uniform(0, dur - ln))
+    return out
+
+
+def wipers():
+    dur = 4.0
+    out = np.zeros(int(SR * dur))
+    for k in range(int(dur / 0.9)):
+        ln = 0.45
+        x = band(noise(ln), 800, 3000) * env(ln, 0.05, 0.35) * 0.25
+        place(out, x, k * 0.9)
+    return out
+
+
+def bark():
+    out = np.zeros(int(SR * 0.9))
+    for at in (0.0, 0.35):
+        ln = 0.22
+        tt = t_axis(ln)
+        f = 520 * (1 - 0.35 * tt / ln)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        x = (np.sign(np.sin(ph)) * 0.6 + band(noise(ln), 400, 2500) * 0.6) * env(ln, 0.01, 0.18)
+        place(out, band(x, 250, 3500) * 0.7, at)
+    return out
+
+
+def bed_antwerp():
+    """Cool heist groove timed to src/antwerp/timing.json: plucked bass + brushed hats + vibes from L1, a darker pulse
+    for the panic, silence before 'half a salami sandwich', soft vibes for the ending."""
+    import json
+    tm = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'src', 'antwerp', 'timing.json')))
+    L = [l['s'] for l in tm['lines']]
+    dur = tm['duration'] + 1.2
+    beat = 60 / 104
+    out = np.zeros(int(SR * dur))
+    bassline = [73.4, 73.4, 87.3, 98.0, 65.4, 65.4, 82.4, 87.3, 58.3, 58.3, 73.4, 82.4, 65.4, 77.8, 87.3, 98.0]
+    vib_ch = [(293.7, 349.2, 440.0), (261.6, 329.6, 392.0), (233.1, 293.7, 349.2), (261.6, 311.1, 392.0)]
+
+    def vib(fs, ln=0.9, amp=0.05):
+        tt = t_axis(ln)
+        x = sum(np.sin(2 * np.pi * f * tt) + 0.2 * np.sin(2 * np.pi * f * 4 * tt) for f in fs)
+        return x * env(ln, 0.003, ln * 0.9) * (1 + 0.3 * np.sin(2 * np.pi * 5.5 * tt)) * amp
+
+    def hat(amp=0.05):
+        return band(noise(0.06), 6000, 14000) * env(0.06, 0.001, 0.05) * amp
+
+    def kick(amp=0.5):
+        ln = 0.25
+        tt = t_axis(ln)
+        f = 50 + 70 * np.exp(-tt * 30)
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * env(ln, 0.002, 0.2) * amp
+
+    t0 = L[1] - 0.1
+    i = 0
+    while t0 + i * beat / 2 < dur - 0.4:
+        at = t0 + i * beat / 2
+        step = i % 16
+        bar = (i // 8) % 4
+        if L[28] - 0.5 <= at < L[29]:
+            i += 1
+            continue
+        panic = L[23] - 0.1 <= at < L[28] - 0.5
+        ending = at >= L[29]
+        if ending:
+            if step % 8 == 0:
+                place(out, vib(vib_ch[bar], 1.6, 0.04), at)
+            if step % 4 == 0:
+                place(out, pluck(bassline[(i // 2) % 16] / 2 * 2, 0.5, 0.25, i) * 0.35, at)
+            i += 1
+            continue
+        if step % 2 == 0:
+            place(out, pluck(bassline[(i // 2) % 16], 0.4, 0.3, i) * (0.55 if not panic else 0.7), at)
+        place(out, hat(0.04 if step % 2 else 0.06), at)
+        if at > L[3] and step % 4 == 0:
+            place(out, kick(0.45 if not panic else 0.6), at)
+        if not panic and step in (2, 10) and at > L[2]:
+            place(out, vib(vib_ch[bar], 0.8), at)
+        if panic and step % 4 == 2:
+            place(out, vib((146.8, 155.6), 0.3, 0.05), at)
+        i += 1
+    return out
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     import sys
