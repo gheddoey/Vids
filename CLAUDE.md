@@ -29,6 +29,15 @@ emphasis, B-roll that reveals more than the VO says. Each video gets a **retenti
 final check. Analyse YouTube Studio data when given (compare videos, evidence ≠ speculation) and log every
 controlled experiment in `docs/EXPERIMENTS.md`.
 
+## ASSET QUALITY STANDARD (read `docs/ASSET-QUALITY-STANDARD.md`)
+
+No placeholder primitives anywhere — background props included. Every object: convincing proportions and
+thickness, layered parts (frames, trims, mounts, joints, secondary features), a material that says what it
+is (64-px painted grain/metal/concrete/fabric + wear), and a silhouette that fits the voxel/R6 language.
+Buildings get frames, pipes, lights, signage; vehicles more than body + wheels; signs get frame, mount,
+thickness, typography. Detail density follows prominence, without clutter. Inspect each object (finished?
+close-up-ready? belongs here?) before a scene is approved.
+
 ## SCRIPTWRITING SYSTEM (read `docs/SCRIPTWRITING-SYSTEM.md` before writing any script)
 
 Retention-first: hook in 1–3 s (no "did you know"/intros), story arc not fact list, open loops that
