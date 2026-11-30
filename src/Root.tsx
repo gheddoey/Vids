@@ -17,6 +17,8 @@ import {ESCOBAR_FRAMES, Escobar} from './escobar/Escobar';
 import {DBCOOPER_FRAMES, DBCooper} from './dbcooper/DBCooper';
 import {LUSTIG_FRAMES, Lustig} from './lustig/Lustig';
 import {CAFE_FRAMES, Cafe} from './cafe/Cafe';
+import {CAFE25_FRAMES, Cafe25} from './cafe/Cafe25';
+import {Test25} from './cafe/Test25';
 
 export const Root: React.FC = () => (
 	<>
@@ -25,6 +27,8 @@ export const Root: React.FC = () => (
 		<Composition id="FilterTest" component={FilterTest} durationInFrames={60} fps={30} width={1080} height={1920} defaultProps={{mode: 'on' as const}} />
 		<Composition id="LeBron2" component={LeBron2} durationInFrames={LEBRON2_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="DBCooper" component={DBCooper} durationInFrames={DBCOOPER_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="Test25" component={Test25} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{s: 1.35, mode: 0}} />
+		<Composition id="Cafe25" component={Cafe25} durationInFrames={CAFE25_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Cafe" component={Cafe} durationInFrames={CAFE_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Lustig" component={Lustig} durationInFrames={LUSTIG_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Escobar" component={Escobar} durationInFrames={ESCOBAR_FRAMES} fps={30} width={1080} height={1920} />

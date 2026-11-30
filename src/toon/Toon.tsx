@@ -79,7 +79,7 @@ export const walk = (frame: number, dir = 1, speed = 1, run = 0): Partial<Pose> 
 
 // ---------- character look ----------
 export type Look = {
-	skin?: string; shade?: string;
+	skin?: string; shade?: string; shadeSide?: string;
 	suit: string; suitDark: string; shirt: string;
 	tie?: {kind: 'bow' | 'long'; color: string};
 	pants: string; shoes: string;
@@ -290,7 +290,7 @@ const Stache: React.FC<{look: Look; x: number; y: number}> = ({look, x, y}) => {
 	return <path d={`M${x - 50},${y + 16} Q${x - 50},${y - 18} ${x},${y - 12} Q${x + 50},${y - 18} ${x + 50},${y + 16} Q${x},${y + 4} ${x - 50},${y + 16}Z`} fill={m.color} stroke={INK} strokeWidth={5} />;
 };
 
-export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR?: React.ReactNode; front?: React.ReactNode; shadow?: boolean}> = ({look, p, holdL, holdR, front, shadow = true}) => {
+export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR?: React.ReactNode; front?: React.ReactNode; shadow?: boolean; light?: number; rim?: string}> = ({look, p, holdL, holdR, front, shadow = true, light = 0, rim = '#fff4d6'}) => {
 	const skin = look.skin ?? '#fbf3e3';
 	const shade = look.shade ?? '#ead9c0';
 	const w = look.width ?? 1;
@@ -339,6 +339,15 @@ export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR
 							{look.pocket && <path d={`M${-tw / 2 + 18},${shY + 70} l14,-16 l10,12 l10,-14 l6,18Z`} fill={look.pocket} stroke={INK} strokeWidth={4} strokeLinejoin="round" />}
 						</>
 					)}
+					{light !== 0 && (
+						<g clipPath={`url(#tc${look.suit}${w})`}>
+							<rect x={light > 0 ? -bw - 80 : bw * 0.18} y={shY - 30} width={bw * 0.82 + 80} height={260} fill="#160c18" opacity={0.2} />
+							<rect x={light > 0 ? bw / 2 - 16 : -bw / 2 - 30} y={shY - 30} width={46} height={260} fill={rim} opacity={0.18} />
+						</g>
+					)}
+					<clipPath id={`tc${look.suit}${w}`}>
+						<path d={torso} />
+					</clipPath>
 					{look.vest && [shY + 100, shY + 132, shY + 164].map((y) => <circle key={y} cx={0} cy={y} r={6} fill="#d9b25a" stroke={INK} strokeWidth={3} />)}
 					{look.tie?.kind === 'bow' && (
 						<g transform={`translate(0 ${shY + 8})`}>
@@ -367,10 +376,17 @@ export const Toon: React.FC<{look: Look; p: Pose; holdL?: React.ReactNode; holdR
 							<ellipse cx={0} cy={HEAD_Y} rx={HRX} ry={HRY} />
 						</clipPath>
 						<g clipPath={`url(#hc${look.suit}${look.skin})`}>
-							<ellipse cx={-30 - fx * 0.6} cy={HEAD_Y - 24} rx={HRX} ry={HRY} fill={skin} />
+							{light !== 0 && <ellipse cx={0} cy={HEAD_Y} rx={HRX} ry={HRY} fill={look.shadeSide ?? '#d9bfa0'} />}
+							<ellipse cx={light ? light * 46 : -30 - fx * 0.6} cy={HEAD_Y - (light ? 10 : 24)} rx={HRX} ry={HRY} fill={skin} />
 							<path d={`M${-HRX},${HEAD_Y + 40} Q0,${HEAD_Y + 150} ${HRX},${HEAD_Y + 20} L${HRX},${HEAD_Y + 140} L${-HRX},${HEAD_Y + 140}Z`} fill={shade} opacity={0.8} />
 						</g>
 						<ellipse cx={0} cy={HEAD_Y} rx={HRX} ry={HRY} fill="none" stroke={INK} strokeWidth={OUT} />
+						{light !== 0 && (() => {
+							const sd = -Math.sign(light);
+							const pt = (t: number) => [sd * (HRX - 9) * Math.sin(rad(t)), HEAD_Y - (HRY - 9) * Math.cos(rad(t))];
+							const [a1, b1] = pt(50), [a2, b2] = pt(140);
+							return <path d={`M${a1},${b1} A${HRX - 9},${HRY - 9} 0 0 ${sd > 0 ? 1 : 0} ${a2},${b2}`} stroke={rim} strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.85} />;
+						})()}
 						<path d={`M-84,${HEAD_Y - 70} Q-60,${HEAD_Y - 96} -24,${HEAD_Y - 104}`} stroke="rgba(255,255,255,0.8)" strokeWidth={8} fill="none" strokeLinecap="round" />
 						{look.hair?.kind === 'bob' && null}
 						{(look.blush || p.cheeks > 0) && (

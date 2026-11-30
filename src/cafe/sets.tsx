@@ -191,7 +191,7 @@ export const Defs: React.FC = () => (
 );
 
 /** Facade seen through the window / used far back on the street. */
-const Facade: React.FC<{x: number; y: number; w: number; h: number; c?: string; seed?: number}> = ({x, y, w, h, c = '#ead7b3', seed = 1}) => {
+export const Facade: React.FC<{x: number; y: number; w: number; h: number; c?: string; seed?: number}> = ({x, y, w, h, c = '#ead7b3', seed = 1}) => {
 	const cols = Math.max(2, Math.floor(w / 150));
 	const rows = Math.floor(h / 260);
 	return (
@@ -470,7 +470,7 @@ export const Palm: React.FC<{x: number; y: number; s?: number; dark?: boolean}> 
 );
 
 // ---------- STREET ----------
-const Shop: React.FC<{x: number; w: number; name: string; front: string; sign: string; awning?: [string, string]; window?: React.ReactNode; door?: boolean}> = ({x, w, name, front, sign, awning, window, door = true}) => (
+export const Shop: React.FC<{x: number; w: number; name: string; front: string; sign: string; awning?: [string, string]; window?: React.ReactNode; door?: boolean}> = ({x, w, name, front, sign, awning, window, door = true}) => (
 	<g>
 		<rect x={x} y={-1060} width={w} height={810} fill={front} stroke={INK} strokeWidth={7} />
 		<rect x={x + 30} y={-1030} width={w - 60} height={130} fill={sign} stroke={INK} strokeWidth={6} />
@@ -507,7 +507,7 @@ const Shop: React.FC<{x: number; w: number; name: string; front: string; sign: s
 	</g>
 );
 
-const Lamppost: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
+export const Lamppost: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
 	<g transform={`translate(${x} ${y}) scale(${s})`}>
 		<path d="M-50,0 L-36,-80 L36,-80 L50,0Z" fill="#2f4a3c" stroke={INK} strokeWidth={7} />
 		<rect x={-16} y={-1100} width={32} height={1040} fill="#2f4a3c" stroke={INK} strokeWidth={7} />
@@ -519,7 +519,7 @@ const Lamppost: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) =
 	</g>
 );
 
-const Pigeon: React.FC<{x: number; y: number; fly?: number; flip?: number; f: number}> = ({x, y, fly = 0, flip = 1, f}) => {
+export const Pigeon: React.FC<{x: number; y: number; fly?: number; flip?: number; f: number}> = ({x, y, fly = 0, flip = 1, f}) => {
 	const up = fly > 0 ? fly * fly * 900 : 0;
 	const flap = fly > 0 ? Math.sin(onTwos(f) * 1.4) * 40 : 0;
 	return (

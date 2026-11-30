@@ -15,25 +15,25 @@ const W = (l: number, w: number) => sec(T.lines[l].words[w].s);
 const cut = (f: number) => f - 2;
 
 // ---------- cast ----------
-const GASTON: Look = {
+export const GASTON: Look = {
 	suit: '#6d2a44', suitDark: '#4a1a2e', shirt: '#f6efe2', tie: {kind: 'bow', color: '#e8b33c'}, pants: '#4a1a2e', shoes: '#2a1a14',
 	pocket: '#f2c14e', belly: 0.55, width: 1.18, hat: {kind: 'boater', color: '#ecd08a', band: '#2a2a5a'},
 	hair: {kind: 'none', color: '#3a2a20'}, brows: '#3a2a20', mustache: {kind: 'handlebar', color: '#3a2a20'}, monocle: true, pupil: '#1d3a5a',
 };
-const HENRI: Look = {
+export const HENRI: Look = {
 	suit: '#f6f3ec', suitDark: '#d8d2c4', shirt: '#f6f3ec', vest: '#1f1d24', tie: {kind: 'bow', color: '#1f1d24'}, pants: '#1f1d24', shoes: '#111',
 	apron: '#fbfaf6', width: 0.86, hair: {kind: 'slick', color: '#1c1a22'}, mustache: {kind: 'pencil', color: '#1c1a22'}, towel: true,
 };
-const COLETTE: Look = {
+export const COLETTE: Look = {
 	suit: '#3f7a7a', suitDark: '#2c5a5a', shirt: '#f6efe2', pants: '#3f7a7a', shoes: '#5a2a2a', width: 0.9,
 	hat: {kind: 'cloche', color: '#c4566a', band: '#f2d27a'}, hair: {kind: 'bob', color: '#5a2f1f'}, pearls: true, blush: true, pupil: '#3a6a3a',
 };
-const PAPA: Look = {
+export const PAPA: Look = {
 	suit: '#6a6a4a', suitDark: '#4a4a32', shirt: '#efe6d4', tie: {kind: 'long', color: '#7a2a2a'}, pants: '#4a4a32', shoes: '#2a1a14',
 	hat: {kind: 'beret', color: '#2a2a3a'}, mustache: {kind: 'walrus', color: '#e8e4dc'}, brows: '#e8e4dc', belly: 0.3,
 };
 
-const Newspaper: React.FC<{open?: number}> = ({open = 1}) => (
+export const Newspaper: React.FC<{open?: number}> = ({open = 1}) => (
 	<g transform="translate(0 -60)">
 		<rect x={-150 * open} y={-130} width={300 * open} height={210} fill="#f1ead8" stroke={INK} strokeWidth={6} />
 		<line x1={0} y1={-130} x2={0} y2={80} stroke="rgba(0,0,0,0.25)" strokeWidth={4} />
@@ -46,7 +46,7 @@ const Newspaper: React.FC<{open?: number}> = ({open = 1}) => (
 		))}
 	</g>
 );
-const Bill: React.FC<{r?: number}> = ({r = 0}) => (
+export const Bill: React.FC<{r?: number}> = ({r = 0}) => (
 	<g transform={`rotate(${r}) translate(0 -70)`}>
 		<rect x={-44} y={-70} width={88} height={130} fill="#fffdf4" stroke={INK} strokeWidth={5} />
 		{[0, 1, 2, 3].map((i) => (
@@ -57,7 +57,7 @@ const Bill: React.FC<{r?: number}> = ({r = 0}) => (
 		</text>
 	</g>
 );
-const Key_: React.FC<{s?: number}> = ({s = 1}) => (
+export const Key_: React.FC<{s?: number}> = ({s = 1}) => (
 	<g transform={`scale(${s}) translate(0 -120)`}>
 		<circle cx={0} cy={-40} r={40} fill="#e8b84a" stroke={INK} strokeWidth={7} />
 		<circle cx={0} cy={-40} r={16} fill="#7a5212" stroke={INK} strokeWidth={5} />
@@ -66,7 +66,7 @@ const Key_: React.FC<{s?: number}> = ({s = 1}) => (
 		<path d="M-20,-70 Q-4,-84 14,-74" stroke="#fff6c4" strokeWidth={7} fill="none" strokeLinecap="round" />
 	</g>
 );
-const Deed: React.FC = () => (
+export const Deed: React.FC = () => (
 	<g transform="translate(0 -60) rotate(-6)">
 		<rect x={-110} y={-150} width={220} height={260} fill="#f6ecd0" stroke={INK} strokeWidth={6} />
 		<text x={0} y={-104} textAnchor="middle" fontFamily='"Limelight", serif' fontSize={30} fill="#3a2a1a">
