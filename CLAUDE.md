@@ -19,6 +19,16 @@ thickness, wear, matching light), one design language per project, purposeful en
 purposeful cinematic B-roll (establishing / detail / character / inserts), varied camera, FG/MG/BG depth,
 research references first, QC every asset/shot against the checklist before it's done.
 
+## EDITING & CHANNEL GROWTH DIRECTIVE (read `docs/EDITING-GROWTH-DIRECTIVE.md`)
+
+Act as editor + retention strategist + growth analyst: channel is stuck at ~1K views/video — treat it as a
+plateau to investigate (topic, packaging, content, editing, satisfaction), never promise virality. Strongest
+visual in frame 1, subject clear in 3 s, motivated cuts (story sets rhythm, vary shot length), real camera
+moves over digital zooms, layered synced sound + strategic silence, music under VO, selective caption
+emphasis, B-roll that reveals more than the VO says. Each video gets a **retention map** and the 12-point
+final check. Analyse YouTube Studio data when given (compare videos, evidence ≠ speculation) and log every
+controlled experiment in `docs/EXPERIMENTS.md`.
+
 ## SCRIPTWRITING SYSTEM (read `docs/SCRIPTWRITING-SYSTEM.md` before writing any script)
 
 Retention-first: hook in 1–3 s (no "did you know"/intros), story arc not fact list, open loops that
