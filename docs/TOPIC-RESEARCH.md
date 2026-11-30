@@ -30,3 +30,24 @@ Patterns (evidence, not proof of cause):
 ## Next experiments
 - Test **premise-first titles** ("He Sold the Eiffel Tower. Twice.") vs our name-first titles.
 - Link the YouTube channel in vidIQ (or send Studio screenshots) so we can compare our own videos.
+
+---
+
+# Topic research #2 — vidIQ, 30 Nov 2026 (for the first 2.5D video)
+
+Credits used this round: 40 (≈35 left until 31 Dec).
+
+## What's breaking out this month (evidence)
+- **Heists with a clever twist** do well on small channels: "He Stole $60M and Rented the Same Bank to Hide It"
+  607K (1.4K subs, 359×); "He Begged to Stay in Prison 5 More Years" 6M (15K subs, 256×); "$70M tunnel heist"
+  363K. The search term "bank robbery" is up 235% this month (1.17M searches/mo).
+- One-line underdog premises: "61-Year-Old Farmer Accidentally Won an Ultramarathon" 5.7M, "He Never Paid for
+  Anything in His Life" 6M.
+
+## Candidates
+| # | Topic | Search demand | Shorts saturation | 2.5D fit | Verdict |
+|---|---|---|---|---|---|
+| 1 | **Antwerp Diamond Heist (2003)**: beat 10 layers of vault security, caught by a half-eaten sandwich | "antwerp diamond heist" 161K/mo, **+51%**; "diamond heist" 345K | **No breakout Short found** → gap | Diamond district street, vault with layered security (slice-open the vault door), forest dump, detectives | **Make next** |
+| 2 | Christmas Truce 1914 | "christmas truce" 159K/mo; "…1914" +110% | Small Shorts 17–77K, none huge | Trenches receding in depth, candles, football in no-man's-land | **December seasonal** (post by ~20 Dec) |
+| 3 | Hatton Garden heist (pensioner gang) | 29K/mo, "burglary" +109% | Unchecked | Lift shaft, diamond drill through a wall | Backup |
+| 4 | Banco Central tunnel heist | low (<12K) | Done 2 weeks ago (363K) | — | Skip |
