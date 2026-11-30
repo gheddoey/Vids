@@ -1018,6 +1018,120 @@ def bed_cooper():
     return out
 
 
+
+def steam():
+    """Locomotive steam: a long hiss that swells and fades."""
+    d = 2.2
+    x = band(noise(d), 1500, 9000) * env(d, 0.15, 1.6) * 0.6
+    return x + band(noise(d), 200, 800) * env(d, 0.3, 1.2) * 0.2
+
+
+def shiphorn():
+    """Ocean-liner horn: two low detuned tones with a slow swell."""
+    d = 2.4
+    tt = t_axis(d)
+    x = sum(np.sign(np.sin(2 * np.pi * f * tt)) for f in (73.4, 110.0, 110.6)) * 0.2
+    return _lp(x, 900) * env(d, 0.25, 0.8)
+
+
+def press():
+    """Flatbed press: rhythmic iron clank + roller rumble (2 s)."""
+    d = 2.0
+    out = band(noise(d), 60, 300) * 0.12
+    for k in range(5):
+        place(out, band(noise(0.12), 800, 4000) * env(0.12, 0.002, 0.05) * 0.7, k * 0.4)
+        place(out, band(noise(0.08), 200, 900) * env(0.08, 0.002, 0.04) * 0.5, k * 0.4 + 0.2)
+    return out
+
+
+def riffle():
+    """A thumb riffling through a stack of banknotes."""
+    d = 0.6
+    out = np.zeros(int(SR * d))
+    for k in range(16):
+        place(out, band(noise(0.02), 2500, 9000) * env(0.02, 0.001, 0.01) * (0.5 + 0.5 * np.sin(k)), k * 0.032)
+    return out
+
+
+def street():
+    """1920s Paris morning: distant traffic murmur, a horse's hooves, pigeons (4 s, loops under shots)."""
+    d = 4.0
+    out = band(noise(d), 150, 1200) * 0.06
+    for k in range(10):
+        place(out, band(noise(0.05), 600, 2400) * env(0.05, 0.002, 0.02) * 0.25, 0.3 + k * 0.33 + (k % 2) * 0.08)
+    for k in range(4):
+        tt = t_axis(0.25)
+        place(out, np.sin(2 * np.pi * (500 + 60 * np.sin(2 * np.pi * 9 * tt)) * tt) * env(0.25, 0.02, 0.15) * 0.05, 0.6 + k * 0.9)
+    return out
+
+
+def bed_lustig():
+    """1920s jazz-noir bed timed to src/lustig/timing.json: plucked walking bass + brushed swing + muted
+    'trumpet' stabs, a musette accordion colour for Paris; stab on 'sold'; drops to silence for 'Nobody
+    fakes a bribe' (one piano note is a separate cue); a tense pulse from the police to the raid; thins to
+    a drone at Alcatraz; silence before the last line."""
+    import json
+    tm = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'src', 'lustig', 'timing.json')))
+    L = [l['s'] for l in tm['lines']]
+    dur = tm['duration'] + 1.0
+    t0 = L[2] - 0.2
+    beat = 60 / 112
+    out = np.zeros(int(SR * dur))
+    chords = [(146.8, 174.6, 220.0, 261.6), (130.8, 164.8, 196.0, 246.9), (110.0, 138.6, 164.8, 196.0), (146.8, 185.0, 220.0, 277.2)]
+    walk = [73.4, 87.3, 98.0, 110.0, 65.4, 82.4, 98.0, 103.8, 55.0, 69.3, 82.4, 98.0, 73.4, 92.5, 110.0, 69.3]
+
+    def pbass(f, ln=0.45):
+        return pluck(f, ln, 0.3, int(f)) * 0.55
+
+    def accordion(fs, ln):
+        tt = t_axis(ln)
+        x = sum(((tt * f) % 1 - 0.5) + ((tt * f * 1.006) % 1 - 0.5) for f in fs)
+        return _lp(x, 2200) * (1 + 0.25 * np.sin(2 * np.pi * 6 * tt)) * env(ln, 0.04, ln * 0.7) * 0.035
+
+    def stab(fs, ln=0.22):
+        tt = t_axis(ln)
+        x = sum(np.sign(np.sin(2 * np.pi * f * 2 * tt)) for f in fs[:3])
+        return _lp(x, 1600) * env(ln, 0.005, 0.12) * 0.05
+
+    i = 0
+    while t0 + i * beat < dur - 0.5:
+        at = t0 + i * beat
+        bar = (i // 4) % 4
+        silent = (L[15] + 0.9 <= at < L[17] - 0.1) or (L[29] - 0.9 <= at)
+        tense = L[22] <= at < L[26]
+        drone = L[26] <= at < L[29] - 0.9
+        paris = at < L[21]
+        if silent or drone:
+            i += 1
+            continue
+        if tense:
+            place(out, pbass(55.0 if bar % 2 else 58.3, 0.3) * 1.2, at)
+            place(out, band(noise(0.05), 3000, 9000) * env(0.05, 0.002, 0.015) * 0.1, at + beat / 2)
+            if i % 4 == 3:
+                place(out, stab((110.0, 130.8, 155.6)), at + beat / 2)
+        else:
+            place(out, pbass(walk[i % 16]), at)
+            place(out, band(noise(0.16), 2000, 8000) * env(0.16, 0.03, 0.05) * 0.045, at + beat * 0.66)
+            if i % 4 == 0:
+                if paris:
+                    place(out, accordion(chords[bar], beat * 4 * 0.95), at)
+                else:
+                    place(out, stab(chords[bar]), at)
+            if i % 8 == 6:
+                place(out, stab(chords[bar]), at + beat * 0.66)
+        i += 1
+    a = int(SR * L[26])
+    nz = band(noise(L[29] - 0.9 - L[26]), 40, 220)
+    tt = np.arange(len(nz)) / SR
+    out[a : a + len(nz)] += (np.sin(2 * np.pi * 41.2 * tt) * 0.1 + nz * 0.04) * np.clip(tt / 0.8, 0, 1) * np.clip((tt[-1] - tt) / 0.4, 0, 1)
+    try:
+        from pedalboard import Pedalboard, Reverb, Compressor, HighpassFilter
+        out = Pedalboard([HighpassFilter(35), Reverb(room_size=0.5, wet_level=0.22, dry_level=0.85), Compressor(threshold_db=-16, ratio=2.5)])(out.astype(np.float32)[None, :], SR)[0]
+    except ImportError:
+        pass
+    return out
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     import sys

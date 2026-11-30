@@ -30,7 +30,7 @@ export type Look = {
 	eye: string;
 	brow?: string;
 	hair: {style: HairStyle; color: string; accent?: string};
-	hat?: {type: 'cap' | 'beanie' | 'headband' | 'straw' | 'police' | 'fedora' | 'pilot' | 'pillbox'; color: string; accent?: string};
+	hat?: {type: 'cap' | 'beanie' | 'headband' | 'straw' | 'police' | 'fedora' | 'pilot' | 'pillbox' | 'homburg' | 'bowler' | 'kepi'; color: string; accent?: string};
 	shades?: string; // dark lenses (filled), frame = glasses colour
 	top: Top;
 	pants: string;
@@ -52,6 +52,7 @@ export type Look = {
 	beard3d?: string; // block beard around the jaw (3D)
 	belly?: boolean; // heavier build: a belly box on the torso front
 	watch?: string; // wristwatch colour (left wrist)
+	scar?: 'L' | 'R'; // a healed cheek scar (painted), on the character's left or right cheek
 };
 
 const INK = '#1d140f';
@@ -74,6 +75,12 @@ const drawFace = (L: Look, face: Face) =>
 			px(g, '#d9787a88', 50, 41, 7, 3);
 		}
 		if (L.freckles) for (const [x, y] of [[10, 38], [13, 40], [51, 38], [54, 40], [11, 42], [52, 42]]) px(g, shade(L.skin, -0.35), x, y, 1, 1);
+		if (L.scar) {
+			// three-stitch healed scar running down the cheek
+			const x0 = L.scar === 'L' ? 50 : 9;
+			for (let k = 0; k < 7; k++) px(g, shade(L.skin, -0.32), x0 + (L.scar === 'L' ? k * 0.6 : -k * 0.6), 36 + k, 2, 1);
+			for (let k = 0; k < 3; k++) px(g, shade(L.skin, 0.16), x0 - 1 + (L.scar === 'L' ? k * 1.2 : -k * 1.2), 37 + k * 2, 4, 1);
+		}
 		const brC = L.brow ?? L.hair.color;
 		const eye = (x: number, kind: 'open' | 'closed' | 'wide' | 'lid' | 'happy', look = 0) => {
 			if (kind === 'closed') return px(g, INK, x + 1, 31, 12, 2);
@@ -532,6 +539,38 @@ export const Rig: React.FC<RigProps> = ({look: L, pose = {}, half, holdL, holdR,
 				<>
 					<B size={[0.9, 0.34, 0.9]} pos={[0.12, 0.84, 0.1]} rot={[0, 0.2, 0.1]} mat={M.hat!} half={half} />
 					<B size={[0.92, 0.08, 0.92]} pos={[0.12, 0.7, 0.1]} rot={[0, 0.2, 0.1]} mat={M.hatAcc!} half={half} />
+				</>
+			) : null}
+			{L.hat?.type === 'homburg' ? (
+				<>
+					{/* homburg: tall crown with a centre crease, wide band, stiff curled brim */}
+					<B size={[1.2, 0.52, 1.2]} pos={[0, 0.94, 0]} mat={M.hat!} half={half} />
+					<B size={[0.16, 0.08, 0.9]} pos={[0, 1.2, 0]} mat={M.hatAcc!} half={half} />
+					<B size={[1.26, 0.16, 1.26]} pos={[0, 0.74, 0]} mat={M.hatAcc!} half={half} />
+					<B size={[1.86, 0.06, 1.86]} pos={[0, 0.67, 0]} mat={M.hat!} half={half} />
+					{[-1, 1].map((sx) => (
+						<B key={sx} size={[0.1, 0.12, 1.8]} pos={[sx * 0.9, 0.72, 0]} mat={M.hat!} half={half} />
+					))}
+				</>
+			) : null}
+			{L.hat?.type === 'bowler' ? (
+				<>
+					{/* bowler: stepped dome crown, narrow band, short brim */}
+					<B size={[1.24, 0.34, 1.24]} pos={[0, 0.86, 0]} mat={M.hat!} half={half} />
+					<B size={[1.0, 0.18, 1.0]} pos={[0, 1.1, 0]} mat={M.hat!} half={half} />
+					<B size={[0.7, 0.1, 0.7]} pos={[0, 1.22, 0]} mat={M.hat!} half={half} />
+					<B size={[1.28, 0.1, 1.28]} pos={[0, 0.74, 0]} mat={M.hatAcc!} half={half} />
+					<B size={[1.56, 0.06, 1.56]} pos={[0, 0.68, 0]} mat={M.hat!} half={half} />
+				</>
+			) : null}
+			{L.hat?.type === 'kepi' ? (
+				<>
+					{/* French gendarme kepi: tall flat-topped drum tipped forward, peak, chinstrap */}
+					<B size={[1.16, 0.62, 1.16]} pos={[0, 0.96, -0.04]} rot={[-0.12, 0, 0]} mat={M.hat!} half={half} />
+					<B size={[1.2, 0.08, 1.2]} pos={[0, 1.27, -0.08]} rot={[-0.12, 0, 0]} mat={M.hatAcc!} half={half} />
+					<B size={[1.22, 0.14, 1.22]} pos={[0, 0.7, 0]} mat={M.hatAcc!} half={half} />
+					<B size={[0.9, 0.06, 0.4]} pos={[0, 0.62, 0.76]} rot={[-0.25, 0, 0]} mat={M.hatAcc!} half={half} />
+					<B size={[0.24, 0.24, 0.06]} pos={[0, 0.98, 0.6]} mat={M.ear ?? M.hatAcc!} half={half} />
 				</>
 			) : null}
 			{L.hat?.type === 'headband' ? <B size={[1.28, 0.2, 1.28]} pos={[0, 0.45, 0]} mat={M.hat!} half={half} /> : null}
