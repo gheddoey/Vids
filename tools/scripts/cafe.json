@@ -1,0 +1,11 @@
+{
+ "gap": 0.2,
+ "keepGapBefore": {"3": 0.35},
+ "lines": [
+  {"text": "Every morning, this man ate the biggest breakfast in Paris."},
+  {"text": "And every morning, he walked out without paying."},
+  {"text": "So one day, the waiter chased him down the street."},
+  {"text": "Turns out, he'd bought the café."},
+  {"text": "Nobody told the waiter."}
+ ]
+}

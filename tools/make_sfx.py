@@ -1132,6 +1132,46 @@ def bed_lustig():
     return out
 
 
+def bed_cafe():
+    """Bright musette waltz for the 2D cafe test: accordion melody over oom-pah-pah, timed to
+    src/cafe/timing.json; stops dead before 'Nobody told the waiter' (a sad trombone is a separate cue)."""
+    import json
+    tm = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'src', 'cafe', 'timing.json')))
+    L = [l['s'] for l in tm['lines']]
+    dur = tm['duration'] + 1.0
+    beat = 60 / 168
+    out = np.zeros(int(SR * dur))
+
+    def reed(f, ln, amp):
+        tt = t_axis(ln)
+        x = sum(((tt * f * d) % 1 - 0.5) for d in (1.0, 1.004, 0.997, 2.0))
+        x = _lp(x, 3200) * (1 + 0.18 * np.sin(2 * np.pi * 6.5 * tt))
+        return x * env(ln, 0.02, ln * 0.6) * amp
+
+    def bass(f):
+        return pluck(f, 0.32, 0.3, int(f)) * 0.5
+
+    prog = [(98.0, (196.0, 246.9, 293.7)), (98.0, (196.0, 246.9, 293.7)), (73.4, (185.0, 220.0, 293.7)), (98.0, (196.0, 246.9, 293.7)),
+            (130.8, (261.6, 329.6, 392.0)), (98.0, (196.0, 246.9, 293.7)), (73.4, (185.0, 220.0, 261.6)), (98.0, (196.0, 246.9, 293.7))]
+    mel = [587.3, 659.3, 587.3, 493.9, 0, 392.0, 440.0, 493.9, 523.3, 587.3, 0, 0, 659.3, 587.3, 554.4, 587.3, 0, 440.0,
+           523.3, 493.9, 440.0, 392.0, 0, 0]
+    stop = L[4] - 0.08
+    i = 0
+    while i * beat < stop:
+        at = i * beat
+        bar = (i // 3) % len(prog)
+        root, ch = prog[bar]
+        if i % 3 == 0:
+            place(out, bass(root), at)
+        else:
+            place(out, reed(ch[0], beat * 0.7, 0.05) + reed(ch[1], beat * 0.7, 0.04) + reed(ch[2], beat * 0.7, 0.035), at)
+        m = mel[i % len(mel)]
+        if m and i >= 6:
+            place(out, reed(m, beat * 0.95, 0.09), at)
+        i += 1
+    return out
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     import sys
