@@ -28,7 +28,7 @@ export type Look = {
 	glasses?: string; hat?: Hat; hatColor?: string;
 	top: 'suit' | 'sweater' | 'uniform' | 'coat' | 'jacket'; topC: string; shirt: string; tie?: string; bowtie?: boolean;
 	pants: string; shoes: string; build?: number; belly?: number; height?: number; gloves?: string; stripes?: boolean;
-	headlamp?: boolean; badge?: boolean; scarf?: string;
+	headlamp?: boolean; badge?: boolean; scarf?: string; phones?: string;
 };
 export type Pose = {
 	x: number; y: number; s: number; flip: number;
@@ -528,6 +528,18 @@ export const Person: React.FC<{look: Look; p: Pose; f?: number; light?: number; 
 						<Head look={look} p={hp} light={light} f={onTwos(f)} rim={rim} />
 						<HairFront look={look} t={p.turn} />
 						<HatShape look={look} t={p.turn} />
+						{look.phones && (
+							<g>
+								<path d="M-70,-10 Q-80,-118 0,-122 Q80,-118 70,-10" stroke={OUTL} strokeWidth={20} fill="none" />
+								<path d="M-70,-10 Q-80,-118 0,-122 Q80,-118 70,-10" stroke={look.phones} strokeWidth={11} fill="none" />
+								{[-1, 1].map((sd) => (
+									<g key={sd}>
+										<rect x={sd * 74 - 18} y={-34} width={36} height={62} rx={14} fill={look.phones} stroke={OUTL} strokeWidth={4} />
+										<rect x={sd * 74 - (sd > 0 ? 22 : 6)} y={-24} width={8} height={42} rx={4} fill="#c9a24a" />
+									</g>
+								))}
+							</g>
+						)}
 						{look.headlamp && (
 							<g>
 								<path d={`M-66,-70 Q0,-90 66,-70`} stroke="#222" strokeWidth={10} fill="none" />
