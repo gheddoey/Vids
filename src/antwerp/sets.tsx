@@ -368,9 +368,8 @@ export const CrossSection: React.FC<{f: number; label?: number}> = ({f, label = 
 				<rect x={-W / 2} y={-2600} width={W} height={2600} fill="#9a958c" stroke={INK} strokeWidth={10} />
 				{[0, 1, 2, 3, 4, 5, 6].map((i) => fl(-2560 + i * 330, i))}
 				<rect x={-W / 2 + 60} y={-250} width={W - 120} height={250} fill="#c9c2b0" stroke={INK} strokeWidth={6} />
-				<text x={0} y={-90} textAnchor="middle" fontFamily={SIGNF} fontSize={70} fill="#2a2d33">
-					LOBBY
-				</text>
+				<rect x={-200} y={-200} width={400} height={180} fill="#2a2d33" stroke={INK} strokeWidth={5} />
+				{[-120, 0, 120].map((x) => <rect key={x} x={x - 30} y={-170} width={60} height={150} fill="#c9c4b4" stroke={INK} strokeWidth={4} />)}
 				<rect x={-W / 2 - 400} y={-20} width={W + 800} height={20} fill="#8a857c" />
 				{/* street people & a car */}
 				<g transform="translate(-1250 0) scale(0.32)">
@@ -716,6 +715,8 @@ export const Office: React.FC<{f: number; plate?: number}> = ({f, plate = 1}) =>
 				<rect x={-600} y={-480} width={340} height={480} fill="#5b3421" stroke={INK} strokeWidth={7} />
 				{[0, 1, 2].map((i) => <rect key={i} x={-580} y={-460 + i * 150} width={300} height={130} rx={6} fill="#6b3f27" stroke="#3a2015" strokeWidth={5} />)}
 				<rect x={540} y={-480} width={40} height={480} fill="#5b3421" stroke={INK} strokeWidth={6} />
+				<rect x={-262} y={-480} width={804} height={420} fill="#4e2c1b" stroke={INK} strokeWidth={6} />
+				<rect x={-240} y={-460} width={760} height={30} fill="#5b3421" />
 				{/* lamp */}
 				<g transform="translate(420 -540)">
 					<circle cx={-40} cy={-260} r={240} fill="url(#glowO)" opacity={0.7} />
@@ -1023,10 +1024,10 @@ export const Cell: React.FC<{f: number; bars?: number}> = ({f, bars = 0}) => (
 		</Prop>
 		{/* cell door bars in the foreground (slide in) */}
 		<Card x={bars * 0 - (1 - bars) * 1800} y={0} z={1100} vb={[-1000, -1900, 2000, 1900]} noDof res={0.5}>
-			{Array.from({length: 9}, (_, i) => (
+			{Array.from({length: 18}, (_, i) => (
 				<g key={i}>
-					<rect x={-960 + i * 240} y={-1900} width={46} height={1900} fill="#2e3036" stroke={INK} strokeWidth={6} />
-					<rect x={-950 + i * 240} y={-1900} width={10} height={1900} fill="#6a6e78" />
+					<rect x={-960 + i * 115} y={-1900} width={46} height={1900} fill="#2e3036" stroke={INK} strokeWidth={6} />
+					<rect x={-950 + i * 115} y={-1900} width={10} height={1900} fill="#6a6e78" />
 				</g>
 			))}
 			<rect x={-1000} y={-1200} width={2000} height={50} fill="#2e3036" stroke={INK} strokeWidth={6} />
