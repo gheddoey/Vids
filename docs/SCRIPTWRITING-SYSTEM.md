@@ -75,3 +75,13 @@ briefly why. Never pick one just because it sounds dramatic.
 Never write to fill time. Every second must make viewers curious, teach something, move the story,
 create emotion, reveal something important, or deliver a payoff. Always give the viewer a reason to stay.
 Write like a professional screenwriter, with a journalist's curiosity and a director's visual imagination.
+
+
+## Lessons from vidIQ research #2 (see docs/VIDIQ-RESEARCH-2.md)
+1. Line 1 = whole premise in one sentence with a concrete object + absurd action (not an abstract superlative).
+2. Stakes stated by ~5 s.
+3. One hero object carries the story; return to it, never list.
+4. Suspense via near-misses / waiting ("walked right past it").
+5. One plain-spoken "how it works" beat.
+6. Spoken connectors ("So,", "You see,", "Then,"), no staccato fact lists.
+7. End on the opening object with a twist line.
