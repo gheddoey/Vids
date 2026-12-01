@@ -15,7 +15,7 @@ const dk = (c: string, t = 0.28) => mix(c, '#1a0f14', t);
 const lt = (c: string, t = 0.25) => mix(c, '#fff6e6', t);
 
 export type Hair = 'short' | 'slick' | 'bald' | 'long' | 'curly' | 'cropped' | 'bob' | 'none';
-export type Hat = 'none' | 'beanie' | 'flatcap' | 'peaked' | 'fedora';
+export type Hat = 'none' | 'beanie' | 'flatcap' | 'peaked' | 'fedora' | 'bobby' | 'deerstalker';
 export type Mouth = 'closed' | 'smile' | 'smirk' | 'frown' | 'open' | 'talkA' | 'talkB' | 'o' | 'grin' | 'grit';
 export type Eyes = 'open' | 'half' | 'closed' | 'wide' | 'squint';
 export type Hand = 'relax' | 'fist' | 'point' | 'open' | 'hold';
@@ -366,6 +366,27 @@ const HatShape: React.FC<{look: Look; t: number}> = ({look, t}) => {
 					<rect x={-66} y={-70} width={132} height={16} fill={d} stroke={OUTL} strokeWidth={2.6} />
 					<path d={`M-58,-56 Q${fx},-30 58,-56 Q${fx},-44 -58,-56Z`} fill="#111" stroke={OUTL} strokeWidth={2.6} />
 					<path d={`M${fx - 8},-110 l8,-8 l8,8 l-3,12 l-10,0Z`} fill="#e2c15a" stroke={OUTL} strokeWidth={1.8} />
+				</g>
+			);
+		case 'bobby':
+			return (
+				<g>
+					<path d={`M-70,-50 Q-80,-150 -40,-196 Q${fx},-232 40,-196 Q80,-150 70,-50Z`} fill={c} stroke={OUTL} strokeWidth={3.4} />
+					<path d={`M-78,-52 Q${fx},-36 78,-52 L80,-40 Q${fx},-24 -80,-40Z`} fill={d} stroke={OUTL} strokeWidth={3} />
+					<circle cx={fx} cy={-226} r={10} fill="#c9ccd6" stroke={OUTL} strokeWidth={2.4} />
+					<path d={`M${fx - 18},-130 l18,-26 l18,26 l-6,24 l-24,0Z`} fill="#d8dce4" stroke={OUTL} strokeWidth={2.4} />
+					<path d={`M-44,-170 Q-50,-120 -40,-70`} stroke={l} strokeWidth={5} fill="none" opacity={0.6} />
+				</g>
+			);
+		case 'deerstalker':
+			return (
+				<g>
+					<path d={`M-66,-56 Q-72,-130 ${fx},-134 Q72,-130 66,-56Z`} fill={c} stroke={OUTL} strokeWidth={3.4} />
+					<path d={`M-66,-60 Q${fx},-40 66,-60 L60,-46 Q${fx},-30 -60,-46Z`} fill={d} stroke={OUTL} strokeWidth={2.6} />
+					{[-1, 1].map((sd) => <path key={sd} d={`M${sd * 60},-70 Q${sd * 78},-40 ${sd * 66},-6 L${sd * 52},-30Z`} fill={c} stroke={OUTL} strokeWidth={2.6} />)}
+					{Array.from({length: 6}, (_, i) => <line key={i} x1={-50 + i * 20} y1={-126} x2={-56 + i * 22} y2={-60} stroke={d} strokeWidth={2} />)}
+					{Array.from({length: 4}, (_, i) => <line key={`h${i}`} x1={-62} y1={-118 + i * 16} x2={62} y2={-118 + i * 16} stroke={d} strokeWidth={1.6} />)}
+					<circle cx={fx} cy={-134} r={7} fill={d} stroke={OUTL} strokeWidth={2} />
 				</g>
 			);
 		case 'fedora':

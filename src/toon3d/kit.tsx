@@ -94,9 +94,14 @@ export const TSphere: React.FC<Common & {r: number}> = ({pos = [0, 0, 0], r, col
 	</group>
 );
 /** Flat textured panel (pictures, screens, window views); facing +z. */
-export const TPanel: React.FC<{pos?: V3; rot?: V3; w: number; h: number; map: THREE.Texture; basic?: boolean; ol?: number}> = ({pos = [0, 0, 0], rot = [0, 0, 0], w, h, map, basic, ol = 0}) => (
+const ALPHA = new Map<string, THREE.Material>();
+const alphaMat = (map: THREE.Texture) => {
+	if (!ALPHA.has(map.uuid)) ALPHA.set(map.uuid, new THREE.MeshToonMaterial({map, gradientMap: gradient(), transparent: true, alphaTest: 0.05, depthWrite: false}));
+	return ALPHA.get(map.uuid)!;
+};
+export const TPanel: React.FC<{pos?: V3; rot?: V3; w: number; h: number; map: THREE.Texture; basic?: boolean; ol?: number; alpha?: boolean}> = ({pos = [0, 0, 0], rot = [0, 0, 0], w, h, map, basic, ol = 0, alpha}) => (
 	<group position={pos} rotation={rot}>
-		<mesh receiveShadow material={basic ? new THREE.MeshBasicMaterial({map, toneMapped: false}) : toon('#ffffff', map)}>
+		<mesh receiveShadow material={alpha ? alphaMat(map) : basic ? new THREE.MeshBasicMaterial({map, toneMapped: false}) : toon('#ffffff', map)}>
 			<planeGeometry args={[w, h]} />
 		</mesh>
 		{ol > 0 && (

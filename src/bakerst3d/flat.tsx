@@ -31,7 +31,7 @@ const SashFrame: React.FC<{pos: V3; w: number; h: number; c?: string}> = ({pos, 
 	</group>
 );
 
-export const Flat: React.FC<{f: number; tex: FlatTex; outside?: boolean; needle?: number; rings?: number}> = ({f, tex, outside = true, needle, rings}) => {
+export const Flat: React.FC<{f: number; tex: FlatTex; outside?: boolean; needle?: number; rings?: number; rec?: number; phoneUp?: boolean}> = ({f, tex, outside = true, needle, rings, rec = 0, phoneUp = false}) => {
 	const books = React.useMemo(() => Array.from({length: 4 * 11}, (_, i) => ({r: Math.floor(i / 11), c: i % 11, h: 0.24 + rnd(i) * 0.1, col: ['#7a2a2a', '#2f5a8a', '#c9a24a', '#3f7a4a', '#5a3a6a', '#b8643a'][Math.floor(rnd(i + 9) * 6)]})), []);
 	return (
 		<group>
@@ -88,10 +88,13 @@ export const Flat: React.FC<{f: number; tex: FlatTex; outside?: boolean; needle?
 					<TBox pos={[0, -0.01, 0]} size={[0.44, 0.012, 0.32]} color="#7a2a1a" ol={0.006} />
 					<TBox pos={[0.05, 0.02, 0.02]} size={[0.18, 0.012, 0.012]} color="#e8c35a" ol={0.004} />
 				</group>
-				{/* mug */}
-				<group position={[0.62, 0.785, 0.05]}>
-					<TCyl pos={[0, 0.06, 0]} r={0.045} h={0.12} color="#e8e0cc" ol={0.008} />
-					<TCyl pos={[0, 0.07, 0]} r={0.046} h={0.03} color="#2f5a8a" ol={0} />
+				{/* reel-to-reel tape recorder (lies flat, reels on top) */}
+				<group position={[0.5, 0.785, 0.08]} rotation={[0, -0.2, 0]}>
+					<TapeDeck f={f} rec={rec} />
+				</group>
+				{/* telephone */}
+				<group position={[0.05, 0.785, -0.28]} rotation={[0, 0.3, 0]}>
+					<Phone lifted={phoneUp} />
 				</group>
 				{/* desk lamp */}
 				<group position={[0.78, 0.785, -0.2]}>
@@ -222,3 +225,38 @@ export const RadioSet: React.FC<{f: number; tex: THREE.Texture; needle?: number;
 		</group>
 	);
 };
+
+/** Reel-to-reel deck lying flat. rec: 0 = stopped, >0 = recording (reels spin, red lamp). */
+export const TapeDeck: React.FC<{f: number; rec?: number}> = ({f, rec = 0}) => (
+	<group>
+		<TBox pos={[0, 0.06, 0]} size={[0.46, 0.12, 0.34]} color="#c9c4b4" ol={0.01} />
+		<TBox pos={[0, 0.121, 0.02]} size={[0.42, 0.004, 0.22]} color="#2a2a2e" ol={0} />
+		{[-0.11, 0.11].map((x) => (
+			<group key={x} position={[x, 0.14, 0.0]} rotation={[0, rec > 0 ? -f * 0.25 : 0, 0]}>
+				<TCyl r={0.09} h={0.012} color="#8a8e96" ol={0.006} />
+				<TCyl pos={[0, 0.008, 0]} r={0.068} h={0.01} color="#2e2018" ol={0} />
+				<TCyl pos={[0, 0.012, 0]} r={0.03} h={0.01} color="#b8bcc4" ol={0.003} />
+				{[0, 2.09, 4.19].map((a) => <TCyl key={a} pos={[Math.cos(a) * 0.05, 0.016, Math.sin(a) * 0.05]} r={0.012} h={0.006} color="#1a1a1e" ol={0} />)}
+			</group>
+		))}
+		{[-0.12, -0.06, 0, 0.06].map((x) => <TBox key={x} pos={[x, 0.125, 0.14]} size={[0.045, 0.02, 0.035]} color="#e8e4d8" ol={0.004} />)}
+		<TBox pos={[0.12, 0.125 - (rec > 0 ? 0.008 : 0), 0.14]} size={[0.05, 0.02, 0.035]} color="#c0242f" ol={0.004} />
+		<mesh position={[0.19, 0.13, 0.14]} material={glow(rec > 0 ? '#ff3a2a' : '#4a1a1a')}>
+			<sphereGeometry args={[0.012, 10, 8]} />
+		</mesh>
+		{rec > 0 && <pointLight position={[0.19, 0.18, 0.18]} color="#ff3a2a" intensity={0.3} distance={0.6} />}
+	</group>
+);
+/** Rotary telephone. lifted = receiver off the cradle (hidden; it is in the character's hand). */
+export const Phone: React.FC<{lifted?: boolean}> = ({lifted}) => (
+	<group>
+		<TBox pos={[0, 0.05, 0]} size={[0.2, 0.1, 0.22]} color="#1a1a1e" ol={0.008} />
+		<TCyl pos={[0, 0.1, 0.04]} rot={[0.3, 0, 0]} r={0.065} h={0.01} color="#e8e4d8" ol={0.004} />
+		{!lifted && (
+			<group position={[0, 0.13, -0.02]}>
+				<TBox size={[0.24, 0.035, 0.05]} color="#1a1a1e" ol={0.006} />
+				{[-0.1, 0.1].map((x) => <TBox key={x} pos={[x, -0.015, 0]} size={[0.06, 0.03, 0.07]} color="#1a1a1e" ol={0.006} />)}
+			</group>
+		)}
+	</group>
+);

@@ -466,13 +466,13 @@ const ShotTunnel: FC = ({f}) => {
 		</Stage3D>
 	);
 };
-const Pick: React.FC = () => (
+export const Pick: React.FC = () => (
 	<g transform="translate(0 20) rotate(180)">
 		<rect x={-8} y={-10} width={16} height={300} fill="#8a6a42" stroke={OUTL} strokeWidth={4} />
 		<path d="M-120,-20 Q0,-60 120,-20 L110,0 Q0,-36 -110,0Z" fill="#8a8e96" stroke={OUTL} strokeWidth={5} />
 	</g>
 );
-const Bucket: React.FC = () => (
+export const Bucket: React.FC = () => (
 	<g transform="translate(0 150)">
 		<path d="M-70,-110 L70,-110 L56,40 L-56,40Z" fill="#6a6e76" stroke={OUTL} strokeWidth={5} />
 		<ellipse cx={0} cy={-110} rx={70} ry={16} fill="#4a3424" stroke={OUTL} strokeWidth={4} />

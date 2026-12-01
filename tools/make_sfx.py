@@ -1314,6 +1314,58 @@ def bed_antwerp():
     return out
 
 
+def bed_baker():
+    """Baker Street bed timed to src/bakerst/timing.json: a low radio-static pad under the hook, then a cool
+    walking-bass heist groove from L2, a thin ticking pulse for the police search, silence before the wall
+    message, soft vibes for the ending."""
+    import json
+    tm = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'src', 'bakerst', 'timing.json')))
+    L = [l['s'] for l in tm['lines']]
+    words16 = tm['lines'][16]['words']
+    msg = words16[10]['s']
+    dur = tm['duration'] + 1.2
+    beat = 60 / 100
+    out = np.zeros(int(SR * dur))
+    tt = t_axis(L[2])
+    out[:len(tt)] += band(noise(L[2]), 300, 2400)[:len(tt)] * 0.03 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.5 * tt))
+    bassline = [73.4, 87.3, 98.0, 110.0, 65.4, 82.4, 98.0, 103.8, 58.3, 73.4, 87.3, 98.0, 65.4, 77.8, 92.5, 110.0]
+    chords = [(293.7, 349.2, 440.0), (261.6, 329.6, 392.0), (233.1, 293.7, 349.2), (246.9, 311.1, 370.0)]
+
+    def vib(fs, ln=0.9, amp=0.04):
+        t2 = t_axis(ln)
+        x = sum(np.sin(2 * np.pi * f * t2) + 0.2 * np.sin(2 * np.pi * f * 4 * t2) for f in fs)
+        return x * env(ln, 0.003, ln * 0.9) * (1 + 0.3 * np.sin(2 * np.pi * 5.5 * t2)) * amp
+
+    def hat(amp=0.05):
+        return band(noise(0.06), 6000, 14000) * env(0.06, 0.001, 0.05) * amp
+
+    i = 0
+    t0 = L[2] - 0.1
+    while t0 + i * beat / 2 < dur - 0.4:
+        a = t0 + i * beat / 2
+        step = i % 16
+        bar = (i // 8) % 4
+        if msg - 0.6 <= a < L[17]:
+            i += 1
+            continue
+        search = L[10] <= a < L[13]
+        ending = a >= L[18]
+        if ending:
+            if step % 8 == 0:
+                place(out, vib(chords[bar], 1.6, 0.035), a)
+            i += 1
+            continue
+        if step % 2 == 0 and not search:
+            place(out, pluck(bassline[(i // 2) % 16], 0.4, 0.3, i) * 0.5, a)
+        if search and step % 2 == 0:
+            place(out, pluck(55.0, 0.25, 0.4, i) * 0.4, a)
+        place(out, hat(0.035 if step % 2 else 0.055), a)
+        if not search and step in (2, 10):
+            place(out, vib(chords[bar], 0.8), a)
+        i += 1
+    return out
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     import sys
