@@ -18,6 +18,8 @@ import {DBCOOPER_FRAMES, DBCooper} from './dbcooper/DBCooper';
 import {LUSTIG_FRAMES, Lustig} from './lustig/Lustig';
 import {CAFE_FRAMES, Cafe} from './cafe/Cafe';
 import {ANTWERP_FRAMES, Antwerp} from './antwerp/Antwerp';
+import {RealTest} from './real/RealTest';
+import {RealScene} from './real/RealScene';
 import {CAFE25_FRAMES, Cafe25} from './cafe/Cafe25';
 import {Test25} from './cafe/Test25';
 
@@ -30,6 +32,8 @@ export const Root: React.FC = () => (
 		<Composition id="DBCooper" component={DBCooper} durationInFrames={DBCOOPER_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Test25" component={Test25} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{s: 1.35, mode: 0}} />
 		<Composition id="Cafe25" component={Cafe25} durationInFrames={CAFE25_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="RealScene" component={RealScene} durationInFrames={210} fps={30} width={1080} height={1920} />
+		<Composition id="RealTest" component={RealTest} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={{sheet: 0}} />
 		<Composition id="Antwerp" component={Antwerp} durationInFrames={ANTWERP_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Cafe" component={Cafe} durationInFrames={CAFE_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Lustig" component={Lustig} durationInFrames={LUSTIG_FRAMES} fps={30} width={1080} height={1920} />
