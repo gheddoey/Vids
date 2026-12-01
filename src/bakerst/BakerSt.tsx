@@ -36,7 +36,7 @@ const DIGGER2: Look = {skin: '#e6bc98', hair: '#8a6a3a', hairStyle: 'curly', eye
 	top: 'sweater', topC: '#5a3a2a', shirt: '#5a3a2a', pants: '#3a3428', shoes: '#2a1e14', build: 0.95};
 
 // ------------------------------------------------------------------ props
-const Radio: React.FC<{f: number; on?: number}> = ({f, on = 1}) => {
+export const Radio: React.FC<{f: number; on?: number}> = ({f, on = 1}) => {
 	const needle = -50 + ((f * 1.6) % 100);
 	return (
 		<g>
@@ -394,7 +394,7 @@ const ShotRooftop: FC = ({f}) => {
 		</Stage3D>
 	);
 };
-const WalkieTalkie: React.FC = () => (
+export const WalkieTalkie: React.FC = () => (
 	<g transform="translate(0 40) rotate(180)">
 		<rect x={-34} y={-40} width={68} height={150} rx={10} fill="#2a2a2a" stroke={OUTL} strokeWidth={5} />
 		<rect x={-10} y={-120} width={8} height={84} fill="#555" stroke={OUTL} strokeWidth={2} />
