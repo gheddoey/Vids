@@ -305,7 +305,7 @@ export const ILease: React.FC<{f: number}> = ({f}) => {
 export const ICalendar: React.FC<{f: number}> = ({f}) => {
 	const yrs = ['2001', '2002', '2003'];
 	const idx = Math.min(2, Math.floor(f / 11));
-	const tear = clamp((f % 11) / 7);
+	const tear = f >= 22 ? 0 : clamp((f % 11) / 7);
 	return (
 		<Frame f={f} n={34} z0={1.0} z1={1.08} bg={<rect width={1080} height={1920} fill="#e3dccb" />} blur={0}>
 			<rect width={1080} height={1920} fill="#e3dccb" />

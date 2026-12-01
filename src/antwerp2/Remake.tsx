@@ -284,13 +284,13 @@ const S_RecPov: FC = ({f}) => {
 	);
 };
 const CREW: [Look, number][] = [
-	[SPEEDY, -560],
-	[GENIUS, -200],
-	[MONSTER, 180],
-	[KEYS, 520],
+	[SPEEDY, -400],
+	[GENIUS, -135],
+	[MONSTER, 140],
+	[KEYS, 400],
 ];
 const S_Crew: FC = ({f}) => {
-	const c = cam(f, {x: 0, y: -760, z: 2300, pitch: -2}, {x: 0, y: -760, z: 2050, pitch: -2}, 0, 42);
+	const c = cam(f, {x: 0, y: -800, z: 1750, pitch: -2}, {x: 0, y: -800, z: 1550, pitch: -2}, 0, 42);
 	const zz = (i: number) => ramp(f, 0, 42, -700, -100) + i * 50;
 	return (
 		<Stage3D cam={c} bg="#000" ground={[...corridorPolys(1), ...CREW.map(([, x], i) => ({pts: quadXZ(x - 220, x + 220, zz(i) + 40, zz(i) + 520), fill: '#fff3c8', op: 0.16}))]}>
@@ -299,7 +299,7 @@ const S_Crew: FC = ({f}) => {
 				const wk = rwalk(f + i * 5, 0.8);
 				return (
 					<React.Fragment key={i}>
-						<RActor look={lk} z={zz(i)} f={f} dim={0.12} light={0.4} rim="#9ad0ff" p={{...P(f, [{f: 0, eyes: i === 0 ? 'wide' : 'half', mouth: i === 0 ? 'grit' : 'closed', brow: 0.6, sweat: i === 0 ? 1 : 0, turn: 0}]), ...wk, x, s: S0 * (lk.build ?? 1) ** 0.2} as Pose} holdR={i === 1 ? <g transform="translate(0 60) scale(0.7)"><Hairspray /></g> : i === 3 ? <g transform="translate(0 70) scale(0.5)"><Key /></g> : undefined} />
+						<RActor look={lk} z={zz(i)} f={f} dim={0.04} light={0.4} rim="#9ad0ff" p={{...P(f, [{f: 0, eyes: i === 0 ? 'wide' : 'half', mouth: i === 0 ? 'grit' : 'closed', brow: 0.6, sweat: i === 0 ? 1 : 0, turn: 0}]), ...wk, x, s: S0 * (lk.build ?? 1) ** 0.2} as Pose} holdR={i === 1 ? <g transform="translate(0 60) scale(0.7)"><Hairspray /></g> : i === 3 ? <g transform="translate(0 70) scale(0.5)"><Key /></g> : undefined} />
 						{lk.headlamp && <Beam x={x} y={-1020} z={zz(i) + 30} r={150} op={0.45} />}
 					</React.Fragment>
 				);
@@ -459,7 +459,7 @@ const S_Dump: FC = ({f}) => {
 	const run = f > th + 14 ? rwalk(f, 1.6) : {};
 	const x = f > th + 14 ? ramp(f, th + 14, th + 50, -200, 1200, 'in') : -200;
 	const by = ramp(f, th, th + 18, 0, 1);
-	const c = cam(f, {x: -100, y: -800, z: 1700}, {x: 100, y: -800, z: 1550}, 0, 61);
+	const c = cam(f, {x: -100, y: -820, z: 1350}, {x: 100, y: -820, z: 1250}, 0, 61);
 	return (
 		<Stage3D cam={c} bg={NIGHT_BG} ground={forestPolys(true, [x + 300, 300])}>
 			<Forest night f={f} />
@@ -538,7 +538,7 @@ const S_Sand: FC = ({f}) => {
 	);
 };
 const S_Cell: FC = ({f}) => {
-	const c = cam(f, {x: -250, y: -820, z: 2000}, {x: -300, y: -820, z: 1800}, 0, 46);
+	const c = cam(f, {x: -280, y: -860, z: 1500}, {x: -300, y: -860, z: 1350}, 0, 46);
 	return (
 		<Stage3D cam={{...c, x: c.x + (f > 8 && f < 16 ? Math.sin(f * 3) * 12 : 0)}} bg="#000" ground={cellPolys()}>
 			<Cell f={f} bars={ramp(f, 0, 8, 0, 1, 'in')} />
@@ -569,7 +569,7 @@ const S_Lunch: FC = ({f}) => {
 		{f: lunch - 4, eyes: 'wide', mouth: 'o', browUp: 1, e: 'back'},
 		{f: lunch + 20, eyes: 'closed', mouth: 'frown', tilt: -6, brow: -0.4},
 	]);
-	const c = cam(f, {x: -180, y: -860, z: 1900}, {x: -200, y: -880, z: 1250}, 0, lunch + 10, 'io');
+	const c = cam(f, {x: -190, y: -870, z: 1450}, {x: -200, y: -880, z: 1150}, 0, lunch + 10, 'io');
 	return (
 		<Stage3D cam={c} bg="#000" ground={cellPolys()}>
 			<Cell f={f} bars={0} />

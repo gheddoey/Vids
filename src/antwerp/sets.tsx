@@ -889,12 +889,6 @@ export const CarFrontFG: React.FC<{f: number}> = ({f}) => {
 					const x = (rnd(i) - 0.5) * 2000, y = -650 + rnd(i + 3) * 1100;
 					return <ellipse key={i} cx={x} cy={y + ((f * 4 + i * 9) % 30)} rx={8} ry={12} fill="rgba(200,220,255,0.35)" />;
 				})}
-				{[-500, 400].map((x, i) => (
-					<g key={x} transform={`rotate(${(i ? -1 : 1) * wiper} ${x} 500)`}>
-						<path d={`M${x},500 L${x - 60},-300`} stroke={INK} strokeWidth={22} strokeLinecap="round" />
-						<path d={`M${x},500 L${x - 60},-300`} stroke="#2a2a30" strokeWidth={10} strokeLinecap="round" />
-					</g>
-				))}
 			</Card>
 		</>
 	);
