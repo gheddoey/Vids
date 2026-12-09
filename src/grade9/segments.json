@@ -1,177 +1,1135 @@
 [
- {"part": 0, "kind": "hook", "head": "CHANGE YOUR MIND", "lines": [
-  "Every ad you scroll past, every speech, and every essay your teacher hands back is trying to do one thing: change your mind.",
-  "In the next few minutes, you'll learn exactly how they do it, and how to do it yourself."],
-  "items": [{"t": "chips", "v": ["Ads", "Speeches", "Essays"]}, {"t": "big", "v": "How they do it. How YOU do it.", "at": 1}]},
- {"part": 0, "kind": "title", "head": "GRADE 9 ENGLISH", "sub": "THE COMPLETE REVIEW", "lines": [
-  "This is your complete Grade 9 English review."],
-  "items": [{"t": "chips", "v": ["Sentences", "Claims", "Argumentation", "Persuasion", "Propaganda"]}]},
-
- {"part": 1, "kind": "part", "head": "SENTENCE STRUCTURES", "sub": "PART 1", "lines": ["Part one. Sentence structures."], "items": []},
- {"part": 1, "head": "SENTENCE", "lines": [
-  "Before you can persuade anyone, you need sentences that actually work.",
-  "A sentence has a subject, who or what it's about, and a verb, the action.",
-  "It also has to express a complete thought."],
-  "items": [{"t": "check", "v": ["Subject: who or what it's about", "Verb: the action"], "at": 1}, {"t": "check", "v": ["A complete thought"], "at": 2}]},
- {"part": 1, "head": "FRAGMENT", "lines": [
-  "If it's missing any of those, it's a fragment.",
-  "\"Because it started to rain.\" That's a fragment.",
-  "It leaves you asking, so what happened?",
-  "\"I went inside because it started to rain.\" Now it's a sentence."],
-  "items": [{"t": "text", "v": "Missing a subject, a verb, or a **complete thought**."}, {"t": "ex", "v": "[d:Because it started to rain.]", "tag": "FRAGMENT", "ok": false, "at": 1}, {"t": "big", "v": "...so what happened?", "at": 2}, {"t": "ex", "v": "[i:I went inside] [d:because it started to rain.]", "tag": "SENTENCE", "ok": true, "at": 3}]},
- {"part": 1, "head": "CLAUSES", "lines": [
-  "That brings us to clauses.",
-  "An independent clause has a subject and a verb, and it can stand alone.",
-  "\"Jim studied for his chemistry quiz.\"",
-  "A dependent clause also has a subject and a verb, but it can't stand alone.",
-  "It usually starts with a marker word like when, because, although, while, if, or since.",
-  "\"When Jim studied for his chemistry quiz.\" When he studied, what happened?"],
-  "items": [{"t": "text", "v": "**Independent** clause: subject + verb, **stands alone**.", "at": 1}, {"t": "ex", "v": "[i:Jim studied for his chemistry quiz.]", "tag": "INDEPENDENT", "ok": true, "at": 2}, {"t": "text", "v": "**Dependent** clause: subject + verb, **can't stand alone**.", "at": 3}, {"t": "chips", "v": ["when", "because", "although", "while", "if", "since"], "at": 4}, {"t": "ex", "v": "[d:When Jim studied for his chemistry quiz.]", "tag": "DEPENDENT", "ok": false, "at": 5}]},
- {"part": 1, "head": "4 STRUCTURES", "lines": ["Mix those clauses, and you get the four sentence structures."],
-  "items": [{"t": "chips", "v": ["Simple", "Compound", "Complex", "Compound-Complex"]}]},
- {"part": 1, "head": "SIMPLE", "lines": ["A simple sentence has one independent clause.", "\"The teacher explains the lesson.\""],
-  "items": [{"t": "formula", "v": ["INDEPENDENT"]}, {"t": "ex", "v": "[i:The teacher explains the lesson.]", "at": 1}]},
- {"part": 1, "head": "COMPOUND", "lines": [
-  "A compound sentence joins two independent clauses with a coordinating conjunction.",
-  "Remember FANBOYS: for, and, nor, but, or, yet, so.",
-  "\"The teacher explains the lesson, and the students take notes.\""],
-  "items": [{"t": "formula", "v": ["INDEPENDENT", "+ FANBOYS +", "INDEPENDENT"]}, {"t": "fanboys", "at": 1}, {"t": "ex", "v": "[i:The teacher explains the lesson,] [c:and] [i:the students take notes.]", "at": 2}]},
- {"part": 1, "head": "COMPLEX", "lines": [
-  "A complex sentence has one independent clause and at least one dependent clause.",
-  "\"Although the bell rang, the teacher kept explaining.\""],
-  "items": [{"t": "formula", "v": ["INDEPENDENT", "+", "DEPENDENT"]}, {"t": "ex", "v": "[d:Although the bell rang,] [i:the teacher kept explaining.]", "at": 1}]},
- {"part": 1, "head": "COMPOUND-COMPLEX", "size": 0.8, "lines": [
-  "And a compound-complex sentence has at least two independent clauses and at least one dependent clause.",
-  "\"Although the bell rang, the teacher kept explaining, and nobody complained.\""],
-  "items": [{"t": "formula", "v": ["2+ INDEPENDENT", "+", "DEPENDENT"]}, {"t": "ex", "v": "[d:Although the bell rang,] [i:the teacher kept explaining,] [c:and] [i:nobody complained.]", "at": 1}]},
- {"part": 1, "head": "MIX ALL FOUR", "lines": ["Good writers mix all four. Variety keeps your reader awake."],
-  "items": [{"t": "chips", "v": ["Simple", "Compound", "Complex", "Compound-Complex"]}, {"t": "big", "v": "Variety keeps readers awake."}]},
-
- {"part": 2, "kind": "part", "head": "CLAIMS", "sub": "PART 2", "lines": ["Part two. Claims."], "items": []},
- {"part": 2, "head": "CLAIM", "lines": [
-  "A claim is the central statement of a text.",
-  "It's the point the writer tries to prove with details, explanations, and evidence.",
-  "There are three types."],
-  "items": [{"t": "text", "v": "The **central statement** of a text."}, {"t": "chips", "v": ["Details", "Explanations", "Evidence"], "at": 1}, {"t": "chips", "v": ["FACT", "POLICY", "VALUE"], "at": 2, "style": "big"}]},
- {"part": 2, "head": "CLAIM OF FACT", "lines": [
-  "A claim of fact says that something existed, exists, or will exist, and it can be proven or disproven with evidence.",
-  "\"Water boils at one hundred degrees Celsius at sea level.\""],
-  "items": [{"t": "chips", "v": ["Past", "Present", "Future"]}, {"t": "text", "v": "Can be **proven or disproven** with evidence."}, {"t": "quote", "v": "Water boils at 100°C at sea level.", "at": 1}]},
- {"part": 2, "head": "CLAIM OF POLICY", "lines": [
-  "A claim of policy says that an action must be taken to solve a problem.",
-  "Look for words like should, must, and ought to.",
-  "\"Smoking should be banned in all public places.\""],
-  "items": [{"t": "text", "v": "An **action must be taken** to solve a problem."}, {"t": "chips", "v": ["should", "must", "ought to"], "at": 1}, {"t": "quote", "v": "Smoking **should** be banned in all public places.", "at": 2}]},
- {"part": 2, "head": "CLAIM OF VALUE", "lines": [
-  "A claim of value is based on preference.",
-  "It judges something as good or bad, better or worse.",
-  "\"Democracy is the best form of government.\""],
-  "items": [{"t": "text", "v": "Based on **preference**."}, {"t": "chips", "v": ["good / bad", "better / worse"], "at": 1}, {"t": "quote", "v": "Democracy is the **best** form of government.", "at": 2}]},
- {"part": 2, "head": "QUICK TEST", "lines": [
-  "Here's a quick test.",
-  "Can you check it? It's fact.",
-  "Does it demand action? It's policy.",
-  "Does it judge? It's value."],
-  "items": [{"t": "qa", "q": "Can you check it?", "a": "FACT", "at": 1}, {"t": "qa", "q": "Does it demand action?", "a": "POLICY", "at": 2}, {"t": "qa", "q": "Does it judge?", "a": "VALUE", "at": 3}]},
- {"part": 2, "head": "A GOOD CLAIM IS", "lines": ["And a good claim is always debatable, specific, interesting, and logical."],
-  "items": [{"t": "check", "v": ["Debatable", "Specific", "Interesting", "Logical"], "words": ["debatable", "specific", "interesting", "logical."]}]},
-
- {"part": 3, "kind": "part", "head": "ARGUMENTATION", "sub": "PART 3", "lines": ["Part three. Argumentation."], "items": []},
- {"part": 3, "head": "ARGUMENT", "lines": [
-  "An argument isn't a fight.",
-  "It's a claim, the reasons behind it, and the evidence that supports it.",
-  "Writers use four main techniques to build one."],
-  "items": [{"t": "big", "v": "Not a fight."}, {"t": "formula", "v": ["CLAIM", "REASONS", "EVIDENCE"], "at": 1}, {"t": "chips", "v": ["Analogy", "Comparison & Contrast", "Definition", "Analysis"], "at": 2}]},
- {"part": 3, "head": "ANALOGY", "lines": [
-  "Analogy compares your issue to something familiar.",
-  "\"Parents make the final decisions in a family, so maybe leaders should act like parents too.\"",
-  "Analogies are powerful, but always check whether the comparison really fits."],
-  "items": [{"t": "text", "v": "Compares your issue to **something familiar**."}, {"t": "quote", "v": "Parents make the final decisions in a family, so maybe leaders should act like parents too.", "at": 1}, {"t": "big", "v": "Does the comparison really fit?", "at": 2}]},
- {"part": 3, "head": "COMPARE & CONTRAST", "size": 0.85, "lines": [
-  "Comparison and contrast shows how two things are alike and different.",
-  "London and Washington, D.C. are both capital cities, but London is almost two thousand years old, while Washington has only existed since the late seventeen hundreds."],
-  "items": [{"t": "text", "v": "How two things are **alike** and **different**."}, {"t": "cols", "at": 1, "v": [{"h": "LONDON", "b": ["Capital city", "Almost 2,000 years old"]}, {"h": "WASHINGTON, D.C.", "b": ["Capital city", "Since the late 1700s"]}]}]},
- {"part": 3, "head": "DEFINITION", "lines": ["Definition explains exactly what a term means, often by quoting an expert, and then builds the argument on that meaning."],
-  "items": [{"t": "text", "v": "Explains **exactly what a term means**."}, {"t": "formula", "v": ["EXPERT MEANING", "ARGUMENT"]}]},
- {"part": 3, "head": "ANALYSIS", "lines": ["Analysis takes one part from the whole and examines it closely to prove the point."],
-  "items": [{"t": "text", "v": "Takes **one part from the whole** and examines it closely."}, {"t": "formula", "v": ["WHOLE", "ONE PART", "PROOF"]}]},
- {"part": 3, "head": "ARGUMENTATIVE ESSAY", "size": 0.8, "lines": ["Now, the argumentative essay. It has three parts."],
-  "items": [{"t": "formula", "v": ["INTRODUCTION", "BODY", "CONCLUSION"]}]},
- {"part": 3, "head": "INTRODUCTION", "lines": ["The introduction presents the problem, gives background information, and states your thesis, your main claim."],
-  "items": [{"t": "check", "v": ["The problem", "Background information", "Thesis: your main claim"], "words": ["problem,", "background", "thesis,"]}]},
- {"part": 3, "head": "BODY", "lines": [
-  "The body gives your reasons, one per paragraph.",
-  "Each reason sits in a topic sentence and is backed up by examples, statistics, personal experiences, or quotations.",
-  "Strong essays also include a counterargument, what the other side says, followed by a rebuttal, which explains why your side still wins."],
-  "items": [{"t": "text", "v": "**One reason per paragraph**, stated in a topic sentence."}, {"t": "chips", "v": ["Examples", "Statistics", "Experiences", "Quotations"], "at": 1}, {"t": "formula", "v": ["COUNTERARGUMENT", "REBUTTAL"], "at": 2}]},
- {"part": 3, "head": "CONCLUSION", "lines": [
-  "The conclusion restates your position strongly, reviews your main points, and tells your reader what to do next.",
-  "Always answer the question: so what?"],
-  "items": [{"t": "check", "v": ["Restate your position", "Review main points", "Call to action"], "words": ["restates", "reviews", "tells"]}, {"t": "big", "v": "SO WHAT?", "at": 1}]},
- {"part": 3, "head": "3 PATTERNS", "lines": [
-  "You can organize your pros and cons in three patterns.",
-  "Pattern one: topic sentence, pros, then cons and refutations, then conclusion.",
-  "Pattern two flips it: cons and refutations first, then the pros.",
-  "Pattern three is the simplest: only the cons and your refutations, then the conclusion."],
-  "items": [{"t": "row", "h": "1", "v": ["Topic", "Pros", "Cons + Refutations", "Conclusion"], "at": 1}, {"t": "row", "h": "2", "v": ["Topic", "Cons + Refutations", "Pros", "Conclusion"], "at": 2}, {"t": "row", "h": "3", "v": ["Topic", "Cons + Refutations", "Conclusion"], "at": 3}]},
-
- {"part": 4, "kind": "part", "head": "PERSUASIVE TEXT", "sub": "PART 4", "lines": ["Part four. Persuasive text."], "items": []},
- {"part": 4, "head": "PERSUASION", "lines": [
-  "Persuasion is the act of convincing people to accept an idea or take an action.",
-  "The art of doing it well is called rhetoric."],
-  "items": [{"t": "text", "v": "Convincing people to **accept an idea** or **take an action**."}, {"t": "big", "v": "Rhetoric = the art of persuading", "at": 1}]},
- {"part": 4, "head": "ARISTOTLE", "kind": "columns", "lines": ["More than two thousand years ago, the Greek philosopher Aristotle described three modes of persuasion, and you still see them in every ad today."],
-  "items": []},
- {"part": 4, "head": "ETHOS", "lines": [
-  "Ethos is credibility.",
-  "The speaker earns your trust through expertise, good character, and correct language.",
-  "\"As a three-time Olympic gold medalist, I can assure you this drink will improve your stamina.\""],
-  "items": [{"t": "big", "v": "Credibility"}, {"t": "chips", "v": ["Expertise", "Character", "Correct language"], "at": 1}, {"t": "quote", "v": "As a three-time Olympic gold medalist, I can assure you this drink will improve your stamina.", "at": 2}]},
- {"part": 4, "head": "PATHOS", "lines": [
-  "Pathos is emotion.",
-  "The speaker makes you feel love, fear, pity, anger, or hope.",
-  "\"There's no price on peace of mind. Our security system protects your family, so you can sleep soundly at night.\""],
-  "items": [{"t": "big", "v": "Emotion"}, {"t": "chips", "v": ["Love", "Fear", "Pity", "Anger", "Hope"], "at": 1}, {"t": "quote", "v": "There's no price on peace of mind. Our security system protects your family, so you can sleep soundly at night.", "at": 2}]},
- {"part": 4, "head": "LOGOS", "lines": [
-  "Logos is logic.",
-  "The speaker uses facts, statistics, expert testimony, and historical data.",
-  "\"The data is clear. This investment has turned a profit every single year.\""],
-  "items": [{"t": "big", "v": "Logic"}, {"t": "chips", "v": ["Facts", "Statistics", "Expert testimony", "Historical data"], "at": 1}, {"t": "quote", "v": "The data is clear. This investment has turned a profit every single year.", "at": 2}]},
- {"part": 4, "head": "USE ALL THREE", "kind": "columns", "lines": ["Credibility, emotion, and logic. The most convincing writers use all three."],
-  "items": []},
-
- {"part": 5, "kind": "part", "head": "PROPAGANDA", "sub": "PART 5", "lines": ["Part five. Propaganda."], "items": []},
- {"part": 5, "head": "THE DARK SIDE", "lines": [
-  "But persuasion has a dark side.",
-  "Propaganda tries to shape people's attitudes and emotions by showing only one side of an argument, and repeating it across every kind of media."],
-  "items": [{"t": "text", "v": "Shapes attitudes and emotions by showing **only one side**.", "at": 1}, {"t": "chips", "v": ["TV", "Posters", "Social media"], "at": 1}]},
- {"part": 5, "head": "NAME-CALLING", "lines": [
-  "Name-calling attacks the person instead of the argument.",
-  "\"That policy is stupid. Only ignorant people support it.\"",
-  "Insults are not evidence."],
-  "items": [{"t": "text", "v": "Attacks **the person**, not the argument."}, {"t": "quote", "v": "That policy is stupid. Only **ignorant** people support it.", "at": 1}, {"t": "big", "v": "Insults are not evidence.", "at": 2}]},
- {"part": 5, "head": "CARD STACKING", "lines": [
-  "Card stacking shows only the good side and hides the bad.",
-  "A milk carton shouts \"no trans fat\" but stays quiet about everything else.",
-  "It's not exactly lying. It's leaving things out."],
-  "items": [{"t": "text", "v": "Shows **only the good side**, hides the bad."}, {"t": "big", "v": "\"NO TRANS FAT!\" ...and the rest?", "at": 1}, {"t": "big", "v": "Not lying. Leaving things out.", "at": 2}]},
- {"part": 5, "head": "AD NAUSEAM", "kind": "repeat", "lines": [
-  "Ad nauseam means repeating a message until it sticks.",
-  "\"Vote for us. Vote for us. Vote for us.\"",
-  "And it works. Psychologists call it the illusory truth effect: the more often we hear something, the truer it feels, even when it's false."],
-  "items": [{"t": "text", "v": "**Repeating** a message until it sticks."}, {"t": "big", "v": "Illusory truth effect", "at": 2}, {"t": "text", "v": "The more we hear it, the **truer it feels**.", "at": 2}]},
- {"part": 5, "head": "APPEAL TO JUSTICE", "size": 0.85, "lines": ["Appeal to justice frames a stance as the morally right choice, using words like fairness and equality, even when there are valid arguments on the other side."],
-  "items": [{"t": "text", "v": "Frames a stance as **the morally right choice**."}, {"t": "chips", "v": ["Fairness", "Equality", "Justice"]}]},
- {"part": 5, "head": "MORE TECHNIQUES", "lines": ["These belong to a bigger family of techniques that researchers listed back in the nineteen thirties, including bandwagon, where everyone's doing it, testimonial, where a celebrity says so, and glittering generalities, which are big, shiny words with no real meaning."],
-  "items": [{"t": "qa", "q": "Bandwagon", "a": "Everyone's doing it", "w": "bandwagon,"}, {"t": "qa", "q": "Testimonial", "a": "A celebrity says so", "w": "testimonial,"}, {"t": "qa", "q": "Glittering generalities", "a": "Shiny words, no meaning", "w": "glittering"}]},
-
- {"part": 6, "head": "THE TAKEAWAY", "lines": [
-  "So here's the takeaway.",
-  "Build clear sentences.",
-  "Make a claim you can defend.",
-  "Back it up with reasons and evidence.",
-  "Use ethos, pathos, and logos honestly.",
-  "And when someone uses propaganda on you, you'll see it coming."],
-  "items": [{"t": "check", "v": ["Build clear sentences"], "at": 1}, {"t": "check", "v": ["Make a claim you can defend"], "at": 2}, {"t": "check", "v": ["Back it with reasons + evidence"], "at": 3}, {"t": "check", "v": ["Use ethos, pathos, logos honestly"], "at": 4}, {"t": "check", "v": ["Spot propaganda coming"], "at": 5}]},
- {"part": 6, "kind": "outro", "head": "GO CHANGE", "sub": "SOME MINDS", "lines": ["Now go change some minds."], "items": []}
+ {
+  "part": 0,
+  "kind": "hook",
+  "head": "CHANGE YOUR MIND",
+  "lines": [
+   "Every ad you scroll past, every speech, and every essay your teacher hands back is trying to do one thing: change your mind.",
+   "In the next few minutes, you'll learn exactly how they do it, and how to do it yourself."
+  ],
+  "items": [
+   {
+    "t": "chips",
+    "v": [
+     "Ads",
+     "Speeches",
+     "Essays"
+    ]
+   },
+   {
+    "t": "big",
+    "v": "How they do it. How YOU do it.",
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 0,
+  "kind": "title",
+  "head": "GRADE 9 ENGLISH",
+  "sub": "THE COMPLETE REVIEW",
+  "lines": [
+   "This is your complete Grade 9 English review."
+  ],
+  "items": [
+   {
+    "t": "chips",
+    "v": [
+     "Sentences",
+     "Claims",
+     "Argumentation",
+     "Persuasion",
+     "Propaganda"
+    ]
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "kind": "part",
+  "head": "SENTENCE STRUCTURES",
+  "sub": "PART 1",
+  "lines": [
+   "Part one. Sentence structures."
+  ],
+  "items": []
+ },
+ {
+  "part": 1,
+  "head": "SENTENCE",
+  "lines": [
+   "Before you can persuade anyone, you need sentences that actually work.",
+   "A sentence has a subject, who or what it's about, and a verb, the action.",
+   "It also has to express a complete thought."
+  ],
+  "items": [
+   {
+    "t": "big",
+    "v": "Every sentence needs:"
+   },
+   {
+    "t": "check",
+    "v": [
+     "Subject: who or what it's about",
+     "Verb: the action"
+    ],
+    "at": 1
+   },
+   {
+    "t": "check",
+    "v": [
+     "A complete thought"
+    ],
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "FRAGMENT",
+  "lines": [
+   "If it's missing any of those, it's a fragment.",
+   "\"Because it started to rain.\" That's a fragment.",
+   "It leaves you asking, so what happened?",
+   "\"I went inside because it started to rain.\" Now it's a sentence."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Missing a subject, a verb, or a **complete thought**."
+   },
+   {
+    "t": "ex",
+    "v": "[d:Because it started to rain.]",
+    "tag": "FRAGMENT",
+    "ok": false,
+    "at": 1
+   },
+   {
+    "t": "big",
+    "v": "...so what happened?",
+    "at": 2
+   },
+   {
+    "t": "ex",
+    "v": "[i:I went inside] [d:because it started to rain.]",
+    "tag": "SENTENCE",
+    "ok": true,
+    "at": 3
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "CLAUSES",
+  "lines": [
+   "That brings us to clauses.",
+   "An independent clause has a subject and a verb, and it can stand alone.",
+   "\"Jim studied for his chemistry quiz.\"",
+   "A dependent clause also has a subject and a verb, but it can't stand alone.",
+   "It usually starts with a marker word like when, because, although, while, if, or since.",
+   "\"When Jim studied for his chemistry quiz.\" When he studied, what happened?"
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "**Independent** clause: subject + verb, **stands alone**.",
+    "at": 1
+   },
+   {
+    "t": "ex",
+    "v": "[i:Jim studied for his chemistry quiz.]",
+    "tag": "INDEPENDENT",
+    "ok": true,
+    "at": 2
+   },
+   {
+    "t": "text",
+    "v": "**Dependent** clause: subject + verb, **can't stand alone**.",
+    "at": 3
+   },
+   {
+    "t": "chips",
+    "v": [
+     "when",
+     "because",
+     "although",
+     "while",
+     "if",
+     "since"
+    ],
+    "at": 4
+   },
+   {
+    "t": "ex",
+    "v": "[d:When Jim studied for his chemistry quiz.]",
+    "tag": "DEPENDENT",
+    "ok": false,
+    "at": 5
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "4 STRUCTURES",
+  "lines": [
+   "Mix those clauses, and you get the four sentence structures."
+  ],
+  "items": [
+   {
+    "t": "chips",
+    "v": [
+     "Simple",
+     "Compound",
+     "Complex",
+     "Compound-Complex"
+    ]
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "SIMPLE",
+  "lines": [
+   "A simple sentence has one independent clause.",
+   "\"The teacher explains the lesson.\""
+  ],
+  "items": [
+   {
+    "t": "formula",
+    "v": [
+     "INDEPENDENT"
+    ]
+   },
+   {
+    "t": "ex",
+    "v": "[i:The teacher explains the lesson.]",
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "COMPOUND",
+  "lines": [
+   "A compound sentence joins two independent clauses with a coordinating conjunction.",
+   "Remember FANBOYS: for, and, nor, but, or, yet, so.",
+   "\"The teacher explains the lesson, and the students take notes.\""
+  ],
+  "items": [
+   {
+    "t": "formula",
+    "v": [
+     "INDEPENDENT",
+     "+ FANBOYS +",
+     "INDEPENDENT"
+    ]
+   },
+   {
+    "t": "fanboys",
+    "at": 1
+   },
+   {
+    "t": "ex",
+    "v": "[i:The teacher explains the lesson,] [c:and] [i:the students take notes.]",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "COMPLEX",
+  "lines": [
+   "A complex sentence has one independent clause and at least one dependent clause.",
+   "\"Although the bell rang, the teacher kept explaining.\""
+  ],
+  "items": [
+   {
+    "t": "formula",
+    "v": [
+     "INDEPENDENT",
+     "+",
+     "DEPENDENT"
+    ]
+   },
+   {
+    "t": "ex",
+    "v": "[d:Although the bell rang,] [i:the teacher kept explaining.]",
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "COMPOUND-COMPLEX",
+  "size": 0.8,
+  "lines": [
+   "And a compound-complex sentence has at least two independent clauses and at least one dependent clause.",
+   "\"Although the bell rang, the teacher kept explaining, and nobody complained.\""
+  ],
+  "items": [
+   {
+    "t": "formula",
+    "v": [
+     "2+ INDEPENDENT",
+     "+",
+     "DEPENDENT"
+    ]
+   },
+   {
+    "t": "ex",
+    "v": "[d:Although the bell rang,] [i:the teacher kept explaining,] [c:and] [i:nobody complained.]",
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 1,
+  "head": "MIX ALL FOUR",
+  "lines": [
+   "Good writers mix all four. Variety keeps your reader awake."
+  ],
+  "items": [
+   {
+    "t": "chips",
+    "v": [
+     "Simple",
+     "Compound",
+     "Complex",
+     "Compound-Complex"
+    ]
+   },
+   {
+    "t": "big",
+    "v": "Variety keeps readers awake."
+   }
+  ]
+ },
+ {
+  "part": 2,
+  "kind": "part",
+  "head": "CLAIMS",
+  "sub": "PART 2",
+  "lines": [
+   "Part two. Claims."
+  ],
+  "items": []
+ },
+ {
+  "part": 2,
+  "head": "CLAIM",
+  "lines": [
+   "A claim is the central statement of a text.",
+   "It's the point the writer tries to prove with details, explanations, and evidence.",
+   "There are three types."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "The **central statement** of a text."
+   },
+   {
+    "t": "chips",
+    "v": [
+     "Details",
+     "Explanations",
+     "Evidence"
+    ],
+    "at": 1
+   },
+   {
+    "t": "chips",
+    "v": [
+     "FACT",
+     "POLICY",
+     "VALUE"
+    ],
+    "at": 2,
+    "style": "big"
+   }
+  ]
+ },
+ {
+  "part": 2,
+  "head": "CLAIM OF FACT",
+  "lines": [
+   "A claim of fact says that something existed, exists, or will exist, and it can be proven or disproven with evidence.",
+   "\"Water boils at one hundred degrees Celsius at sea level.\""
+  ],
+  "items": [
+   {
+    "t": "chips",
+    "v": [
+     "Past",
+     "Present",
+     "Future"
+    ]
+   },
+   {
+    "t": "text",
+    "v": "Can be **proven or disproven** with evidence."
+   },
+   {
+    "t": "quote",
+    "v": "Water boils at 100\u00b0C at sea level.",
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 2,
+  "head": "CLAIM OF POLICY",
+  "lines": [
+   "A claim of policy says that an action must be taken to solve a problem.",
+   "Look for words like should, must, and ought to.",
+   "\"Smoking should be banned in all public places.\""
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "An **action must be taken** to solve a problem."
+   },
+   {
+    "t": "chips",
+    "v": [
+     "should",
+     "must",
+     "ought to"
+    ],
+    "at": 1
+   },
+   {
+    "t": "quote",
+    "v": "Smoking **should** be banned in all public places.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 2,
+  "head": "CLAIM OF VALUE",
+  "lines": [
+   "A claim of value is based on preference.",
+   "It judges something as good or bad, better or worse.",
+   "\"Democracy is the best form of government.\""
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Based on **preference**."
+   },
+   {
+    "t": "chips",
+    "v": [
+     "good / bad",
+     "better / worse"
+    ],
+    "at": 1
+   },
+   {
+    "t": "quote",
+    "v": "Democracy is the **best** form of government.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 2,
+  "head": "QUICK TEST",
+  "lines": [
+   "Here's a quick test.",
+   "Can you check it? It's fact.",
+   "Does it demand action? It's policy.",
+   "Does it judge? It's value."
+  ],
+  "items": [
+   {
+    "t": "qa",
+    "q": "Can you check it?",
+    "a": "FACT",
+    "at": 1
+   },
+   {
+    "t": "qa",
+    "q": "Does it demand action?",
+    "a": "POLICY",
+    "at": 2
+   },
+   {
+    "t": "qa",
+    "q": "Does it judge?",
+    "a": "VALUE",
+    "at": 3
+   }
+  ]
+ },
+ {
+  "part": 2,
+  "head": "A GOOD CLAIM IS",
+  "lines": [
+   "And a good claim is always debatable, specific, interesting, and logical."
+  ],
+  "items": [
+   {
+    "t": "check",
+    "v": [
+     "Debatable",
+     "Specific",
+     "Interesting",
+     "Logical"
+    ],
+    "words": [
+     "debatable",
+     "specific",
+     "interesting",
+     "logical."
+    ]
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "kind": "part",
+  "head": "ARGUMENTATION",
+  "sub": "PART 3",
+  "lines": [
+   "Part three. Argumentation."
+  ],
+  "items": []
+ },
+ {
+  "part": 3,
+  "head": "ARGUMENT",
+  "lines": [
+   "An argument isn't a fight.",
+   "It's a claim, the reasons behind it, and the evidence that supports it.",
+   "Writers use four main techniques to build one."
+  ],
+  "items": [
+   {
+    "t": "big",
+    "v": "Not a fight."
+   },
+   {
+    "t": "formula",
+    "v": [
+     "CLAIM",
+     "REASONS",
+     "EVIDENCE"
+    ],
+    "at": 1
+   },
+   {
+    "t": "chips",
+    "v": [
+     "Analogy",
+     "Comparison & Contrast",
+     "Definition",
+     "Analysis"
+    ],
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "ANALOGY",
+  "lines": [
+   "Analogy compares your issue to something familiar.",
+   "\"Parents make the final decisions in a family, so maybe leaders should act like parents too.\"",
+   "Analogies are powerful, but always check whether the comparison really fits."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Compares your issue to **something familiar**."
+   },
+   {
+    "t": "quote",
+    "v": "Parents make the final decisions in a family, so maybe leaders should act like parents too.",
+    "at": 1
+   },
+   {
+    "t": "big",
+    "v": "Does the comparison really fit?",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "COMPARE & CONTRAST",
+  "size": 0.85,
+  "lines": [
+   "Comparison and contrast shows how two things are alike and different.",
+   "London and Washington, D.C. are both capital cities, but London is almost two thousand years old, while Washington has only existed since the late seventeen hundreds."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "How two things are **alike** and **different**."
+   },
+   {
+    "t": "cols",
+    "at": 1,
+    "v": [
+     {
+      "h": "LONDON",
+      "b": [
+       "Capital city",
+       "Almost 2,000 years old"
+      ]
+     },
+     {
+      "h": "WASHINGTON, D.C.",
+      "b": [
+       "Capital city",
+       "Since the late 1700s"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "DEFINITION",
+  "lines": [
+   "Definition explains exactly what a term means, often by quoting an expert, and then builds the argument on that meaning."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Explains **exactly what a term means**."
+   },
+   {
+    "t": "formula",
+    "v": [
+     "EXPERT MEANING",
+     "ARGUMENT"
+    ]
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "ANALYSIS",
+  "lines": [
+   "Analysis takes one part from the whole and examines it closely to prove the point."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Takes **one part from the whole** and examines it closely."
+   },
+   {
+    "t": "formula",
+    "v": [
+     "WHOLE",
+     "ONE PART",
+     "PROOF"
+    ]
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "ARGUMENTATIVE ESSAY",
+  "size": 0.8,
+  "lines": [
+   "Now, the argumentative essay. It has three parts."
+  ],
+  "items": [
+   {
+    "t": "formula",
+    "v": [
+     "INTRODUCTION",
+     "BODY",
+     "CONCLUSION"
+    ]
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "INTRODUCTION",
+  "lines": [
+   "The introduction presents the problem, gives background information, and states your thesis, your main claim."
+  ],
+  "items": [
+   {
+    "t": "check",
+    "v": [
+     "The problem",
+     "Background information",
+     "Thesis: your main claim"
+    ],
+    "words": [
+     "problem,",
+     "background",
+     "thesis,"
+    ]
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "BODY",
+  "lines": [
+   "The body gives your reasons, one per paragraph.",
+   "Each reason sits in a topic sentence and is backed up by examples, statistics, personal experiences, or quotations.",
+   "Strong essays also include a counterargument, what the other side says, followed by a rebuttal, which explains why your side still wins."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "**One reason per paragraph**, stated in a topic sentence."
+   },
+   {
+    "t": "chips",
+    "v": [
+     "Examples",
+     "Statistics",
+     "Experiences",
+     "Quotations"
+    ],
+    "at": 1
+   },
+   {
+    "t": "formula",
+    "v": [
+     "COUNTERARGUMENT",
+     "REBUTTAL"
+    ],
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "CONCLUSION",
+  "lines": [
+   "The conclusion restates your position strongly, reviews your main points, and tells your reader what to do next.",
+   "Always answer the question: so what?"
+  ],
+  "items": [
+   {
+    "t": "check",
+    "v": [
+     "Restate your position",
+     "Review main points",
+     "Call to action"
+    ],
+    "words": [
+     "restates",
+     "reviews",
+     "tells"
+    ]
+   },
+   {
+    "t": "big",
+    "v": "SO WHAT?",
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 3,
+  "head": "3 PATTERNS",
+  "lines": [
+   "You can organize your pros and cons in three patterns.",
+   "Pattern one: topic sentence, pros, then cons and refutations, then conclusion.",
+   "Pattern two flips it: cons and refutations first, then the pros.",
+   "Pattern three is the simplest: only the cons and your refutations, then the conclusion."
+  ],
+  "items": [
+   {
+    "t": "row",
+    "h": "1",
+    "v": [
+     "Topic",
+     "Pros",
+     "Cons + Refutations",
+     "Conclusion"
+    ],
+    "at": 1
+   },
+   {
+    "t": "row",
+    "h": "2",
+    "v": [
+     "Topic",
+     "Cons + Refutations",
+     "Pros",
+     "Conclusion"
+    ],
+    "at": 2
+   },
+   {
+    "t": "row",
+    "h": "3",
+    "v": [
+     "Topic",
+     "Cons + Refutations",
+     "Conclusion"
+    ],
+    "at": 3
+   }
+  ]
+ },
+ {
+  "part": 4,
+  "kind": "part",
+  "head": "PERSUASIVE TEXT",
+  "sub": "PART 4",
+  "lines": [
+   "Part four. Persuasive text."
+  ],
+  "items": []
+ },
+ {
+  "part": 4,
+  "head": "PERSUASION",
+  "lines": [
+   "Persuasion is the act of convincing people to accept an idea or take an action.",
+   "The art of doing it well is called rhetoric."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Convincing people to **accept an idea** or **take an action**."
+   },
+   {
+    "t": "big",
+    "v": "Rhetoric = the art of persuading",
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 4,
+  "head": "ARISTOTLE",
+  "kind": "columns",
+  "lines": [
+   "More than two thousand years ago, the Greek philosopher Aristotle described three modes of persuasion, and you still see them in every ad today."
+  ],
+  "items": []
+ },
+ {
+  "part": 4,
+  "head": "ETHOS",
+  "lines": [
+   "Ethos is credibility.",
+   "The speaker earns your trust through expertise, good character, and correct language.",
+   "\"As a three-time Olympic gold medalist, I can assure you this drink will improve your stamina.\""
+  ],
+  "items": [
+   {
+    "t": "big",
+    "v": "Credibility"
+   },
+   {
+    "t": "chips",
+    "v": [
+     "Expertise",
+     "Character",
+     "Correct language"
+    ],
+    "at": 1
+   },
+   {
+    "t": "quote",
+    "v": "As a three-time Olympic gold medalist, I can assure you this drink will improve your stamina.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 4,
+  "head": "PATHOS",
+  "lines": [
+   "Pathos is emotion.",
+   "The speaker makes you feel love, fear, pity, anger, or hope.",
+   "\"There's no price on peace of mind. Our security system protects your family, so you can sleep soundly at night.\""
+  ],
+  "items": [
+   {
+    "t": "big",
+    "v": "Emotion"
+   },
+   {
+    "t": "chips",
+    "v": [
+     "Love",
+     "Fear",
+     "Pity",
+     "Anger",
+     "Hope"
+    ],
+    "at": 1
+   },
+   {
+    "t": "quote",
+    "v": "There's no price on peace of mind. Our security system protects your family, so you can sleep soundly at night.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 4,
+  "head": "LOGOS",
+  "lines": [
+   "Logos is logic.",
+   "The speaker uses facts, statistics, expert testimony, and historical data.",
+   "\"The data is clear. This investment has turned a profit every single year.\""
+  ],
+  "items": [
+   {
+    "t": "big",
+    "v": "Logic"
+   },
+   {
+    "t": "chips",
+    "v": [
+     "Facts",
+     "Statistics",
+     "Expert testimony",
+     "Historical data"
+    ],
+    "at": 1
+   },
+   {
+    "t": "quote",
+    "v": "The data is clear. This investment has turned a profit every single year.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 4,
+  "head": "USE ALL THREE",
+  "kind": "columns",
+  "lines": [
+   "Credibility, emotion, and logic. The most convincing writers use all three."
+  ],
+  "items": []
+ },
+ {
+  "part": 5,
+  "kind": "part",
+  "head": "PROPAGANDA",
+  "sub": "PART 5",
+  "lines": [
+   "Part five. Propaganda."
+  ],
+  "items": []
+ },
+ {
+  "part": 5,
+  "head": "THE DARK SIDE",
+  "lines": [
+   "But persuasion has a dark side.",
+   "Propaganda tries to shape people's attitudes and emotions by showing only one side of an argument, and repeating it across every kind of media."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Shapes attitudes and emotions by showing **only one side**.",
+    "at": 1
+   },
+   {
+    "t": "chips",
+    "v": [
+     "TV",
+     "Posters",
+     "Social media"
+    ],
+    "at": 1
+   }
+  ]
+ },
+ {
+  "part": 5,
+  "head": "NAME-CALLING",
+  "lines": [
+   "Name-calling attacks the person instead of the argument.",
+   "\"That policy is stupid. Only ignorant people support it.\"",
+   "Insults are not evidence."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Attacks **the person**, not the argument."
+   },
+   {
+    "t": "quote",
+    "v": "That policy is stupid. Only **ignorant** people support it.",
+    "at": 1
+   },
+   {
+    "t": "big",
+    "v": "Insults are not evidence.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 5,
+  "head": "CARD STACKING",
+  "lines": [
+   "Card stacking shows only the good side and hides the bad.",
+   "A milk carton shouts \"no trans fat\" but stays quiet about everything else.",
+   "It's not exactly lying. It's leaving things out."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Shows **only the good side**, hides the bad."
+   },
+   {
+    "t": "big",
+    "v": "\"NO TRANS FAT!\" ...and the rest?",
+    "at": 1
+   },
+   {
+    "t": "big",
+    "v": "Not lying. Leaving things out.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 5,
+  "head": "AD NAUSEAM",
+  "kind": "repeat",
+  "lines": [
+   "Ad nauseam means repeating a message until it sticks.",
+   "\"Vote for us. Vote for us. Vote for us.\"",
+   "And it works. Psychologists call it the illusory truth effect: the more often we hear something, the truer it feels, even when it's false."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "**Repeating** a message until it sticks."
+   },
+   {
+    "t": "big",
+    "v": "Illusory truth effect",
+    "at": 2
+   },
+   {
+    "t": "text",
+    "v": "The more we hear it, the **truer it feels**.",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "part": 5,
+  "head": "APPEAL TO JUSTICE",
+  "size": 0.85,
+  "lines": [
+   "Appeal to justice frames a stance as the morally right choice, using words like fairness and equality, even when there are valid arguments on the other side."
+  ],
+  "items": [
+   {
+    "t": "text",
+    "v": "Frames a stance as **the morally right choice**."
+   },
+   {
+    "t": "chips",
+    "v": [
+     "Fairness",
+     "Equality",
+     "Justice"
+    ]
+   }
+  ]
+ },
+ {
+  "part": 5,
+  "head": "MORE TECHNIQUES",
+  "lines": [
+   "These belong to a bigger family of techniques that researchers listed back in the nineteen thirties, including bandwagon, where everyone's doing it, testimonial, where a celebrity says so, and glittering generalities, which are big, shiny words with no real meaning."
+  ],
+  "items": [
+   {
+    "t": "qa",
+    "q": "Bandwagon",
+    "a": "Everyone's doing it",
+    "w": "bandwagon,"
+   },
+   {
+    "t": "qa",
+    "q": "Testimonial",
+    "a": "A celebrity says so",
+    "w": "testimonial,"
+   },
+   {
+    "t": "qa",
+    "q": "Glittering generalities",
+    "a": "Shiny words, no meaning",
+    "w": "glittering"
+   }
+  ]
+ },
+ {
+  "part": 6,
+  "head": "THE TAKEAWAY",
+  "lines": [
+   "So here's the takeaway.",
+   "Build clear sentences.",
+   "Make a claim you can defend.",
+   "Back it up with reasons and evidence.",
+   "Use ethos, pathos, and logos honestly.",
+   "And when someone uses propaganda on you, you'll see it coming."
+  ],
+  "items": [
+   {
+    "t": "check",
+    "v": [
+     "Build clear sentences"
+    ],
+    "at": 1
+   },
+   {
+    "t": "check",
+    "v": [
+     "Make a claim you can defend"
+    ],
+    "at": 2
+   },
+   {
+    "t": "check",
+    "v": [
+     "Back it with reasons + evidence"
+    ],
+    "at": 3
+   },
+   {
+    "t": "check",
+    "v": [
+     "Use ethos, pathos, logos honestly"
+    ],
+    "at": 4
+   },
+   {
+    "t": "check",
+    "v": [
+     "Spot propaganda coming"
+    ],
+    "at": 5
+   }
+  ]
+ },
+ {
+  "part": 6,
+  "kind": "outro",
+  "head": "GO CHANGE",
+  "sub": "SOME MINDS",
+  "lines": [
+   "Now go change some minds."
+  ],
+  "items": []
+ }
 ]

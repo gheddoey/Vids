@@ -1,0 +1,523 @@
+{
+ "gap": 0.24,
+ "keepGapBefore": {
+  "3": 0.6,
+  "28": 0.6,
+  "45": 0.6,
+  "67": 0.6,
+  "81": 0.6,
+  "101": 0.5
+ },
+ "lines": [
+  {
+   "text": "Every ad you scroll past, every speech, and every essay your teacher hands back is trying to do one thing: change your mind.",
+   "s": 0.03,
+   "e": 9.721
+  },
+  {
+   "text": "In the next few minutes, you'll learn exactly how they do it, and how to do it yourself.",
+   "s": 10.411,
+   "e": 15.741
+  },
+  {
+   "text": "This is your complete Grade 9 English review.",
+   "s": 16.319,
+   "e": 19.927
+  },
+  {
+   "text": "Part one. Sentence structures.",
+   "s": 20.194,
+   "e": 22.339
+  },
+  {
+   "text": "Before you can persuade anyone, you need sentences that actually work.",
+   "s": 23.262,
+   "e": 27.322
+  },
+  {
+   "text": "A sentence has a subject, who or what it's about, and a verb, the action.",
+   "s": 27.642,
+   "e": 32.987
+  },
+  {
+   "text": "It also has to express a complete thought.",
+   "s": 33.777,
+   "e": 36.057
+  },
+  {
+   "text": "If it's missing any of those, it's a fragment.",
+   "s": 36.577,
+   "e": 38.857
+  },
+  {
+   "text": "\"Because it started to rain.\" That's a fragment.",
+   "s": 39.512,
+   "e": 42.742
+  },
+  {
+   "text": "It leaves you asking, so what happened?",
+   "s": 43.05,
+   "e": 45.102
+  },
+  {
+   "text": "\"I went inside because it started to rain.\" Now it's a sentence.",
+   "s": 45.854,
+   "e": 49.984
+  },
+  {
+   "text": "That brings us to clauses.",
+   "s": 51.154,
+   "e": 52.764
+  },
+  {
+   "text": "An independent clause has a subject and a verb, and it can stand alone.",
+   "s": 53.241,
+   "e": 57.738
+  },
+  {
+   "text": "\"Jim studied for his chemistry quiz.\"",
+   "s": 58.208,
+   "e": 60.746
+  },
+  {
+   "text": "A dependent clause also has a subject and a verb, but it can't stand alone.",
+   "s": 60.934,
+   "e": 65.69
+  },
+  {
+   "text": "It usually starts with a marker word like when, because, although, while, if, or since.",
+   "s": 65.985,
+   "e": 72.602
+  },
+  {
+   "text": "\"When Jim studied for his chemistry quiz.\" When he studied, what happened?",
+   "s": 73.362,
+   "e": 78.152
+  },
+  {
+   "text": "Mix those clauses, and you get the four sentence structures.",
+   "s": 78.773,
+   "e": 82.184
+  },
+  {
+   "text": "A simple sentence has one independent clause.",
+   "s": 83.234,
+   "e": 86.114
+  },
+  {
+   "text": "\"The teacher explains the lesson.\"",
+   "s": 86.619,
+   "e": 88.369
+  },
+  {
+   "text": "A compound sentence joins two independent clauses with a coordinating conjunction.",
+   "s": 89.259,
+   "e": 93.949
+  },
+  {
+   "text": "Remember FANBOYS: for, and, nor, but, or, yet, so.",
+   "s": 94.361,
+   "e": 100.581
+  },
+  {
+   "text": "\"The teacher explains the lesson, and the students take notes.\"",
+   "s": 101.513,
+   "e": 104.743
+  },
+  {
+   "text": "A complex sentence has one independent clause and at least one dependent clause.",
+   "s": 105.663,
+   "e": 110.374
+  },
+  {
+   "text": "\"Although the bell rang, the teacher kept explaining.\"",
+   "s": 110.62,
+   "e": 113.36
+  },
+  {
+   "text": "And a compound-complex sentence has at least two independent clauses and at least one dependent clause.",
+   "s": 113.767,
+   "e": 120.794
+  },
+  {
+   "text": "\"Although the bell rang, the teacher kept explaining, and nobody complained.\"",
+   "s": 121.105,
+   "e": 125.075
+  },
+  {
+   "text": "Good writers mix all four. Variety keeps your reader awake.",
+   "s": 126.015,
+   "e": 130.92
+  },
+  {
+   "text": "Part two. Claims.",
+   "s": 131.156,
+   "e": 132.878
+  },
+  {
+   "text": "A claim is the central statement of a text.",
+   "s": 133.848,
+   "e": 136.278
+  },
+  {
+   "text": "It's the point the writer tries to prove with details, explanations, and evidence.",
+   "s": 136.583,
+   "e": 141.163
+  },
+  {
+   "text": "There are three types.",
+   "s": 141.703,
+   "e": 142.763
+  },
+  {
+   "text": "A claim of fact says that something existed, exists, or will exist, and it can be proven or disproven with evidence.",
+   "s": 143.71,
+   "e": 152.01
+  },
+  {
+   "text": "\"Water boils at one hundred degrees Celsius at sea level.\"",
+   "s": 152.515,
+   "e": 156.175
+  },
+  {
+   "text": "A claim of policy says that an action must be taken to solve a problem.",
+   "s": 156.57,
+   "e": 161.794
+  },
+  {
+   "text": "Look for words like should, must, and ought to.",
+   "s": 161.868,
+   "e": 165.309
+  },
+  {
+   "text": "\"Smoking should be banned in all public places.\"",
+   "s": 165.849,
+   "e": 168.728
+  },
+  {
+   "text": "A claim of value is based on preference.",
+   "s": 169.221,
+   "e": 172.172
+  },
+  {
+   "text": "It judges something as good or bad, better or worse.",
+   "s": 172.447,
+   "e": 176.222
+  },
+  {
+   "text": "\"Democracy is the best form of government.\"",
+   "s": 176.775,
+   "e": 179.395
+  },
+  {
+   "text": "Here's a quick test.",
+   "s": 180.235,
+   "e": 181.095
+  },
+  {
+   "text": "Can you check it? It's fact.",
+   "s": 181.445,
+   "e": 183.09
+  },
+  {
+   "text": "Does it demand action? It's policy.",
+   "s": 183.245,
+   "e": 185.67
+  },
+  {
+   "text": "Does it judge? It's value.",
+   "s": 185.87,
+   "e": 187.79
+  },
+  {
+   "text": "And a good claim is always debatable, specific, interesting, and logical.",
+   "s": 188.21,
+   "e": 193.275
+  },
+  {
+   "text": "Part three. Argumentation.",
+   "s": 194.145,
+   "e": 196.946
+  },
+  {
+   "text": "An argument isn't a fight.",
+   "s": 197.927,
+   "e": 199.487
+  },
+  {
+   "text": "It's a claim, the reasons behind it, and the evidence that supports it.",
+   "s": 199.68,
+   "e": 203.837
+  },
+  {
+   "text": "Writers use four main techniques to build one.",
+   "s": 204.465,
+   "e": 207.015
+  },
+  {
+   "text": "Analogy compares your issue to something familiar.",
+   "s": 207.935,
+   "e": 210.565
+  },
+  {
+   "text": "\"Parents make the final decisions in a family, so maybe leaders should act like parents too.\"",
+   "s": 211.067,
+   "e": 216.578
+  },
+  {
+   "text": "Analogies are powerful, but always check whether the comparison really fits.",
+   "s": 216.778,
+   "e": 220.868
+  },
+  {
+   "text": "Comparison and contrast shows how two things are alike and different.",
+   "s": 221.899,
+   "e": 225.849
+  },
+  {
+   "text": "London and Washington, D.C. are both capital cities, but London is almost two thousand years old, while Washington has only existed since the late seventeen hundreds.",
+   "s": 226.439,
+   "e": 235.872
+  },
+  {
+   "text": "Definition explains exactly what a term means, often by quoting an expert, and then builds the argument on that meaning.",
+   "s": 237.032,
+   "e": 244.077
+  },
+  {
+   "text": "Analysis takes one part from the whole and examines it closely to prove the point.",
+   "s": 245.447,
+   "e": 250.167
+  },
+  {
+   "text": "Now, the argumentative essay. It has three parts.",
+   "s": 251.227,
+   "e": 255.172
+  },
+  {
+   "text": "The introduction presents the problem, gives background information, and states your thesis, your main claim.",
+   "s": 255.287,
+   "e": 261.287
+  },
+  {
+   "text": "The body gives your reasons, one per paragraph.",
+   "s": 262.018,
+   "e": 264.748
+  },
+  {
+   "text": "Each reason sits in a topic sentence and is backed up by examples, statistics, personal experiences, or quotations.",
+   "s": 265.258,
+   "e": 272.508
+  },
+  {
+   "text": "Strong essays also include a counterargument, what the other side says, followed by a rebuttal, which explains why your side still wins.",
+   "s": 273.273,
+   "e": 281.233
+  },
+  {
+   "text": "The conclusion restates your position strongly, reviews your main points, and tells your reader what to do next.",
+   "s": 281.673,
+   "e": 289.381
+  },
+  {
+   "text": "Always answer the question: so what?",
+   "s": 289.841,
+   "e": 292.957
+  },
+  {
+   "text": "You can organize your pros and cons in three patterns.",
+   "s": 293.877,
+   "e": 296.917
+  },
+  {
+   "text": "Pattern one: topic sentence, pros, then cons and refutations, then conclusion.",
+   "s": 297.397,
+   "e": 303.935
+  },
+  {
+   "text": "Pattern two flips it: cons and refutations first, then the pros.",
+   "s": 304.825,
+   "e": 309.405
+  },
+  {
+   "text": "Pattern three is the simplest: only the cons and your refutations, then the conclusion.",
+   "s": 309.952,
+   "e": 315.779
+  },
+  {
+   "text": "Part four. Persuasive text.",
+   "s": 316.811,
+   "e": 320.206
+  },
+  {
+   "text": "Persuasion is the act of convincing people to accept an idea or take an action.",
+   "s": 321.366,
+   "e": 326.626
+  },
+  {
+   "text": "The art of doing it well is called rhetoric.",
+   "s": 327.262,
+   "e": 330.122
+  },
+  {
+   "text": "More than two thousand years ago, the Greek philosopher Aristotle described three modes of persuasion, and you still see them in every ad today.",
+   "s": 331.122,
+   "e": 339.91
+  },
+  {
+   "text": "Ethos is credibility.",
+   "s": 340.58,
+   "e": 342.72
+  },
+  {
+   "text": "The speaker earns your trust through expertise, good character, and correct language.",
+   "s": 343.3,
+   "e": 348.2
+  },
+  {
+   "text": "\"As a three-time Olympic gold medalist, I can assure you this drink will improve your stamina.\"",
+   "s": 349.051,
+   "e": 354.401
+  },
+  {
+   "text": "Pathos is emotion.",
+   "s": 355.334,
+   "e": 357.498
+  },
+  {
+   "text": "The speaker makes you feel love, fear, pity, anger, or hope.",
+   "s": 358.131,
+   "e": 362.69
+  },
+  {
+   "text": "\"There's no price on peace of mind. Our security system protects your family, so you can sleep soundly at night.\"",
+   "s": 362.775,
+   "e": 370.284
+  },
+  {
+   "text": "Logos is logic.",
+   "s": 371.413,
+   "e": 373.651
+  },
+  {
+   "text": "The speaker uses facts, statistics, expert testimony, and historical data.",
+   "s": 373.981,
+   "e": 378.681
+  },
+  {
+   "text": "\"The data is clear. This investment has turned a profit every single year.\"",
+   "s": 379.534,
+   "e": 384.544
+  },
+  {
+   "text": "Credibility, emotion, and logic. The most convincing writers use all three.",
+   "s": 385.904,
+   "e": 392.124
+  },
+  {
+   "text": "Part five. Propaganda.",
+   "s": 393.757,
+   "e": 395.807
+  },
+  {
+   "text": "But persuasion has a dark side.",
+   "s": 396.967,
+   "e": 399.127
+  },
+  {
+   "text": "Propaganda tries to shape people's attitudes and emotions by showing only one side of an argument, and repeating it across every kind of media.",
+   "s": 399.734,
+   "e": 408.315
+  },
+  {
+   "text": "Name-calling attacks the person instead of the argument.",
+   "s": 409.565,
+   "e": 412.975
+  },
+  {
+   "text": "\"That policy is stupid. Only ignorant people support it.\"",
+   "s": 413.434,
+   "e": 417.497
+  },
+  {
+   "text": "Insults are not evidence.",
+   "s": 417.704,
+   "e": 419.414
+  },
+  {
+   "text": "Card stacking shows only the good side and hides the bad.",
+   "s": 420.159,
+   "e": 424.21
+  },
+  {
+   "text": "A milk carton shouts \"no trans fat\" but stays quiet about everything else.",
+   "s": 424.606,
+   "e": 429.851
+  },
+  {
+   "text": "It's not exactly lying. It's leaving things out.",
+   "s": 430.671,
+   "e": 434.26
+  },
+  {
+   "text": "Ad nauseam means repeating a message until it sticks.",
+   "s": 434.585,
+   "e": 438.023
+  },
+  {
+   "text": "\"Vote for us. Vote for us. Vote for us.\"",
+   "s": 438.683,
+   "e": 441.923
+  },
+  {
+   "text": "And it works. Psychologists call it the illusory truth effect: the more often we hear something, the truer it feels, even when it's false.",
+   "s": 442.57,
+   "e": 453.647
+  },
+  {
+   "text": "Appeal to justice frames a stance as the morally right choice, using words like fairness and equality, even when there are valid arguments on the other side.",
+   "s": 454.197,
+   "e": 464.769
+  },
+  {
+   "text": "These belong to a bigger family of techniques that researchers listed back in the nineteen thirties, including bandwagon, where everyone's doing it, testimonial, where a celebrity says so, and glittering generalities, which are big, shiny words with no real meaning.",
+   "s": 465.774,
+   "e": 482.412
+  },
+  {
+   "text": "So here's the takeaway.",
+   "s": 483.348,
+   "e": 484.801
+  },
+  {
+   "text": "Build clear sentences.",
+   "s": 485.075,
+   "e": 486.778
+  },
+  {
+   "text": "Make a claim you can defend.",
+   "s": 487.138,
+   "e": 488.748
+  },
+  {
+   "text": "Back it up with reasons and evidence.",
+   "s": 489.329,
+   "e": 491.219
+  },
+  {
+   "text": "Use ethos, pathos, and logos honestly.",
+   "s": 491.739,
+   "e": 495.019
+  },
+  {
+   "text": "And when someone uses propaganda on you, you'll see it coming.",
+   "s": 495.659,
+   "e": 499.469
+  },
+  {
+   "text": "Now go change some minds.",
+   "s": 500.349,
+   "e": 501.969
+  }
+ ]
+}
