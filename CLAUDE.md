@@ -13,6 +13,7 @@ YouTube Shorts in a blocky, Roblox-like R6 style, animated with Remotion + Three
 | `LeBronShort` | `src/lebron/LeBronShort.tsx` | 41 s vertical biography short (first attempt; user found it "bland") |
 | `IcedTea` | `src/IcedTea.tsx` | 22 s 16:9 homage of an anime bar scene |
 | `LastSlice` | `src/LastSlice.tsx` | 22 s 16:9 original comedy short (pizza slice) |
+| `Term2` | `src/term2/Term2.tsx` | 6:50 16:9 school review (ICT 9 + H.E.), **chalkboard + motion graphics** 2D style |
 | `GroupA/GroupB/Heads/Base` stills | `src/Lineup.tsx` | character line-ups for checking designs |
 
 Shorts format: **1080×1920 (9:16), 30 fps**. Older 16:9 pieces are 1920×1080, 24 fps.
@@ -196,3 +197,17 @@ ffmpeg -i out/<name>.mp4 -vf "fps=1,scale=150:-1,tile=12x5" -frames:v 1 out/chec
 - Biography shorts about real people are fine; keep them respectful and factual, flag facts to verify.
 - No team/league logos or trademarks on shirts (colours + numbers only); generic magazine/sign names.
 - Homages of existing scenes: build our own characters/designs and audio; no copied dialogue/audio.
+
+## Chalkboard explainer style (Term2)
+
+- 2D only (no Three.js): renders fast. Procedural board textures `tools/make_board.py` (green for ICT,
+  slate for H.E.), chalk grain mask `public/term2/grain.png` applied via `WebkitMaskImage`.
+- Fonts from npm `@fontsource` copied to `public/fonts` (Cabin Sketch titles, Kalam body, Patrick Hand),
+  loaded with `FontFace` + `delayRender` (`useFonts`). Icons: npm `lucide` icon nodes drawn on with
+  `pathLength=1` dash animation (`Icon` in `src/term2/chalk.tsx`).
+- Data-driven scenes (`src/term2/scenes.ts`): each scene starts on a script line; every list item has a
+  `cue` phrase and pops in exactly when it is spoken. Layout kinds in `kinds.tsx` / `kinds2.tsx`.
+  SFX (chalk taps, writes, eraser) are generated automatically from the cues.
+- Long VO word timing: pocketsphinx ASR in chunks -> difflib match to the script -> forced alignment
+  per sentence (`set_align_text` + `d.seg()`), windows from the ASR anchors. `prep_vo.py` now keeps
+  per-line `words` if given. Acronyms spelled as letter words (`L_a`...).

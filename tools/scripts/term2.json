@@ -1,0 +1,7860 @@
+{
+ "gap": 0.22,
+ "keepGapBefore": {
+  "0": 0.85,
+  "1": 0.4,
+  "3": 0.4,
+  "22": 0.4,
+  "24": 0.85,
+  "25": 0.4,
+  "27": 0.4,
+  "29": 0.4,
+  "30": 0.4,
+  "33": 0.85,
+  "34": 0.4,
+  "36": 0.4,
+  "37": 0.4,
+  "40": 0.4,
+  "42": 0.4,
+  "43": 0.4,
+  "45": 0.4,
+  "47": 0.85,
+  "48": 0.4,
+  "50": 0.4,
+  "67": 0.85,
+  "68": 0.4,
+  "70": 0.4,
+  "71": 0.4,
+  "73": 0.4,
+  "74": 0.4,
+  "75": 0.4,
+  "76": 0.4,
+  "77": 0.4,
+  "78": 0.4,
+  "79": 0.4,
+  "80": 0.85,
+  "81": 0.4,
+  "82": 0.4,
+  "85": 0.85,
+  "86": 0.4,
+  "98": 0.4,
+  "99": 0.4,
+  "104": 0.85,
+  "105": 0.4,
+  "107": 0.4,
+  "109": 0.4,
+  "115": 0.4,
+  "116": 0.85,
+  "117": 0.4,
+  "118": 0.4,
+  "120": 0.4,
+  "121": 0.4,
+  "122": 0.4,
+  "123": 0.4,
+  "125": 0.4,
+  "126": 0.4
+ },
+ "lines": [
+  {
+   "para": 0,
+   "text": "Lesson 2: Contact Center Jargon and Computer Literacy.",
+   "s": 0.0,
+   "e": 2.36,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 0.0,
+     "e": 0.23
+    },
+    {
+     "w": "2:",
+     "s": 0.23,
+     "e": 0.43
+    },
+    {
+     "w": "Contact",
+     "s": 0.43,
+     "e": 0.98
+    },
+    {
+     "w": "Center",
+     "s": 0.98,
+     "e": 1.19
+    },
+    {
+     "w": "Jargon",
+     "s": 1.19,
+     "e": 1.58
+    },
+    {
+     "w": "and",
+     "s": 1.58,
+     "e": 1.73
+    },
+    {
+     "w": "Computer",
+     "s": 1.73,
+     "e": 2.0
+    },
+    {
+     "w": "Literacy.",
+     "s": 2.0,
+     "e": 2.36
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "text": "Jargon is the specialized words, abbreviations, and phrases used by Contact Center employees.",
+   "s": 2.81,
+   "e": 6.55,
+   "words": [
+    {
+     "w": "Jargon",
+     "s": 2.81,
+     "e": 3.16
+    },
+    {
+     "w": "is",
+     "s": 3.16,
+     "e": 3.28
+    },
+    {
+     "w": "the",
+     "s": 3.28,
+     "e": 3.35
+    },
+    {
+     "w": "specialized",
+     "s": 3.35,
+     "e": 3.77
+    },
+    {
+     "w": "words,",
+     "s": 3.77,
+     "e": 4.13
+    },
+    {
+     "w": "abbreviations,",
+     "s": 4.13,
+     "e": 4.68
+    },
+    {
+     "w": "and",
+     "s": 4.68,
+     "e": 4.77
+    },
+    {
+     "w": "phrases",
+     "s": 4.77,
+     "e": 5.21
+    },
+    {
+     "w": "used",
+     "s": 5.21,
+     "e": 5.45
+    },
+    {
+     "w": "by",
+     "s": 5.45,
+     "e": 5.55
+    },
+    {
+     "w": "Contact",
+     "s": 5.55,
+     "e": 5.88
+    },
+    {
+     "w": "Center",
+     "s": 5.88,
+     "e": 6.08
+    },
+    {
+     "w": "employees.",
+     "s": 6.08,
+     "e": 6.55
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "text": "It makes communication faster, clearer, and more professional, and it helps teams coordinate.",
+   "s": 6.69,
+   "e": 9.87,
+   "words": [
+    {
+     "w": "It",
+     "s": 6.69,
+     "e": 6.79
+    },
+    {
+     "w": "makes",
+     "s": 6.79,
+     "e": 6.92
+    },
+    {
+     "w": "communication",
+     "s": 6.92,
+     "e": 7.32
+    },
+    {
+     "w": "faster,",
+     "s": 7.32,
+     "e": 7.64
+    },
+    {
+     "w": "clearer,",
+     "s": 7.64,
+     "e": 8.1
+    },
+    {
+     "w": "and",
+     "s": 8.1,
+     "e": 8.22
+    },
+    {
+     "w": "more",
+     "s": 8.22,
+     "e": 8.32
+    },
+    {
+     "w": "professional,",
+     "s": 8.32,
+     "e": 8.81
+    },
+    {
+     "w": "and",
+     "s": 8.81,
+     "e": 8.96
+    },
+    {
+     "w": "it",
+     "s": 8.96,
+     "e": 9.02
+    },
+    {
+     "w": "helps",
+     "s": 9.02,
+     "e": 9.23
+    },
+    {
+     "w": "teams",
+     "s": 9.23,
+     "e": 9.45
+    },
+    {
+     "w": "coordinate.",
+     "s": 9.45,
+     "e": 9.87
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Agent: the employee who assists customers.",
+   "s": 10.44,
+   "e": 12.28,
+   "words": [
+    {
+     "w": "Agent:",
+     "s": 10.44,
+     "e": 10.79
+    },
+    {
+     "w": "the",
+     "s": 11.08,
+     "e": 11.18
+    },
+    {
+     "w": "employee",
+     "s": 11.18,
+     "e": 11.54
+    },
+    {
+     "w": "who",
+     "s": 11.54,
+     "e": 11.63
+    },
+    {
+     "w": "assists",
+     "s": 11.63,
+     "e": 11.9
+    },
+    {
+     "w": "customers.",
+     "s": 11.9,
+     "e": 12.28
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Customer or caller: the person asking for help.",
+   "s": 12.59,
+   "e": 14.22,
+   "words": [
+    {
+     "w": "Customer",
+     "s": 12.59,
+     "e": 12.91
+    },
+    {
+     "w": "or",
+     "s": 12.91,
+     "e": 12.98
+    },
+    {
+     "w": "caller:",
+     "s": 12.98,
+     "e": 13.29
+    },
+    {
+     "w": "the",
+     "s": 13.29,
+     "e": 13.48
+    },
+    {
+     "w": "person",
+     "s": 13.48,
+     "e": 13.73
+    },
+    {
+     "w": "asking",
+     "s": 13.73,
+     "e": 13.96
+    },
+    {
+     "w": "for",
+     "s": 13.96,
+     "e": 14.03
+    },
+    {
+     "w": "help.",
+     "s": 14.03,
+     "e": 14.22
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Inbound call: a call received from a customer.",
+   "s": 14.57,
+   "e": 16.33,
+   "words": [
+    {
+     "w": "Inbound",
+     "s": 14.57,
+     "e": 14.84
+    },
+    {
+     "w": "call:",
+     "s": 14.84,
+     "e": 15.11
+    },
+    {
+     "w": "a",
+     "s": 15.29,
+     "e": 15.33
+    },
+    {
+     "w": "call",
+     "s": 15.33,
+     "e": 15.51
+    },
+    {
+     "w": "received",
+     "s": 15.51,
+     "e": 15.83
+    },
+    {
+     "w": "from",
+     "s": 15.83,
+     "e": 15.97
+    },
+    {
+     "w": "a",
+     "s": 15.97,
+     "e": 16.0
+    },
+    {
+     "w": "customer.",
+     "s": 16.0,
+     "e": 16.33
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Outbound call: a call made by an agent to a customer.",
+   "s": 16.58,
+   "e": 18.55,
+   "words": [
+    {
+     "w": "Outbound",
+     "s": 16.58,
+     "e": 16.85
+    },
+    {
+     "w": "call:",
+     "s": 16.85,
+     "e": 17.18
+    },
+    {
+     "w": "a",
+     "s": 17.18,
+     "e": 17.28
+    },
+    {
+     "w": "call",
+     "s": 17.28,
+     "e": 17.44
+    },
+    {
+     "w": "made",
+     "s": 17.44,
+     "e": 17.61
+    },
+    {
+     "w": "by",
+     "s": 17.61,
+     "e": 17.7
+    },
+    {
+     "w": "an",
+     "s": 17.7,
+     "e": 17.78
+    },
+    {
+     "w": "agent",
+     "s": 17.78,
+     "e": 18.05
+    },
+    {
+     "w": "to",
+     "s": 18.05,
+     "e": 18.19
+    },
+    {
+     "w": "a",
+     "s": 18.19,
+     "e": 18.22
+    },
+    {
+     "w": "customer.",
+     "s": 18.22,
+     "e": 18.55
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Hold: pausing the call while checking information.",
+   "s": 18.92,
+   "e": 20.74,
+   "words": [
+    {
+     "w": "Hold:",
+     "s": 18.92,
+     "e": 19.28
+    },
+    {
+     "w": "pausing",
+     "s": 19.28,
+     "e": 19.71
+    },
+    {
+     "w": "the",
+     "s": 19.71,
+     "e": 19.77
+    },
+    {
+     "w": "call",
+     "s": 19.77,
+     "e": 19.97
+    },
+    {
+     "w": "while",
+     "s": 19.97,
+     "e": 20.1
+    },
+    {
+     "w": "checking",
+     "s": 20.1,
+     "e": 20.34
+    },
+    {
+     "w": "information.",
+     "s": 20.34,
+     "e": 20.74
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Transfer: moving the call to another agent or department.",
+   "s": 21.05,
+   "e": 22.99,
+   "words": [
+    {
+     "w": "Transfer:",
+     "s": 21.05,
+     "e": 21.46
+    },
+    {
+     "w": "moving",
+     "s": 21.65,
+     "e": 21.82
+    },
+    {
+     "w": "the",
+     "s": 21.82,
+     "e": 21.88
+    },
+    {
+     "w": "call",
+     "s": 21.88,
+     "e": 22.02
+    },
+    {
+     "w": "to",
+     "s": 22.02,
+     "e": 22.09
+    },
+    {
+     "w": "another",
+     "s": 22.09,
+     "e": 22.27
+    },
+    {
+     "w": "agent",
+     "s": 22.27,
+     "e": 22.52
+    },
+    {
+     "w": "or",
+     "s": 22.52,
+     "e": 22.64
+    },
+    {
+     "w": "department.",
+     "s": 22.64,
+     "e": 22.99
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Escalation: referring the concern to someone with higher authority.",
+   "s": 23.34,
+   "e": 25.52,
+   "words": [
+    {
+     "w": "Escalation:",
+     "s": 23.34,
+     "e": 23.83
+    },
+    {
+     "w": "referring",
+     "s": 24.0,
+     "e": 24.24
+    },
+    {
+     "w": "the",
+     "s": 24.24,
+     "e": 24.3
+    },
+    {
+     "w": "concern",
+     "s": 24.3,
+     "e": 24.54
+    },
+    {
+     "w": "to",
+     "s": 24.54,
+     "e": 24.6
+    },
+    {
+     "w": "someone",
+     "s": 24.6,
+     "e": 24.83
+    },
+    {
+     "w": "with",
+     "s": 24.83,
+     "e": 24.92
+    },
+    {
+     "w": "higher",
+     "s": 24.92,
+     "e": 25.11
+    },
+    {
+     "w": "authority.",
+     "s": 25.11,
+     "e": 25.52
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Script: a prepared guide for what to say.",
+   "s": 25.8,
+   "e": 27.38,
+   "words": [
+    {
+     "w": "Script:",
+     "s": 25.8,
+     "e": 26.31
+    },
+    {
+     "w": "a",
+     "s": 26.31,
+     "e": 26.37
+    },
+    {
+     "w": "prepared",
+     "s": 26.37,
+     "e": 26.63
+    },
+    {
+     "w": "guide",
+     "s": 26.63,
+     "e": 26.84
+    },
+    {
+     "w": "for",
+     "s": 26.84,
+     "e": 26.92
+    },
+    {
+     "w": "what",
+     "s": 26.92,
+     "e": 27.04
+    },
+    {
+     "w": "to",
+     "s": 27.04,
+     "e": 27.1
+    },
+    {
+     "w": "say.",
+     "s": 27.1,
+     "e": 27.38
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Ticket: a recorded concern that needs to be tracked.",
+   "s": 27.67,
+   "e": 29.51,
+   "words": [
+    {
+     "w": "Ticket:",
+     "s": 27.67,
+     "e": 28.12
+    },
+    {
+     "w": "a",
+     "s": 28.12,
+     "e": 28.21
+    },
+    {
+     "w": "recorded",
+     "s": 28.21,
+     "e": 28.49
+    },
+    {
+     "w": "concern",
+     "s": 28.49,
+     "e": 28.81
+    },
+    {
+     "w": "that",
+     "s": 28.81,
+     "e": 28.92
+    },
+    {
+     "w": "needs",
+     "s": 28.92,
+     "e": 29.06
+    },
+    {
+     "w": "to",
+     "s": 29.06,
+     "e": 29.12
+    },
+    {
+     "w": "be",
+     "s": 29.12,
+     "e": 29.19
+    },
+    {
+     "w": "tracked.",
+     "s": 29.19,
+     "e": 29.51
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "AHT: Average Handle Time.",
+   "s": 29.88,
+   "e": 31.28,
+   "words": [
+    {
+     "w": "AHT:",
+     "s": 29.88,
+     "e": 30.42
+    },
+    {
+     "w": "Average",
+     "s": 30.57,
+     "e": 30.84
+    },
+    {
+     "w": "Handle",
+     "s": 30.84,
+     "e": 31.06
+    },
+    {
+     "w": "Time.",
+     "s": 31.06,
+     "e": 31.28
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "FCR: First Call Resolution, solving the concern on the first contact.",
+   "s": 31.59,
+   "e": 34.21,
+   "words": [
+    {
+     "w": "FCR:",
+     "s": 31.59,
+     "e": 32.17
+    },
+    {
+     "w": "First",
+     "s": 32.17,
+     "e": 32.37
+    },
+    {
+     "w": "Call",
+     "s": 32.37,
+     "e": 32.5
+    },
+    {
+     "w": "Resolution,",
+     "s": 32.5,
+     "e": 32.89
+    },
+    {
+     "w": "solving",
+     "s": 33.02,
+     "e": 33.25
+    },
+    {
+     "w": "the",
+     "s": 33.25,
+     "e": 33.31
+    },
+    {
+     "w": "concern",
+     "s": 33.31,
+     "e": 33.57
+    },
+    {
+     "w": "on",
+     "s": 33.57,
+     "e": 33.66
+    },
+    {
+     "w": "the",
+     "s": 33.66,
+     "e": 33.72
+    },
+    {
+     "w": "first",
+     "s": 33.72,
+     "e": 33.89
+    },
+    {
+     "w": "contact.",
+     "s": 33.89,
+     "e": 34.21
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "QA: Quality Assurance, checking the agent's work.",
+   "s": 34.59,
+   "e": 36.57,
+   "words": [
+    {
+     "w": "QA:",
+     "s": 34.59,
+     "e": 34.93
+    },
+    {
+     "w": "Quality",
+     "s": 34.93,
+     "e": 35.35
+    },
+    {
+     "w": "Assurance,",
+     "s": 35.35,
+     "e": 35.79
+    },
+    {
+     "w": "checking",
+     "s": 35.79,
+     "e": 36.02
+    },
+    {
+     "w": "the",
+     "s": 36.02,
+     "e": 36.11
+    },
+    {
+     "w": "agent's",
+     "s": 36.11,
+     "e": 36.32
+    },
+    {
+     "w": "work.",
+     "s": 36.32,
+     "e": 36.57
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "KPI: Key Performance Indicator, a measure of performance.",
+   "s": 36.94,
+   "e": 39.38,
+   "words": [
+    {
+     "w": "KPI:",
+     "s": 36.94,
+     "e": 37.41
+    },
+    {
+     "w": "Key",
+     "s": 37.41,
+     "e": 37.71
+    },
+    {
+     "w": "Performance",
+     "s": 37.71,
+     "e": 38.07
+    },
+    {
+     "w": "Indicator,",
+     "s": 38.07,
+     "e": 38.55
+    },
+    {
+     "w": "a",
+     "s": 38.55,
+     "e": 38.63
+    },
+    {
+     "w": "measure",
+     "s": 38.63,
+     "e": 38.91
+    },
+    {
+     "w": "of",
+     "s": 38.91,
+     "e": 38.98
+    },
+    {
+     "w": "performance.",
+     "s": 38.98,
+     "e": 39.38
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "CSAT: Customer Satisfaction.",
+   "s": 39.75,
+   "e": 41.11,
+   "words": [
+    {
+     "w": "CSAT:",
+     "s": 39.75,
+     "e": 40.24
+    },
+    {
+     "w": "Customer",
+     "s": 40.24,
+     "e": 40.61
+    },
+    {
+     "w": "Satisfaction.",
+     "s": 40.61,
+     "e": 41.11
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Upselling: offering a higher-priced upgrade.",
+   "s": 41.58,
+   "e": 43.17,
+   "words": [
+    {
+     "w": "Upselling:",
+     "s": 41.58,
+     "e": 42.07
+    },
+    {
+     "w": "offering",
+     "s": 42.07,
+     "e": 42.36
+    },
+    {
+     "w": "a",
+     "s": 42.36,
+     "e": 42.39
+    },
+    {
+     "w": "higher-priced",
+     "s": 42.39,
+     "e": 42.84
+    },
+    {
+     "w": "upgrade.",
+     "s": 42.84,
+     "e": 43.17
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Cross-selling: offering related products.",
+   "s": 43.53,
+   "e": 44.92,
+   "words": [
+    {
+     "w": "Cross-selling:",
+     "s": 43.53,
+     "e": 44.06
+    },
+    {
+     "w": "offering",
+     "s": 44.06,
+     "e": 44.36
+    },
+    {
+     "w": "related",
+     "s": 44.36,
+     "e": 44.6
+    },
+    {
+     "w": "products.",
+     "s": 44.6,
+     "e": 44.92
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Wrap-up and ACW, After-Call Work: tasks done after the call, like documenting it.",
+   "s": 44.92,
+   "e": 50.7,
+   "words": [
+    {
+     "w": "Wrap-up",
+     "s": 44.92,
+     "e": 44.97
+    },
+    {
+     "w": "and",
+     "s": 44.92,
+     "e": 44.97
+    },
+    {
+     "w": "ACW,",
+     "s": 45.84,
+     "e": 46.36
+    },
+    {
+     "w": "After-Call",
+     "s": 46.36,
+     "e": 46.72
+    },
+    {
+     "w": "Work:",
+     "s": 46.72,
+     "e": 47.08
+    },
+    {
+     "w": "tasks",
+     "s": 47.08,
+     "e": 47.39
+    },
+    {
+     "w": "done",
+     "s": 47.39,
+     "e": 47.57
+    },
+    {
+     "w": "after",
+     "s": 47.57,
+     "e": 47.77
+    },
+    {
+     "w": "the",
+     "s": 47.77,
+     "e": 47.83
+    },
+    {
+     "w": "call,",
+     "s": 47.83,
+     "e": 48.06
+    },
+    {
+     "w": "like",
+     "s": 48.06,
+     "e": 48.2
+    },
+    {
+     "w": "documenting",
+     "s": 48.2,
+     "e": 48.69
+    },
+    {
+     "w": "it.",
+     "s": 50.11,
+     "e": 50.7
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "Login: entering a username and password.",
+   "s": 50.7,
+   "e": 52.13,
+   "words": [
+    {
+     "w": "Login:",
+     "s": 50.7,
+     "e": 50.75
+    },
+    {
+     "w": "entering",
+     "s": 50.7,
+     "e": 50.75
+    },
+    {
+     "w": "a",
+     "s": 50.7,
+     "e": 50.75
+    },
+    {
+     "w": "username",
+     "s": 51.1,
+     "e": 51.48
+    },
+    {
+     "w": "and",
+     "s": 51.48,
+     "e": 51.72
+    },
+    {
+     "w": "password.",
+     "s": 51.72,
+     "e": 52.13
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "text": "CRM: Customer Relationship Management, the system that stores customer information.",
+   "s": 52.13,
+   "e": 54.02,
+   "words": [
+    {
+     "w": "CRM:",
+     "s": 52.13,
+     "e": 52.18
+    },
+    {
+     "w": "Customer",
+     "s": 52.13,
+     "e": 52.18
+    },
+    {
+     "w": "Relationship",
+     "s": 52.13,
+     "e": 52.18
+    },
+    {
+     "w": "Management,",
+     "s": 52.13,
+     "e": 52.403
+    },
+    {
+     "w": "the",
+     "s": 52.403,
+     "e": 52.562
+    },
+    {
+     "w": "system",
+     "s": 52.562,
+     "e": 52.815
+    },
+    {
+     "w": "that",
+     "s": 52.815,
+     "e": 53.006
+    },
+    {
+     "w": "stores",
+     "s": 53.006,
+     "e": 53.259
+    },
+    {
+     "w": "customer",
+     "s": 53.259,
+     "e": 53.576
+    },
+    {
+     "w": "information.",
+     "s": 53.576,
+     "e": 54.02
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "text": "The ten computer literacy skills: keyboarding, mouse and touchpad, file management, word processing, internet browsing, email, basic spreadsheets, online chat, multitasking, and basic troubleshooting.",
+   "s": 54.45,
+   "e": 63.54,
+   "words": [
+    {
+     "w": "The",
+     "s": 54.45,
+     "e": 54.53
+    },
+    {
+     "w": "ten",
+     "s": 54.53,
+     "e": 54.67
+    },
+    {
+     "w": "computer",
+     "s": 54.67,
+     "e": 54.91
+    },
+    {
+     "w": "literacy",
+     "s": 54.91,
+     "e": 55.16
+    },
+    {
+     "w": "skills:",
+     "s": 55.16,
+     "e": 55.43
+    },
+    {
+     "w": "keyboarding,",
+     "s": 55.68,
+     "e": 56.09
+    },
+    {
+     "w": "mouse",
+     "s": 56.28,
+     "e": 56.51
+    },
+    {
+     "w": "and",
+     "s": 56.51,
+     "e": 56.6
+    },
+    {
+     "w": "touchpad,",
+     "s": 56.6,
+     "e": 56.97
+    },
+    {
+     "w": "file",
+     "s": 57.25,
+     "e": 57.42
+    },
+    {
+     "w": "management,",
+     "s": 57.42,
+     "e": 57.99
+    },
+    {
+     "w": "word",
+     "s": 57.99,
+     "e": 58.2
+    },
+    {
+     "w": "processing,",
+     "s": 58.2,
+     "e": 58.58
+    },
+    {
+     "w": "internet",
+     "s": 58.87,
+     "e": 59.12
+    },
+    {
+     "w": "browsing,",
+     "s": 59.12,
+     "e": 59.47
+    },
+    {
+     "w": "email,",
+     "s": 59.77,
+     "e": 60.1
+    },
+    {
+     "w": "basic",
+     "s": 60.43,
+     "e": 60.64
+    },
+    {
+     "w": "spreadsheets,",
+     "s": 60.64,
+     "e": 61.04
+    },
+    {
+     "w": "online",
+     "s": 61.24,
+     "e": 61.55
+    },
+    {
+     "w": "chat,",
+     "s": 61.55,
+     "e": 62.09
+    },
+    {
+     "w": "multitasking,",
+     "s": 62.09,
+     "e": 62.74
+    },
+    {
+     "w": "and",
+     "s": 62.74,
+     "e": 62.9
+    },
+    {
+     "w": "basic",
+     "s": 62.9,
+     "e": 63.13
+    },
+    {
+     "w": "troubleshooting.",
+     "s": 63.13,
+     "e": 63.54
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "text": "Multitasking means you listen, speak, type, search, record, and respond.",
+   "s": 63.92,
+   "e": 66.88,
+   "words": [
+    {
+     "w": "Multitasking",
+     "s": 63.92,
+     "e": 64.37
+    },
+    {
+     "w": "means",
+     "s": 64.37,
+     "e": 64.52
+    },
+    {
+     "w": "you",
+     "s": 64.52,
+     "e": 64.59
+    },
+    {
+     "w": "listen,",
+     "s": 64.59,
+     "e": 64.93
+    },
+    {
+     "w": "speak,",
+     "s": 64.93,
+     "e": 65.34
+    },
+    {
+     "w": "type,",
+     "s": 65.34,
+     "e": 65.75
+    },
+    {
+     "w": "search,",
+     "s": 65.75,
+     "e": 66.11
+    },
+    {
+     "w": "record,",
+     "s": 66.11,
+     "e": 66.46
+    },
+    {
+     "w": "and",
+     "s": 66.46,
+     "e": 66.58
+    },
+    {
+     "w": "respond.",
+     "s": 66.58,
+     "e": 66.88
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "text": "Lesson 3: Inbound versus Outbound Calls.",
+   "s": 67.42,
+   "e": 69.16,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 67.42,
+     "e": 67.62
+    },
+    {
+     "w": "3:",
+     "s": 67.62,
+     "e": 68.0
+    },
+    {
+     "w": "Inbound",
+     "s": 68.0,
+     "e": 68.33
+    },
+    {
+     "w": "versus",
+     "s": 68.33,
+     "e": 68.58
+    },
+    {
+     "w": "Outbound",
+     "s": 68.58,
+     "e": 68.84
+    },
+    {
+     "w": "Calls.",
+     "s": 68.84,
+     "e": 69.16
+    }
+   ]
+  },
+  {
+   "para": 5,
+   "text": "Inbound: the customer calls the Contact Center.",
+   "s": 69.54,
+   "e": 71.18,
+   "words": [
+    {
+     "w": "Inbound:",
+     "s": 69.54,
+     "e": 69.91
+    },
+    {
+     "w": "the",
+     "s": 69.91,
+     "e": 70.11
+    },
+    {
+     "w": "customer",
+     "s": 70.11,
+     "e": 70.33
+    },
+    {
+     "w": "calls",
+     "s": 70.33,
+     "e": 70.58
+    },
+    {
+     "w": "the",
+     "s": 70.58,
+     "e": 70.64
+    },
+    {
+     "w": "Contact",
+     "s": 70.64,
+     "e": 70.93
+    },
+    {
+     "w": "Center.",
+     "s": 70.93,
+     "e": 71.18
+    }
+   ]
+  },
+  {
+   "para": 5,
+   "text": "Inbound services are customer service, technical support, billing assistance, product information, complaint handling, and order support.",
+   "s": 71.53,
+   "e": 76.43,
+   "words": [
+    {
+     "w": "Inbound",
+     "s": 71.53,
+     "e": 71.78
+    },
+    {
+     "w": "services",
+     "s": 71.78,
+     "e": 72.08
+    },
+    {
+     "w": "are",
+     "s": 72.08,
+     "e": 72.3
+    },
+    {
+     "w": "customer",
+     "s": 72.3,
+     "e": 72.59
+    },
+    {
+     "w": "service,",
+     "s": 72.59,
+     "e": 72.87
+    },
+    {
+     "w": "technical",
+     "s": 73.02,
+     "e": 73.28
+    },
+    {
+     "w": "support,",
+     "s": 73.28,
+     "e": 73.56
+    },
+    {
+     "w": "billing",
+     "s": 73.56,
+     "e": 73.93
+    },
+    {
+     "w": "assistance,",
+     "s": 73.93,
+     "e": 74.26
+    },
+    {
+     "w": "product",
+     "s": 74.26,
+     "e": 74.66
+    },
+    {
+     "w": "information,",
+     "s": 74.66,
+     "e": 75.04
+    },
+    {
+     "w": "complaint",
+     "s": 75.04,
+     "e": 75.48
+    },
+    {
+     "w": "handling,",
+     "s": 75.48,
+     "e": 75.72
+    },
+    {
+     "w": "and",
+     "s": 75.86,
+     "e": 75.99
+    },
+    {
+     "w": "order",
+     "s": 75.99,
+     "e": 76.15
+    },
+    {
+     "w": "support.",
+     "s": 76.15,
+     "e": 76.43
+    }
+   ]
+  },
+  {
+   "para": 6,
+   "text": "Outbound: the Contact Center calls the customer.",
+   "s": 76.9,
+   "e": 78.44,
+   "words": [
+    {
+     "w": "Outbound:",
+     "s": 76.9,
+     "e": 77.25
+    },
+    {
+     "w": "the",
+     "s": 77.25,
+     "e": 77.42
+    },
+    {
+     "w": "Contact",
+     "s": 77.42,
+     "e": 77.67
+    },
+    {
+     "w": "Center",
+     "s": 77.67,
+     "e": 77.85
+    },
+    {
+     "w": "calls",
+     "s": 77.85,
+     "e": 78.06
+    },
+    {
+     "w": "the",
+     "s": 78.06,
+     "e": 78.12
+    },
+    {
+     "w": "customer.",
+     "s": 78.12,
+     "e": 78.44
+    }
+   ]
+  },
+  {
+   "para": 6,
+   "text": "Outbound services are telemarketing, sales, customer surveys, appointment setting, follow-up calls, payment reminders, and customer retention.",
+   "s": 79.01,
+   "e": 82.47,
+   "words": [
+    {
+     "w": "Outbound",
+     "s": 79.01,
+     "e": 79.228
+    },
+    {
+     "w": "services",
+     "s": 79.228,
+     "e": 79.445
+    },
+    {
+     "w": "are",
+     "s": 79.445,
+     "e": 79.554
+    },
+    {
+     "w": "telemarketing,",
+     "s": 79.554,
+     "e": 79.902
+    },
+    {
+     "w": "sales,",
+     "s": 79.902,
+     "e": 80.076
+    },
+    {
+     "w": "customer",
+     "s": 80.076,
+     "e": 80.294
+    },
+    {
+     "w": "surveys,",
+     "s": 80.294,
+     "e": 80.512
+    },
+    {
+     "w": "appointment",
+     "s": 80.512,
+     "e": 80.794
+    },
+    {
+     "w": "setting,",
+     "s": 80.794,
+     "e": 81.012
+    },
+    {
+     "w": "follow-up",
+     "s": 81.012,
+     "e": 81.251
+    },
+    {
+     "w": "calls,",
+     "s": 81.251,
+     "e": 81.425
+    },
+    {
+     "w": "payment",
+     "s": 81.425,
+     "e": 81.621
+    },
+    {
+     "w": "reminders,",
+     "s": 81.621,
+     "e": 81.882
+    },
+    {
+     "w": "and",
+     "s": 81.882,
+     "e": 81.991
+    },
+    {
+     "w": "customer",
+     "s": 81.991,
+     "e": 82.209
+    },
+    {
+     "w": "retention.",
+     "s": 82.209,
+     "e": 82.47
+    }
+   ]
+  },
+  {
+   "para": 7,
+   "text": "The ten services offered in Contact Centers: customer service, technical support, sales, telemarketing, billing and account assistance, order taking and support, complaint handling, appointment setting, customer surveys, and follow-up services.",
+   "s": 82.47,
+   "e": 95.06,
+   "words": [
+    {
+     "w": "The",
+     "s": 82.47,
+     "e": 83.12
+    },
+    {
+     "w": "ten",
+     "s": 83.78,
+     "e": 83.95
+    },
+    {
+     "w": "services",
+     "s": 84.28,
+     "e": 84.99
+    },
+    {
+     "w": "offered",
+     "s": 84.99,
+     "e": 85.3
+    },
+    {
+     "w": "in",
+     "s": 85.3,
+     "e": 85.41
+    },
+    {
+     "w": "Contact",
+     "s": 85.41,
+     "e": 85.76
+    },
+    {
+     "w": "Centers:",
+     "s": 85.76,
+     "e": 86.12
+    },
+    {
+     "w": "customer",
+     "s": 86.4,
+     "e": 86.71
+    },
+    {
+     "w": "service,",
+     "s": 86.71,
+     "e": 87.05
+    },
+    {
+     "w": "technical",
+     "s": 87.05,
+     "e": 87.5
+    },
+    {
+     "w": "support,",
+     "s": 87.5,
+     "e": 88.08
+    },
+    {
+     "w": "sales,",
+     "s": 88.08,
+     "e": 88.58
+    },
+    {
+     "w": "telemarketing,",
+     "s": 88.75,
+     "e": 89.32
+    },
+    {
+     "w": "billing",
+     "s": 89.5,
+     "e": 89.76
+    },
+    {
+     "w": "and",
+     "s": 89.76,
+     "e": 89.85
+    },
+    {
+     "w": "account",
+     "s": 89.85,
+     "e": 90.07
+    },
+    {
+     "w": "assistance,",
+     "s": 90.07,
+     "e": 90.62
+    },
+    {
+     "w": "order",
+     "s": 90.62,
+     "e": 90.9
+    },
+    {
+     "w": "taking",
+     "s": 90.9,
+     "e": 91.14
+    },
+    {
+     "w": "and",
+     "s": 91.14,
+     "e": 91.23
+    },
+    {
+     "w": "support,",
+     "s": 91.23,
+     "e": 91.74
+    },
+    {
+     "w": "complaint",
+     "s": 91.74,
+     "e": 92.09
+    },
+    {
+     "w": "handling,",
+     "s": 92.09,
+     "e": 92.4
+    },
+    {
+     "w": "appointment",
+     "s": 92.6,
+     "e": 92.9
+    },
+    {
+     "w": "setting,",
+     "s": 92.9,
+     "e": 93.16
+    },
+    {
+     "w": "customer",
+     "s": 93.33,
+     "e": 93.64
+    },
+    {
+     "w": "surveys,",
+     "s": 93.64,
+     "e": 94.17
+    },
+    {
+     "w": "and",
+     "s": 94.17,
+     "e": 94.31
+    },
+    {
+     "w": "follow-up",
+     "s": 94.31,
+     "e": 94.63
+    },
+    {
+     "w": "services.",
+     "s": 94.63,
+     "e": 95.06
+    }
+   ]
+  },
+  {
+   "para": 8,
+   "text": "Every call has a call type and a service type.",
+   "s": 95.65,
+   "e": 97.71,
+   "words": [
+    {
+     "w": "Every",
+     "s": 95.65,
+     "e": 95.82
+    },
+    {
+     "w": "call",
+     "s": 95.82,
+     "e": 96.1
+    },
+    {
+     "w": "has",
+     "s": 96.1,
+     "e": 96.28
+    },
+    {
+     "w": "a",
+     "s": 96.28,
+     "e": 96.31
+    },
+    {
+     "w": "call",
+     "s": 96.31,
+     "e": 96.5
+    },
+    {
+     "w": "type",
+     "s": 96.5,
+     "e": 96.86
+    },
+    {
+     "w": "and",
+     "s": 96.86,
+     "e": 96.99
+    },
+    {
+     "w": "a",
+     "s": 96.99,
+     "e": 97.02
+    },
+    {
+     "w": "service",
+     "s": 97.02,
+     "e": 97.24
+    },
+    {
+     "w": "type.",
+     "s": 97.24,
+     "e": 97.71
+    }
+   ]
+  },
+  {
+   "para": 8,
+   "text": "A customer calls because the internet is down: inbound, technical support.",
+   "s": 97.71,
+   "e": 100.27,
+   "words": [
+    {
+     "w": "A",
+     "s": 97.71,
+     "e": 97.76
+    },
+    {
+     "w": "customer",
+     "s": 97.72,
+     "e": 97.99
+    },
+    {
+     "w": "calls",
+     "s": 97.99,
+     "e": 98.2
+    },
+    {
+     "w": "because",
+     "s": 98.2,
+     "e": 98.38
+    },
+    {
+     "w": "the",
+     "s": 98.38,
+     "e": 98.46
+    },
+    {
+     "w": "internet",
+     "s": 98.46,
+     "e": 98.67
+    },
+    {
+     "w": "is",
+     "s": 98.67,
+     "e": 98.75
+    },
+    {
+     "w": "down:",
+     "s": 98.75,
+     "e": 98.98
+    },
+    {
+     "w": "inbound,",
+     "s": 99.16,
+     "e": 99.7
+    },
+    {
+     "w": "technical",
+     "s": 99.7,
+     "e": 99.97
+    },
+    {
+     "w": "support.",
+     "s": 99.97,
+     "e": 100.27
+    }
+   ]
+  },
+  {
+   "para": 8,
+   "text": "An agent calls to offer a new plan: outbound, sales.",
+   "s": 100.36,
+   "e": 102.81,
+   "words": [
+    {
+     "w": "An",
+     "s": 100.36,
+     "e": 100.58
+    },
+    {
+     "w": "agent",
+     "s": 100.58,
+     "e": 100.83
+    },
+    {
+     "w": "calls",
+     "s": 100.83,
+     "e": 101.01
+    },
+    {
+     "w": "to",
+     "s": 101.01,
+     "e": 101.14
+    },
+    {
+     "w": "offer",
+     "s": 101.14,
+     "e": 101.31
+    },
+    {
+     "w": "a",
+     "s": 101.31,
+     "e": 101.35
+    },
+    {
+     "w": "new",
+     "s": 101.35,
+     "e": 101.45
+    },
+    {
+     "w": "plan:",
+     "s": 101.45,
+     "e": 101.82
+    },
+    {
+     "w": "outbound,",
+     "s": 101.97,
+     "e": 102.45
+    },
+    {
+     "w": "sales.",
+     "s": 102.45,
+     "e": 102.81
+    }
+   ]
+  },
+  {
+   "para": 9,
+   "text": "Lesson 4: Duties, Responsibilities, Skills, and Attributes.",
+   "s": 103.45,
+   "e": 106.12,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 103.45,
+     "e": 103.68
+    },
+    {
+     "w": "4:",
+     "s": 103.68,
+     "e": 103.97
+    },
+    {
+     "w": "Duties,",
+     "s": 104.1,
+     "e": 104.47
+    },
+    {
+     "w": "Responsibilities,",
+     "s": 104.47,
+     "e": 105.14
+    },
+    {
+     "w": "Skills,",
+     "s": 105.14,
+     "e": 105.57
+    },
+    {
+     "w": "and",
+     "s": 105.57,
+     "e": 105.68
+    },
+    {
+     "w": "Attributes.",
+     "s": 105.68,
+     "e": 106.12
+    }
+   ]
+  },
+  {
+   "para": 10,
+   "text": "A Contact Center employee assists customers through phone, email, live chat, social media, and online messaging.",
+   "s": 106.81,
+   "e": 111.05,
+   "words": [
+    {
+     "w": "A",
+     "s": 106.81,
+     "e": 106.88
+    },
+    {
+     "w": "Contact",
+     "s": 106.88,
+     "e": 107.17
+    },
+    {
+     "w": "Center",
+     "s": 107.17,
+     "e": 107.32
+    },
+    {
+     "w": "employee",
+     "s": 107.32,
+     "e": 107.64
+    },
+    {
+     "w": "assists",
+     "s": 107.64,
+     "e": 107.9
+    },
+    {
+     "w": "customers",
+     "s": 107.9,
+     "e": 108.26
+    },
+    {
+     "w": "through",
+     "s": 108.26,
+     "e": 108.36
+    },
+    {
+     "w": "phone,",
+     "s": 108.36,
+     "e": 108.8
+    },
+    {
+     "w": "email,",
+     "s": 108.8,
+     "e": 109.25
+    },
+    {
+     "w": "live",
+     "s": 109.25,
+     "e": 109.45
+    },
+    {
+     "w": "chat,",
+     "s": 109.45,
+     "e": 109.8
+    },
+    {
+     "w": "social",
+     "s": 109.8,
+     "e": 110.09
+    },
+    {
+     "w": "media,",
+     "s": 110.09,
+     "e": 110.35
+    },
+    {
+     "w": "and",
+     "s": 110.35,
+     "e": 110.52
+    },
+    {
+     "w": "online",
+     "s": 110.52,
+     "e": 110.77
+    },
+    {
+     "w": "messaging.",
+     "s": 110.77,
+     "e": 111.05
+    }
+   ]
+  },
+  {
+   "para": 10,
+   "text": "Examples are customer service representatives, technical support representatives, sales representatives, quality analysts, team leaders, and trainers.",
+   "s": 111.52,
+   "e": 116.63,
+   "words": [
+    {
+     "w": "Examples",
+     "s": 111.52,
+     "e": 111.88
+    },
+    {
+     "w": "are",
+     "s": 111.88,
+     "e": 111.94
+    },
+    {
+     "w": "customer",
+     "s": 111.94,
+     "e": 112.2
+    },
+    {
+     "w": "service",
+     "s": 112.2,
+     "e": 112.4
+    },
+    {
+     "w": "representatives,",
+     "s": 112.4,
+     "e": 112.83
+    },
+    {
+     "w": "technical",
+     "s": 112.83,
+     "e": 113.25
+    },
+    {
+     "w": "support",
+     "s": 113.25,
+     "e": 113.46
+    },
+    {
+     "w": "representatives,",
+     "s": 113.46,
+     "e": 114.07
+    },
+    {
+     "w": "sales",
+     "s": 114.07,
+     "e": 114.28
+    },
+    {
+     "w": "representatives,",
+     "s": 114.28,
+     "e": 114.71
+    },
+    {
+     "w": "quality",
+     "s": 114.71,
+     "e": 115.14
+    },
+    {
+     "w": "analysts,",
+     "s": 115.14,
+     "e": 115.49
+    },
+    {
+     "w": "team",
+     "s": 115.49,
+     "e": 115.8
+    },
+    {
+     "w": "leaders,",
+     "s": 115.8,
+     "e": 116.18
+    },
+    {
+     "w": "and",
+     "s": 116.18,
+     "e": 116.32
+    },
+    {
+     "w": "trainers.",
+     "s": 116.32,
+     "e": 116.63
+    }
+   ]
+  },
+  {
+   "para": 11,
+   "text": "The seven duties: answer calls and messages, listen to concerns, provide information, solve problems, record interactions, follow company procedures, and protect customer information.",
+   "s": 117.3,
+   "e": 125.0,
+   "words": [
+    {
+     "w": "The",
+     "s": 117.3,
+     "e": 117.38
+    },
+    {
+     "w": "seven",
+     "s": 117.38,
+     "e": 117.58
+    },
+    {
+     "w": "duties:",
+     "s": 117.58,
+     "e": 117.9
+    },
+    {
+     "w": "answer",
+     "s": 118.19,
+     "e": 118.4
+    },
+    {
+     "w": "calls",
+     "s": 118.4,
+     "e": 118.62
+    },
+    {
+     "w": "and",
+     "s": 118.62,
+     "e": 118.71
+    },
+    {
+     "w": "messages,",
+     "s": 118.71,
+     "e": 119.05
+    },
+    {
+     "w": "listen",
+     "s": 119.24,
+     "e": 119.49
+    },
+    {
+     "w": "to",
+     "s": 119.49,
+     "e": 119.55
+    },
+    {
+     "w": "concerns,",
+     "s": 119.55,
+     "e": 120.0
+    },
+    {
+     "w": "provide",
+     "s": 120.0,
+     "e": 120.44
+    },
+    {
+     "w": "information,",
+     "s": 120.44,
+     "e": 120.88
+    },
+    {
+     "w": "solve",
+     "s": 121.02,
+     "e": 121.25
+    },
+    {
+     "w": "problems,",
+     "s": 121.25,
+     "e": 121.84
+    },
+    {
+     "w": "record",
+     "s": 121.84,
+     "e": 122.13
+    },
+    {
+     "w": "interactions,",
+     "s": 122.13,
+     "e": 122.67
+    },
+    {
+     "w": "follow",
+     "s": 122.67,
+     "e": 123.07
+    },
+    {
+     "w": "company",
+     "s": 123.07,
+     "e": 123.31
+    },
+    {
+     "w": "procedures,",
+     "s": 123.31,
+     "e": 123.75
+    },
+    {
+     "w": "and",
+     "s": 123.91,
+     "e": 124.02
+    },
+    {
+     "w": "protect",
+     "s": 124.02,
+     "e": 124.35
+    },
+    {
+     "w": "customer",
+     "s": 124.35,
+     "e": 124.63
+    },
+    {
+     "w": "information.",
+     "s": 124.63,
+     "e": 125.0
+    }
+   ]
+  },
+  {
+   "para": 12,
+   "text": "A duty is the task.",
+   "s": 125.73,
+   "e": 126.64,
+   "words": [
+    {
+     "w": "A",
+     "s": 125.73,
+     "e": 125.82
+    },
+    {
+     "w": "duty",
+     "s": 125.82,
+     "e": 126.17
+    },
+    {
+     "w": "is",
+     "s": 126.17,
+     "e": 126.24
+    },
+    {
+     "w": "the",
+     "s": 126.24,
+     "e": 126.3
+    },
+    {
+     "w": "task.",
+     "s": 126.3,
+     "e": 126.64
+    }
+   ]
+  },
+  {
+   "para": 12,
+   "text": "A responsibility is the obligation to do it properly.",
+   "s": 126.81,
+   "e": 128.59,
+   "words": [
+    {
+     "w": "A",
+     "s": 126.81,
+     "e": 126.86
+    },
+    {
+     "w": "responsibility",
+     "s": 126.86,
+     "e": 127.46
+    },
+    {
+     "w": "is",
+     "s": 127.46,
+     "e": 127.52
+    },
+    {
+     "w": "the",
+     "s": 127.52,
+     "e": 127.6
+    },
+    {
+     "w": "obligation",
+     "s": 127.6,
+     "e": 128.02
+    },
+    {
+     "w": "to",
+     "s": 128.02,
+     "e": 128.09
+    },
+    {
+     "w": "do",
+     "s": 128.09,
+     "e": 128.19
+    },
+    {
+     "w": "it",
+     "s": 128.19,
+     "e": 128.25
+    },
+    {
+     "w": "properly.",
+     "s": 128.25,
+     "e": 128.59
+    }
+   ]
+  },
+  {
+   "para": 12,
+   "text": "The five responsibilities: give accurate information, stay professional, meet performance standards, maintain customer satisfaction, and protect confidential information.",
+   "s": 129.14,
+   "e": 135.6,
+   "words": [
+    {
+     "w": "The",
+     "s": 129.14,
+     "e": 129.21
+    },
+    {
+     "w": "five",
+     "s": 129.21,
+     "e": 129.4
+    },
+    {
+     "w": "responsibilities:",
+     "s": 129.4,
+     "e": 129.94
+    },
+    {
+     "w": "give",
+     "s": 129.94,
+     "e": 130.36
+    },
+    {
+     "w": "accurate",
+     "s": 130.36,
+     "e": 130.65
+    },
+    {
+     "w": "information,",
+     "s": 130.65,
+     "e": 131.04
+    },
+    {
+     "w": "stay",
+     "s": 131.23,
+     "e": 131.36
+    },
+    {
+     "w": "professional,",
+     "s": 131.36,
+     "e": 131.75
+    },
+    {
+     "w": "meet",
+     "s": 131.99,
+     "e": 132.13
+    },
+    {
+     "w": "performance",
+     "s": 132.13,
+     "e": 132.52
+    },
+    {
+     "w": "standards,",
+     "s": 132.52,
+     "e": 132.91
+    },
+    {
+     "w": "maintain",
+     "s": 133.11,
+     "e": 133.46
+    },
+    {
+     "w": "customer",
+     "s": 133.46,
+     "e": 133.74
+    },
+    {
+     "w": "satisfaction,",
+     "s": 133.74,
+     "e": 134.2
+    },
+    {
+     "w": "and",
+     "s": 134.2,
+     "e": 134.55
+    },
+    {
+     "w": "protect",
+     "s": 134.55,
+     "e": 134.8
+    },
+    {
+     "w": "confidential",
+     "s": 134.8,
+     "e": 135.24
+    },
+    {
+     "w": "information.",
+     "s": 135.24,
+     "e": 135.6
+    }
+   ]
+  },
+  {
+   "para": 13,
+   "text": "Customer satisfaction is how pleased a customer is with the service.",
+   "s": 136.38,
+   "e": 138.62,
+   "words": [
+    {
+     "w": "Customer",
+     "s": 136.38,
+     "e": 136.6
+    },
+    {
+     "w": "satisfaction",
+     "s": 136.6,
+     "e": 137.03
+    },
+    {
+     "w": "is",
+     "s": 137.03,
+     "e": 137.11
+    },
+    {
+     "w": "how",
+     "s": 137.11,
+     "e": 137.21
+    },
+    {
+     "w": "pleased",
+     "s": 137.21,
+     "e": 137.47
+    },
+    {
+     "w": "a",
+     "s": 137.47,
+     "e": 137.5
+    },
+    {
+     "w": "customer",
+     "s": 137.5,
+     "e": 137.75
+    },
+    {
+     "w": "is",
+     "s": 137.75,
+     "e": 137.93
+    },
+    {
+     "w": "with",
+     "s": 137.93,
+     "e": 138.04
+    },
+    {
+     "w": "the",
+     "s": 138.04,
+     "e": 138.1
+    },
+    {
+     "w": "service.",
+     "s": 138.1,
+     "e": 138.62
+    }
+   ]
+  },
+  {
+   "para": 13,
+   "text": "Good communication shows empathy, professionalism, respect, and willingness to help.",
+   "s": 138.62,
+   "e": 141.53,
+   "words": [
+    {
+     "w": "Good",
+     "s": 138.62,
+     "e": 138.71
+    },
+    {
+     "w": "communication",
+     "s": 138.71,
+     "e": 139.13
+    },
+    {
+     "w": "shows",
+     "s": 139.13,
+     "e": 139.32
+    },
+    {
+     "w": "empathy,",
+     "s": 139.32,
+     "e": 139.74
+    },
+    {
+     "w": "professionalism,",
+     "s": 139.74,
+     "e": 140.28
+    },
+    {
+     "w": "respect,",
+     "s": 140.4,
+     "e": 140.89
+    },
+    {
+     "w": "and",
+     "s": 140.89,
+     "e": 141.03
+    },
+    {
+     "w": "willingness",
+     "s": 141.03,
+     "e": 141.29
+    },
+    {
+     "w": "to",
+     "s": 141.29,
+     "e": 141.36
+    },
+    {
+     "w": "help.",
+     "s": 141.36,
+     "e": 141.53
+    }
+   ]
+  },
+  {
+   "para": 14,
+   "text": "The eight skills: communication, active listening, computer literacy, problem solving, adaptability, teamwork, multitasking, and time management.",
+   "s": 142.11,
+   "e": 148.58,
+   "words": [
+    {
+     "w": "The",
+     "s": 142.11,
+     "e": 142.22
+    },
+    {
+     "w": "eight",
+     "s": 142.22,
+     "e": 142.33
+    },
+    {
+     "w": "skills:",
+     "s": 142.33,
+     "e": 142.74
+    },
+    {
+     "w": "communication,",
+     "s": 142.9,
+     "e": 143.37
+    },
+    {
+     "w": "active",
+     "s": 143.37,
+     "e": 143.88
+    },
+    {
+     "w": "listening,",
+     "s": 143.88,
+     "e": 144.19
+    },
+    {
+     "w": "computer",
+     "s": 144.38,
+     "e": 144.68
+    },
+    {
+     "w": "literacy,",
+     "s": 144.68,
+     "e": 145.03
+    },
+    {
+     "w": "problem",
+     "s": 145.22,
+     "e": 145.48
+    },
+    {
+     "w": "solving,",
+     "s": 145.48,
+     "e": 145.79
+    },
+    {
+     "w": "adaptability,",
+     "s": 146.0,
+     "e": 146.49
+    },
+    {
+     "w": "teamwork,",
+     "s": 146.68,
+     "e": 147.25
+    },
+    {
+     "w": "multitasking,",
+     "s": 147.25,
+     "e": 147.82
+    },
+    {
+     "w": "and",
+     "s": 147.82,
+     "e": 148.08
+    },
+    {
+     "w": "time",
+     "s": 148.08,
+     "e": 148.26
+    },
+    {
+     "w": "management.",
+     "s": 148.26,
+     "e": 148.58
+    }
+   ]
+  },
+  {
+   "para": 15,
+   "text": "An attribute is a personal quality that affects how you behave at work.",
+   "s": 149.27,
+   "e": 151.58,
+   "words": [
+    {
+     "w": "An",
+     "s": 149.27,
+     "e": 149.4
+    },
+    {
+     "w": "attribute",
+     "s": 149.4,
+     "e": 149.79
+    },
+    {
+     "w": "is",
+     "s": 149.79,
+     "e": 149.86
+    },
+    {
+     "w": "a",
+     "s": 149.86,
+     "e": 149.9
+    },
+    {
+     "w": "personal",
+     "s": 149.9,
+     "e": 150.18
+    },
+    {
+     "w": "quality",
+     "s": 150.18,
+     "e": 150.44
+    },
+    {
+     "w": "that",
+     "s": 150.44,
+     "e": 150.53
+    },
+    {
+     "w": "affects",
+     "s": 150.53,
+     "e": 150.72
+    },
+    {
+     "w": "how",
+     "s": 150.72,
+     "e": 150.87
+    },
+    {
+     "w": "you",
+     "s": 150.87,
+     "e": 150.94
+    },
+    {
+     "w": "behave",
+     "s": 150.94,
+     "e": 151.21
+    },
+    {
+     "w": "at",
+     "s": 151.21,
+     "e": 151.27
+    },
+    {
+     "w": "work.",
+     "s": 151.27,
+     "e": 151.58
+    }
+   ]
+  },
+  {
+   "para": 15,
+   "text": "The nine attributes: patience, empathy, responsibility, respectfulness, self-control, positive attitude, confidence, honesty, and willingness to learn.",
+   "s": 151.8,
+   "e": 158.41,
+   "words": [
+    {
+     "w": "The",
+     "s": 151.8,
+     "e": 151.88
+    },
+    {
+     "w": "nine",
+     "s": 151.88,
+     "e": 152.02
+    },
+    {
+     "w": "attributes:",
+     "s": 152.02,
+     "e": 152.42
+    },
+    {
+     "w": "patience,",
+     "s": 152.64,
+     "e": 153.02
+    },
+    {
+     "w": "empathy,",
+     "s": 153.19,
+     "e": 153.66
+    },
+    {
+     "w": "responsibility,",
+     "s": 153.66,
+     "e": 154.22
+    },
+    {
+     "w": "respectfulness,",
+     "s": 154.36,
+     "e": 155.03
+    },
+    {
+     "w": "self-control,",
+     "s": 155.03,
+     "e": 155.63
+    },
+    {
+     "w": "positive",
+     "s": 155.63,
+     "e": 156.07
+    },
+    {
+     "w": "attitude,",
+     "s": 156.07,
+     "e": 156.58
+    },
+    {
+     "w": "confidence,",
+     "s": 156.58,
+     "e": 157.03
+    },
+    {
+     "w": "honesty,",
+     "s": 157.16,
+     "e": 157.54
+    },
+    {
+     "w": "and",
+     "s": 157.73,
+     "e": 157.86
+    },
+    {
+     "w": "willingness",
+     "s": 157.86,
+     "e": 158.12
+    },
+    {
+     "w": "to",
+     "s": 158.12,
+     "e": 158.19
+    },
+    {
+     "w": "learn.",
+     "s": 158.19,
+     "e": 158.41
+    }
+   ]
+  },
+  {
+   "para": 16,
+   "text": "Skills are what you can do.",
+   "s": 159.19,
+   "e": 160.16,
+   "words": [
+    {
+     "w": "Skills",
+     "s": 159.19,
+     "e": 159.55
+    },
+    {
+     "w": "are",
+     "s": 159.55,
+     "e": 159.62
+    },
+    {
+     "w": "what",
+     "s": 159.62,
+     "e": 159.74
+    },
+    {
+     "w": "you",
+     "s": 159.74,
+     "e": 159.8
+    },
+    {
+     "w": "can",
+     "s": 159.8,
+     "e": 159.89
+    },
+    {
+     "w": "do.",
+     "s": 159.89,
+     "e": 160.16
+    }
+   ]
+  },
+  {
+   "para": 16,
+   "text": "Attributes are how you behave.",
+   "s": 160.31,
+   "e": 161.28,
+   "words": [
+    {
+     "w": "Attributes",
+     "s": 160.31,
+     "e": 160.72
+    },
+    {
+     "w": "are",
+     "s": 160.72,
+     "e": 160.82
+    },
+    {
+     "w": "how",
+     "s": 160.82,
+     "e": 160.91
+    },
+    {
+     "w": "you",
+     "s": 160.91,
+     "e": 161.0
+    },
+    {
+     "w": "behave.",
+     "s": 161.0,
+     "e": 161.28
+    }
+   ]
+  },
+  {
+   "para": 17,
+   "text": "Lesson 5: Phone Etiquette in Handling Calls.",
+   "s": 162.06,
+   "e": 163.81,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 162.06,
+     "e": 162.28
+    },
+    {
+     "w": "5:",
+     "s": 162.28,
+     "e": 162.67
+    },
+    {
+     "w": "Phone",
+     "s": 162.67,
+     "e": 162.91
+    },
+    {
+     "w": "Etiquette",
+     "s": 162.91,
+     "e": 163.17
+    },
+    {
+     "w": "in",
+     "s": 163.17,
+     "e": 163.23
+    },
+    {
+     "w": "Handling",
+     "s": 163.23,
+     "e": 163.48
+    },
+    {
+     "w": "Calls.",
+     "s": 163.48,
+     "e": 163.81
+    }
+   ]
+  },
+  {
+   "para": 18,
+   "text": "Phone etiquette is the proper, professional way of communicating with customers over the phone.",
+   "s": 164.37,
+   "e": 166.93,
+   "words": [
+    {
+     "w": "Phone",
+     "s": 164.37,
+     "e": 164.56
+    },
+    {
+     "w": "etiquette",
+     "s": 164.56,
+     "e": 164.79
+    },
+    {
+     "w": "is",
+     "s": 164.79,
+     "e": 164.85
+    },
+    {
+     "w": "the",
+     "s": 164.85,
+     "e": 164.91
+    },
+    {
+     "w": "proper,",
+     "s": 164.91,
+     "e": 165.17
+    },
+    {
+     "w": "professional",
+     "s": 165.17,
+     "e": 165.57
+    },
+    {
+     "w": "way",
+     "s": 165.57,
+     "e": 165.66
+    },
+    {
+     "w": "of",
+     "s": 165.66,
+     "e": 165.72
+    },
+    {
+     "w": "communicating",
+     "s": 165.72,
+     "e": 166.09
+    },
+    {
+     "w": "with",
+     "s": 166.09,
+     "e": 166.18
+    },
+    {
+     "w": "customers",
+     "s": 166.18,
+     "e": 166.52
+    },
+    {
+     "w": "over",
+     "s": 166.52,
+     "e": 166.65
+    },
+    {
+     "w": "the",
+     "s": 166.65,
+     "e": 166.71
+    },
+    {
+     "w": "phone.",
+     "s": 166.71,
+     "e": 166.93
+    }
+   ]
+  },
+  {
+   "para": 18,
+   "text": "The customer can't see you, so your voice, words, and tone create their impression of the company.",
+   "s": 166.93,
+   "e": 171.64,
+   "words": [
+    {
+     "w": "The",
+     "s": 166.93,
+     "e": 166.98
+    },
+    {
+     "w": "customer",
+     "s": 166.93,
+     "e": 166.98
+    },
+    {
+     "w": "can't",
+     "s": 167.46,
+     "e": 167.62
+    },
+    {
+     "w": "see",
+     "s": 167.62,
+     "e": 167.76
+    },
+    {
+     "w": "you,",
+     "s": 167.76,
+     "e": 167.98
+    },
+    {
+     "w": "so",
+     "s": 167.98,
+     "e": 168.08
+    },
+    {
+     "w": "your",
+     "s": 168.08,
+     "e": 168.17
+    },
+    {
+     "w": "voice,",
+     "s": 168.17,
+     "e": 168.47
+    },
+    {
+     "w": "words,",
+     "s": 168.47,
+     "e": 168.84
+    },
+    {
+     "w": "and",
+     "s": 168.84,
+     "e": 168.95
+    },
+    {
+     "w": "tone",
+     "s": 168.95,
+     "e": 169.2
+    },
+    {
+     "w": "create",
+     "s": 169.2,
+     "e": 169.38
+    },
+    {
+     "w": "their",
+     "s": 169.38,
+     "e": 169.48
+    },
+    {
+     "w": "impression",
+     "s": 169.48,
+     "e": 169.81
+    },
+    {
+     "w": "of",
+     "s": 169.81,
+     "e": 169.9
+    },
+    {
+     "w": "the",
+     "s": 170.96,
+     "e": 171.16
+    },
+    {
+     "w": "company.",
+     "s": 171.16,
+     "e": 171.64
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "One: answer promptly.",
+   "s": 172.01,
+   "e": 173.25,
+   "words": [
+    {
+     "w": "One:",
+     "s": 172.01,
+     "e": 172.29
+    },
+    {
+     "w": "answer",
+     "s": 172.29,
+     "e": 172.68
+    },
+    {
+     "w": "promptly.",
+     "s": 172.68,
+     "e": 173.25
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Two: use a professional greeting.",
+   "s": 173.25,
+   "e": 173.41,
+   "words": [
+    {
+     "w": "Two:",
+     "s": 173.25,
+     "e": 173.3
+    },
+    {
+     "w": "use",
+     "s": 173.25,
+     "e": 173.3
+    },
+    {
+     "w": "a",
+     "s": 173.25,
+     "e": 173.3
+    },
+    {
+     "w": "professional",
+     "s": 173.25,
+     "e": 173.3
+    },
+    {
+     "w": "greeting.",
+     "s": 173.25,
+     "e": 173.41
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Greeting, company, name, and offer of assistance.",
+   "s": 173.41,
+   "e": 175.75,
+   "words": [
+    {
+     "w": "Greeting,",
+     "s": 173.41,
+     "e": 173.93
+    },
+    {
+     "w": "company,",
+     "s": 173.93,
+     "e": 174.37
+    },
+    {
+     "w": "name,",
+     "s": 174.52,
+     "e": 174.79
+    },
+    {
+     "w": "and",
+     "s": 174.79,
+     "e": 175.07
+    },
+    {
+     "w": "offer",
+     "s": 175.07,
+     "e": 175.27
+    },
+    {
+     "w": "of",
+     "s": 175.27,
+     "e": 175.33
+    },
+    {
+     "w": "assistance.",
+     "s": 175.33,
+     "e": 175.75
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "\"Good afternoon!",
+   "s": 175.99,
+   "e": 176.47,
+   "words": [
+    {
+     "w": "\"Good",
+     "s": 175.99,
+     "e": 176.11
+    },
+    {
+     "w": "afternoon!",
+     "s": 176.11,
+     "e": 176.47
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Thank you for calling Bright Telecom.",
+   "s": 176.47,
+   "e": 177.59,
+   "words": [
+    {
+     "w": "Thank",
+     "s": 176.47,
+     "e": 176.72
+    },
+    {
+     "w": "you",
+     "s": 176.72,
+     "e": 176.78
+    },
+    {
+     "w": "for",
+     "s": 176.78,
+     "e": 176.84
+    },
+    {
+     "w": "calling",
+     "s": 176.84,
+     "e": 177.05
+    },
+    {
+     "w": "Bright",
+     "s": 177.05,
+     "e": 177.21
+    },
+    {
+     "w": "Telecom.",
+     "s": 177.21,
+     "e": 177.59
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "My name is Axle.",
+   "s": 177.59,
+   "e": 178.37,
+   "words": [
+    {
+     "w": "My",
+     "s": 177.59,
+     "e": 177.82
+    },
+    {
+     "w": "name",
+     "s": 177.82,
+     "e": 177.93
+    },
+    {
+     "w": "is",
+     "s": 177.93,
+     "e": 178.02
+    },
+    {
+     "w": "Axle.",
+     "s": 178.02,
+     "e": 178.37
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "How may I assist you today?\" Three: speak clearly.",
+   "s": 178.37,
+   "e": 180.82,
+   "words": [
+    {
+     "w": "How",
+     "s": 178.37,
+     "e": 178.53
+    },
+    {
+     "w": "may",
+     "s": 178.53,
+     "e": 178.63
+    },
+    {
+     "w": "I",
+     "s": 178.63,
+     "e": 178.72
+    },
+    {
+     "w": "assist",
+     "s": 178.72,
+     "e": 178.94
+    },
+    {
+     "w": "you",
+     "s": 178.94,
+     "e": 179.01
+    },
+    {
+     "w": "today?\"",
+     "s": 179.01,
+     "e": 179.3
+    },
+    {
+     "w": "Three:",
+     "s": 179.7,
+     "e": 180.16
+    },
+    {
+     "w": "speak",
+     "s": 180.16,
+     "e": 180.41
+    },
+    {
+     "w": "clearly.",
+     "s": 180.41,
+     "e": 180.82
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "No mumbling, rushing, shouting, or slang.",
+   "s": 180.93,
+   "e": 182.83,
+   "words": [
+    {
+     "w": "No",
+     "s": 180.93,
+     "e": 181.02
+    },
+    {
+     "w": "mumbling,",
+     "s": 181.02,
+     "e": 181.4
+    },
+    {
+     "w": "rushing,",
+     "s": 181.4,
+     "e": 181.84
+    },
+    {
+     "w": "shouting,",
+     "s": 181.84,
+     "e": 182.22
+    },
+    {
+     "w": "or",
+     "s": 182.22,
+     "e": 182.38
+    },
+    {
+     "w": "slang.",
+     "s": 182.38,
+     "e": 182.83
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Four: use a polite, friendly tone.",
+   "s": 183.19,
+   "e": 184.88,
+   "words": [
+    {
+     "w": "Four:",
+     "s": 183.19,
+     "e": 183.63
+    },
+    {
+     "w": "use",
+     "s": 183.63,
+     "e": 183.82
+    },
+    {
+     "w": "a",
+     "s": 183.82,
+     "e": 183.86
+    },
+    {
+     "w": "polite,",
+     "s": 183.86,
+     "e": 184.22
+    },
+    {
+     "w": "friendly",
+     "s": 184.22,
+     "e": 184.56
+    },
+    {
+     "w": "tone.",
+     "s": 184.56,
+     "e": 184.88
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Calm, patient, respectful, helpful, and confident.",
+   "s": 184.88,
+   "e": 187.73,
+   "words": [
+    {
+     "w": "Calm,",
+     "s": 184.88,
+     "e": 185.37
+    },
+    {
+     "w": "patient,",
+     "s": 185.37,
+     "e": 185.98
+    },
+    {
+     "w": "respectful,",
+     "s": 185.98,
+     "e": 186.58
+    },
+    {
+     "w": "helpful,",
+     "s": 186.58,
+     "e": 186.95
+    },
+    {
+     "w": "and",
+     "s": 186.95,
+     "e": 187.23
+    },
+    {
+     "w": "confident.",
+     "s": 187.23,
+     "e": 187.73
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Five: listen actively.",
+   "s": 188.01,
+   "e": 189.28,
+   "words": [
+    {
+     "w": "Five:",
+     "s": 188.01,
+     "e": 188.5
+    },
+    {
+     "w": "listen",
+     "s": 188.5,
+     "e": 188.83
+    },
+    {
+     "w": "actively.",
+     "s": 188.83,
+     "e": 189.28
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "\"I understand.\" \"May I clarify a few details?\" Six: use polite language.",
+   "s": 189.52,
+   "e": 193.13,
+   "words": [
+    {
+     "w": "\"I",
+     "s": 189.52,
+     "e": 189.58
+    },
+    {
+     "w": "understand.\"",
+     "s": 189.58,
+     "e": 190.29
+    },
+    {
+     "w": "\"May",
+     "s": 190.29,
+     "e": 190.39
+    },
+    {
+     "w": "I",
+     "s": 190.39,
+     "e": 190.45
+    },
+    {
+     "w": "clarify",
+     "s": 190.45,
+     "e": 190.75
+    },
+    {
+     "w": "a",
+     "s": 190.75,
+     "e": 190.79
+    },
+    {
+     "w": "few",
+     "s": 190.79,
+     "e": 190.89
+    },
+    {
+     "w": "details?\"",
+     "s": 190.89,
+     "e": 191.38
+    },
+    {
+     "w": "Six:",
+     "s": 191.68,
+     "e": 192.2
+    },
+    {
+     "w": "use",
+     "s": 192.2,
+     "e": 192.43
+    },
+    {
+     "w": "polite",
+     "s": 192.43,
+     "e": 192.7
+    },
+    {
+     "w": "language.",
+     "s": 192.7,
+     "e": 193.13
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Not \"We can't do that,\" but \"Let me check what options are available for you.\" Seven: avoid slang, insults, sarcasm, and arguing.",
+   "s": 193.27,
+   "e": 199.01,
+   "words": [
+    {
+     "w": "Not",
+     "s": 193.27,
+     "e": 193.53
+    },
+    {
+     "w": "\"We",
+     "s": 193.53,
+     "e": 193.66
+    },
+    {
+     "w": "can't",
+     "s": 193.66,
+     "e": 193.86
+    },
+    {
+     "w": "do",
+     "s": 193.86,
+     "e": 193.97
+    },
+    {
+     "w": "that,\"",
+     "s": 193.97,
+     "e": 194.3
+    },
+    {
+     "w": "but",
+     "s": 194.3,
+     "e": 194.57
+    },
+    {
+     "w": "\"Let",
+     "s": 194.57,
+     "e": 194.68
+    },
+    {
+     "w": "me",
+     "s": 194.68,
+     "e": 194.75
+    },
+    {
+     "w": "check",
+     "s": 194.75,
+     "e": 194.92
+    },
+    {
+     "w": "what",
+     "s": 194.92,
+     "e": 195.02
+    },
+    {
+     "w": "options",
+     "s": 195.02,
+     "e": 195.27
+    },
+    {
+     "w": "are",
+     "s": 195.27,
+     "e": 195.33
+    },
+    {
+     "w": "available",
+     "s": 195.33,
+     "e": 195.6
+    },
+    {
+     "w": "for",
+     "s": 195.6,
+     "e": 195.73
+    },
+    {
+     "w": "you.\"",
+     "s": 195.73,
+     "e": 195.85
+    },
+    {
+     "w": "Seven:",
+     "s": 196.29,
+     "e": 196.79
+    },
+    {
+     "w": "avoid",
+     "s": 196.79,
+     "e": 197.08
+    },
+    {
+     "w": "slang,",
+     "s": 197.08,
+     "e": 197.5
+    },
+    {
+     "w": "insults,",
+     "s": 197.5,
+     "e": 198.01
+    },
+    {
+     "w": "sarcasm,",
+     "s": 198.01,
+     "e": 198.51
+    },
+    {
+     "w": "and",
+     "s": 198.51,
+     "e": 198.67
+    },
+    {
+     "w": "arguing.",
+     "s": 198.67,
+     "e": 199.01
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Eight: ask permission before placing a customer on hold, and thank them for waiting.",
+   "s": 199.42,
+   "e": 202.27,
+   "words": [
+    {
+     "w": "Eight:",
+     "s": 199.42,
+     "e": 199.83
+    },
+    {
+     "w": "ask",
+     "s": 199.83,
+     "e": 200.05
+    },
+    {
+     "w": "permission",
+     "s": 200.05,
+     "e": 200.38
+    },
+    {
+     "w": "before",
+     "s": 200.38,
+     "e": 200.55
+    },
+    {
+     "w": "placing",
+     "s": 200.55,
+     "e": 200.76
+    },
+    {
+     "w": "a",
+     "s": 200.76,
+     "e": 200.8
+    },
+    {
+     "w": "customer",
+     "s": 200.8,
+     "e": 201.1
+    },
+    {
+     "w": "on",
+     "s": 201.1,
+     "e": 201.18
+    },
+    {
+     "w": "hold,",
+     "s": 201.18,
+     "e": 201.48
+    },
+    {
+     "w": "and",
+     "s": 201.48,
+     "e": 201.65
+    },
+    {
+     "w": "thank",
+     "s": 201.65,
+     "e": 201.81
+    },
+    {
+     "w": "them",
+     "s": 201.81,
+     "e": 201.91
+    },
+    {
+     "w": "for",
+     "s": 201.91,
+     "e": 201.98
+    },
+    {
+     "w": "waiting.",
+     "s": 201.98,
+     "e": 202.27
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Nine: confirm the concern before giving a solution.",
+   "s": 202.63,
+   "e": 204.73,
+   "words": [
+    {
+     "w": "Nine:",
+     "s": 202.63,
+     "e": 202.95
+    },
+    {
+     "w": "confirm",
+     "s": 202.95,
+     "e": 203.38
+    },
+    {
+     "w": "the",
+     "s": 203.38,
+     "e": 203.44
+    },
+    {
+     "w": "concern",
+     "s": 203.44,
+     "e": 203.85
+    },
+    {
+     "w": "before",
+     "s": 203.85,
+     "e": 204.17
+    },
+    {
+     "w": "giving",
+     "s": 204.17,
+     "e": 204.32
+    },
+    {
+     "w": "a",
+     "s": 204.32,
+     "e": 204.35
+    },
+    {
+     "w": "solution.",
+     "s": 204.35,
+     "e": 204.73
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Ten: end the call professionally.",
+   "s": 205.09,
+   "e": 206.45,
+   "words": [
+    {
+     "w": "Ten:",
+     "s": 205.09,
+     "e": 205.42
+    },
+    {
+     "w": "end",
+     "s": 205.42,
+     "e": 205.76
+    },
+    {
+     "w": "the",
+     "s": 205.76,
+     "e": 205.84
+    },
+    {
+     "w": "call",
+     "s": 205.84,
+     "e": 206.01
+    },
+    {
+     "w": "professionally.",
+     "s": 206.01,
+     "e": 206.45
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "text": "Ask if there's anything else, thank the customer, and say goodbye.",
+   "s": 206.45,
+   "e": 208.8,
+   "words": [
+    {
+     "w": "Ask",
+     "s": 206.45,
+     "e": 206.82
+    },
+    {
+     "w": "if",
+     "s": 206.82,
+     "e": 206.88
+    },
+    {
+     "w": "there's",
+     "s": 206.88,
+     "e": 207.02
+    },
+    {
+     "w": "anything",
+     "s": 207.02,
+     "e": 207.23
+    },
+    {
+     "w": "else,",
+     "s": 207.23,
+     "e": 207.58
+    },
+    {
+     "w": "thank",
+     "s": 207.58,
+     "e": 207.76
+    },
+    {
+     "w": "the",
+     "s": 207.76,
+     "e": 207.83
+    },
+    {
+     "w": "customer,",
+     "s": 207.83,
+     "e": 208.14
+    },
+    {
+     "w": "and",
+     "s": 208.14,
+     "e": 208.37
+    },
+    {
+     "w": "say",
+     "s": 208.37,
+     "e": 208.49
+    },
+    {
+     "w": "goodbye.",
+     "s": 208.49,
+     "e": 208.8
+    }
+   ]
+  },
+  {
+   "para": 20,
+   "text": "Lesson 1: Hotel Organizational Structure.",
+   "s": 209.67,
+   "e": 211.4,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 209.67,
+     "e": 209.89
+    },
+    {
+     "w": "1:",
+     "s": 209.89,
+     "e": 210.08
+    },
+    {
+     "w": "Hotel",
+     "s": 210.08,
+     "e": 210.61
+    },
+    {
+     "w": "Organizational",
+     "s": 210.61,
+     "e": 211.05
+    },
+    {
+     "w": "Structure.",
+     "s": 211.05,
+     "e": 211.4
+    }
+   ]
+  },
+  {
+   "para": 21,
+   "text": "A hotel is a service organization where departments work together to give guests a safe, comfortable stay.",
+   "s": 211.89,
+   "e": 215.99,
+   "words": [
+    {
+     "w": "A",
+     "s": 211.89,
+     "e": 211.989
+    },
+    {
+     "w": "hotel",
+     "s": 211.989,
+     "e": 212.221
+    },
+    {
+     "w": "is",
+     "s": 212.221,
+     "e": 212.353
+    },
+    {
+     "w": "a",
+     "s": 212.353,
+     "e": 212.452
+    },
+    {
+     "w": "service",
+     "s": 212.452,
+     "e": 212.75
+    },
+    {
+     "w": "organization",
+     "s": 212.75,
+     "e": 213.213
+    },
+    {
+     "w": "where",
+     "s": 213.213,
+     "e": 213.444
+    },
+    {
+     "w": "departments",
+     "s": 213.444,
+     "e": 213.874
+    },
+    {
+     "w": "work",
+     "s": 213.874,
+     "e": 214.072
+    },
+    {
+     "w": "together",
+     "s": 214.072,
+     "e": 214.403
+    },
+    {
+     "w": "to",
+     "s": 214.403,
+     "e": 214.535
+    },
+    {
+     "w": "give",
+     "s": 214.535,
+     "e": 214.734
+    },
+    {
+     "w": "guests",
+     "s": 214.734,
+     "e": 214.998
+    },
+    {
+     "w": "a",
+     "s": 214.998,
+     "e": 215.097
+    },
+    {
+     "w": "safe,",
+     "s": 215.097,
+     "e": 215.329
+    },
+    {
+     "w": "comfortable",
+     "s": 215.329,
+     "e": 215.759
+    },
+    {
+     "w": "stay.",
+     "s": 215.759,
+     "e": 215.99
+    }
+   ]
+  },
+  {
+   "para": 21,
+   "text": "The organizational structure shows the chain of command, responsibilities, and relationships.",
+   "s": 215.99,
+   "e": 218.54,
+   "words": [
+    {
+     "w": "The",
+     "s": 215.99,
+     "e": 216.04
+    },
+    {
+     "w": "organizational",
+     "s": 215.99,
+     "e": 216.25
+    },
+    {
+     "w": "structure",
+     "s": 216.25,
+     "e": 216.48
+    },
+    {
+     "w": "shows",
+     "s": 216.48,
+     "e": 216.57
+    },
+    {
+     "w": "the",
+     "s": 216.57,
+     "e": 216.63
+    },
+    {
+     "w": "chain",
+     "s": 216.63,
+     "e": 216.76
+    },
+    {
+     "w": "of",
+     "s": 216.76,
+     "e": 216.82
+    },
+    {
+     "w": "command,",
+     "s": 216.82,
+     "e": 217.21
+    },
+    {
+     "w": "responsibilities,",
+     "s": 217.21,
+     "e": 217.85
+    },
+    {
+     "w": "and",
+     "s": 217.85,
+     "e": 218.02
+    },
+    {
+     "w": "relationships.",
+     "s": 218.02,
+     "e": 218.54
+    }
+   ]
+  },
+  {
+   "para": 22,
+   "text": "At the top is the General Manager, who runs the whole hotel, supervises department heads, sets policies, and monitors finances.",
+   "s": 218.89,
+   "e": 223.63,
+   "words": [
+    {
+     "w": "At",
+     "s": 218.89,
+     "e": 218.98
+    },
+    {
+     "w": "the",
+     "s": 218.98,
+     "e": 219.04
+    },
+    {
+     "w": "top",
+     "s": 219.04,
+     "e": 219.32
+    },
+    {
+     "w": "is",
+     "s": 219.32,
+     "e": 219.41
+    },
+    {
+     "w": "the",
+     "s": 219.41,
+     "e": 219.47
+    },
+    {
+     "w": "General",
+     "s": 219.47,
+     "e": 219.73
+    },
+    {
+     "w": "Manager,",
+     "s": 219.73,
+     "e": 220.02
+    },
+    {
+     "w": "who",
+     "s": 220.18,
+     "e": 220.29
+    },
+    {
+     "w": "runs",
+     "s": 220.29,
+     "e": 220.45
+    },
+    {
+     "w": "the",
+     "s": 220.45,
+     "e": 220.51
+    },
+    {
+     "w": "whole",
+     "s": 220.51,
+     "e": 220.68
+    },
+    {
+     "w": "hotel,",
+     "s": 220.68,
+     "e": 221.03
+    },
+    {
+     "w": "supervises",
+     "s": 221.19,
+     "e": 221.56
+    },
+    {
+     "w": "department",
+     "s": 221.56,
+     "e": 222.08
+    },
+    {
+     "w": "heads,",
+     "s": 222.08,
+     "e": 222.22
+    },
+    {
+     "w": "sets",
+     "s": 222.22,
+     "e": 222.34
+    },
+    {
+     "w": "policies,",
+     "s": 222.34,
+     "e": 222.76
+    },
+    {
+     "w": "and",
+     "s": 222.76,
+     "e": 222.9
+    },
+    {
+     "w": "monitors",
+     "s": 222.9,
+     "e": 223.18
+    },
+    {
+     "w": "finances.",
+     "s": 223.18,
+     "e": 223.63
+    }
+   ]
+  },
+  {
+   "para": 23,
+   "text": "Front Office: the face of the hotel.",
+   "s": 223.97,
+   "e": 225.3,
+   "words": [
+    {
+     "w": "Front",
+     "s": 223.97,
+     "e": 224.22
+    },
+    {
+     "w": "Office:",
+     "s": 224.22,
+     "e": 224.52
+    },
+    {
+     "w": "the",
+     "s": 224.52,
+     "e": 224.66
+    },
+    {
+     "w": "face",
+     "s": 224.66,
+     "e": 224.85
+    },
+    {
+     "w": "of",
+     "s": 224.85,
+     "e": 224.91
+    },
+    {
+     "w": "the",
+     "s": 224.91,
+     "e": 224.97
+    },
+    {
+     "w": "hotel.",
+     "s": 224.97,
+     "e": 225.3
+    }
+   ]
+  },
+  {
+   "para": 23,
+   "text": "Reservations, check-in, check-out, and guest requests.",
+   "s": 225.49,
+   "e": 227.6,
+   "words": [
+    {
+     "w": "Reservations,",
+     "s": 225.49,
+     "e": 225.98
+    },
+    {
+     "w": "check-in,",
+     "s": 225.98,
+     "e": 226.45
+    },
+    {
+     "w": "check-out,",
+     "s": 226.45,
+     "e": 226.91
+    },
+    {
+     "w": "and",
+     "s": 226.91,
+     "e": 227.02
+    },
+    {
+     "w": "guest",
+     "s": 227.02,
+     "e": 227.17
+    },
+    {
+     "w": "requests.",
+     "s": 227.17,
+     "e": 227.6
+    }
+   ]
+  },
+  {
+   "para": 24,
+   "text": "Housekeeping: cleans guest rooms and public areas, changes linens, and handles laundry.",
+   "s": 227.96,
+   "e": 231.07,
+   "words": [
+    {
+     "w": "Housekeeping:",
+     "s": 227.96,
+     "e": 228.35
+    },
+    {
+     "w": "cleans",
+     "s": 228.35,
+     "e": 228.8
+    },
+    {
+     "w": "guest",
+     "s": 228.8,
+     "e": 228.96
+    },
+    {
+     "w": "rooms",
+     "s": 228.96,
+     "e": 229.18
+    },
+    {
+     "w": "and",
+     "s": 229.18,
+     "e": 229.28
+    },
+    {
+     "w": "public",
+     "s": 229.28,
+     "e": 229.47
+    },
+    {
+     "w": "areas,",
+     "s": 229.47,
+     "e": 229.87
+    },
+    {
+     "w": "changes",
+     "s": 229.87,
+     "e": 230.09
+    },
+    {
+     "w": "linens,",
+     "s": 230.09,
+     "e": 230.42
+    },
+    {
+     "w": "and",
+     "s": 230.42,
+     "e": 230.55
+    },
+    {
+     "w": "handles",
+     "s": 230.55,
+     "e": 230.76
+    },
+    {
+     "w": "laundry.",
+     "s": 230.76,
+     "e": 231.07
+    }
+   ]
+  },
+  {
+   "para": 25,
+   "text": "Food and Beverage: restaurants, bars, room service, menus, and banquets.",
+   "s": 231.36,
+   "e": 234.65,
+   "words": [
+    {
+     "w": "Food",
+     "s": 231.36,
+     "e": 231.7
+    },
+    {
+     "w": "and",
+     "s": 231.7,
+     "e": 231.8
+    },
+    {
+     "w": "Beverage:",
+     "s": 231.8,
+     "e": 232.12
+    },
+    {
+     "w": "restaurants,",
+     "s": 232.3,
+     "e": 232.72
+    },
+    {
+     "w": "bars,",
+     "s": 232.72,
+     "e": 233.12
+    },
+    {
+     "w": "room",
+     "s": 233.12,
+     "e": 233.31
+    },
+    {
+     "w": "service,",
+     "s": 233.31,
+     "e": 233.69
+    },
+    {
+     "w": "menus,",
+     "s": 233.69,
+     "e": 234.07
+    },
+    {
+     "w": "and",
+     "s": 234.07,
+     "e": 234.28
+    },
+    {
+     "w": "banquets.",
+     "s": 234.28,
+     "e": 234.65
+    }
+   ]
+  },
+  {
+   "para": 26,
+   "text": "Sales and Marketing: advertising, promotions, social media, and bookings.",
+   "s": 234.65,
+   "e": 237.93,
+   "words": [
+    {
+     "w": "Sales",
+     "s": 234.65,
+     "e": 234.7
+    },
+    {
+     "w": "and",
+     "s": 235.12,
+     "e": 235.3
+    },
+    {
+     "w": "Marketing:",
+     "s": 235.3,
+     "e": 235.6
+    },
+    {
+     "w": "advertising,",
+     "s": 235.83,
+     "e": 236.28
+    },
+    {
+     "w": "promotions,",
+     "s": 236.28,
+     "e": 236.85
+    },
+    {
+     "w": "social",
+     "s": 236.85,
+     "e": 237.09
+    },
+    {
+     "w": "media,",
+     "s": 237.09,
+     "e": 237.35
+    },
+    {
+     "w": "and",
+     "s": 237.35,
+     "e": 237.58
+    },
+    {
+     "w": "bookings.",
+     "s": 237.58,
+     "e": 237.93
+    }
+   ]
+  },
+  {
+   "para": 27,
+   "text": "Human Resources: hiring, training, employee records, and workplace policies.",
+   "s": 238.35,
+   "e": 241.39,
+   "words": [
+    {
+     "w": "Human",
+     "s": 238.35,
+     "e": 238.56
+    },
+    {
+     "w": "Resources:",
+     "s": 238.56,
+     "e": 239.09
+    },
+    {
+     "w": "hiring,",
+     "s": 239.09,
+     "e": 239.53
+    },
+    {
+     "w": "training,",
+     "s": 239.53,
+     "e": 240.05
+    },
+    {
+     "w": "employee",
+     "s": 240.05,
+     "e": 240.31
+    },
+    {
+     "w": "records,",
+     "s": 240.31,
+     "e": 240.6
+    },
+    {
+     "w": "and",
+     "s": 240.6,
+     "e": 240.73
+    },
+    {
+     "w": "workplace",
+     "s": 240.73,
+     "e": 240.99
+    },
+    {
+     "w": "policies.",
+     "s": 240.99,
+     "e": 241.39
+    }
+   ]
+  },
+  {
+   "para": 28,
+   "text": "Accounting: budgets, payroll, payments, and financial reports.",
+   "s": 241.79,
+   "e": 244.43,
+   "words": [
+    {
+     "w": "Accounting:",
+     "s": 241.79,
+     "e": 242.15
+    },
+    {
+     "w": "budgets,",
+     "s": 242.15,
+     "e": 242.69
+    },
+    {
+     "w": "payroll,",
+     "s": 242.69,
+     "e": 243.14
+    },
+    {
+     "w": "payments,",
+     "s": 243.14,
+     "e": 243.61
+    },
+    {
+     "w": "and",
+     "s": 243.61,
+     "e": 243.8
+    },
+    {
+     "w": "financial",
+     "s": 243.8,
+     "e": 244.08
+    },
+    {
+     "w": "reports.",
+     "s": 244.08,
+     "e": 244.43
+    }
+   ]
+  },
+  {
+   "para": 29,
+   "text": "Engineering and Maintenance: repairs, electrical, plumbing, air-conditioning, and preventive maintenance.",
+   "s": 244.87,
+   "e": 248.71,
+   "words": [
+    {
+     "w": "Engineering",
+     "s": 244.87,
+     "e": 245.3
+    },
+    {
+     "w": "and",
+     "s": 245.3,
+     "e": 245.39
+    },
+    {
+     "w": "Maintenance:",
+     "s": 245.39,
+     "e": 245.76
+    },
+    {
+     "w": "repairs,",
+     "s": 245.94,
+     "e": 246.37
+    },
+    {
+     "w": "electrical,",
+     "s": 246.37,
+     "e": 246.78
+    },
+    {
+     "w": "plumbing,",
+     "s": 246.78,
+     "e": 247.25
+    },
+    {
+     "w": "air-conditioning,",
+     "s": 247.46,
+     "e": 247.9
+    },
+    {
+     "w": "and",
+     "s": 247.9,
+     "e": 248.09
+    },
+    {
+     "w": "preventive",
+     "s": 248.09,
+     "e": 248.36
+    },
+    {
+     "w": "maintenance.",
+     "s": 248.36,
+     "e": 248.71
+    }
+   ]
+  },
+  {
+   "para": 30,
+   "text": "Security: monitors the premises, controls access, and responds to emergencies.",
+   "s": 249.16,
+   "e": 252.09,
+   "words": [
+    {
+     "w": "Security:",
+     "s": 249.16,
+     "e": 249.49
+    },
+    {
+     "w": "monitors",
+     "s": 249.75,
+     "e": 250.02
+    },
+    {
+     "w": "the",
+     "s": 250.02,
+     "e": 250.08
+    },
+    {
+     "w": "premises,",
+     "s": 250.08,
+     "e": 250.43
+    },
+    {
+     "w": "controls",
+     "s": 250.43,
+     "e": 250.81
+    },
+    {
+     "w": "access,",
+     "s": 250.81,
+     "e": 251.13
+    },
+    {
+     "w": "and",
+     "s": 251.13,
+     "e": 251.28
+    },
+    {
+     "w": "responds",
+     "s": 251.28,
+     "e": 251.57
+    },
+    {
+     "w": "to",
+     "s": 251.57,
+     "e": 251.63
+    },
+    {
+     "w": "emergencies.",
+     "s": 251.63,
+     "e": 252.09
+    }
+   ]
+  },
+  {
+   "para": 31,
+   "text": "Lesson 2: Front Office Functions.",
+   "s": 252.71,
+   "e": 254.1,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 252.71,
+     "e": 252.92
+    },
+    {
+     "w": "2:",
+     "s": 252.92,
+     "e": 253.16
+    },
+    {
+     "w": "Front",
+     "s": 253.16,
+     "e": 253.49
+    },
+    {
+     "w": "Office",
+     "s": 253.49,
+     "e": 253.72
+    },
+    {
+     "w": "Functions.",
+     "s": 253.72,
+     "e": 254.1
+    }
+   ]
+  },
+  {
+   "para": 32,
+   "text": "The nine functions of the Front Office: reservation, registration, guest history, guest database, updating room status, telephone, including wake-up calls, postage and parcels, finance and foreign exchange, and inquiry.",
+   "s": 254.31,
+   "e": 264.72,
+   "words": [
+    {
+     "w": "The",
+     "s": 254.31,
+     "e": 254.42
+    },
+    {
+     "w": "nine",
+     "s": 254.42,
+     "e": 254.76
+    },
+    {
+     "w": "functions",
+     "s": 254.76,
+     "e": 255.28
+    },
+    {
+     "w": "of",
+     "s": 255.28,
+     "e": 255.34
+    },
+    {
+     "w": "the",
+     "s": 255.34,
+     "e": 255.4
+    },
+    {
+     "w": "Front",
+     "s": 255.4,
+     "e": 255.62
+    },
+    {
+     "w": "Office:",
+     "s": 255.62,
+     "e": 255.98
+    },
+    {
+     "w": "reservation,",
+     "s": 256.24,
+     "e": 256.73
+    },
+    {
+     "w": "registration,",
+     "s": 256.94,
+     "e": 257.47
+    },
+    {
+     "w": "guest",
+     "s": 257.68,
+     "e": 257.94
+    },
+    {
+     "w": "history,",
+     "s": 257.94,
+     "e": 258.3
+    },
+    {
+     "w": "guest",
+     "s": 258.51,
+     "e": 258.69
+    },
+    {
+     "w": "database,",
+     "s": 258.69,
+     "e": 259.16
+    },
+    {
+     "w": "updating",
+     "s": 259.35,
+     "e": 259.67
+    },
+    {
+     "w": "room",
+     "s": 259.67,
+     "e": 259.85
+    },
+    {
+     "w": "status,",
+     "s": 259.85,
+     "e": 260.23
+    },
+    {
+     "w": "telephone,",
+     "s": 260.23,
+     "e": 260.92
+    },
+    {
+     "w": "including",
+     "s": 260.92,
+     "e": 261.23
+    },
+    {
+     "w": "wake-up",
+     "s": 261.23,
+     "e": 261.44
+    },
+    {
+     "w": "calls,",
+     "s": 261.44,
+     "e": 261.89
+    },
+    {
+     "w": "postage",
+     "s": 261.89,
+     "e": 262.24
+    },
+    {
+     "w": "and",
+     "s": 262.24,
+     "e": 262.33
+    },
+    {
+     "w": "parcels,",
+     "s": 262.33,
+     "e": 262.84
+    },
+    {
+     "w": "finance",
+     "s": 262.84,
+     "e": 263.22
+    },
+    {
+     "w": "and",
+     "s": 263.22,
+     "e": 263.31
+    },
+    {
+     "w": "foreign",
+     "s": 263.31,
+     "e": 263.51
+    },
+    {
+     "w": "exchange,",
+     "s": 263.51,
+     "e": 264.01
+    },
+    {
+     "w": "and",
+     "s": 264.01,
+     "e": 264.31
+    },
+    {
+     "w": "inquiry.",
+     "s": 264.31,
+     "e": 264.72
+    }
+   ]
+  },
+  {
+   "para": 33,
+   "text": "The hotel diary, or booking diary, records every reservation.",
+   "s": 265.13,
+   "e": 267.53,
+   "words": [
+    {
+     "w": "The",
+     "s": 265.13,
+     "e": 265.2
+    },
+    {
+     "w": "hotel",
+     "s": 265.2,
+     "e": 265.45
+    },
+    {
+     "w": "diary,",
+     "s": 265.45,
+     "e": 265.76
+    },
+    {
+     "w": "or",
+     "s": 265.76,
+     "e": 265.95
+    },
+    {
+     "w": "booking",
+     "s": 265.95,
+     "e": 266.16
+    },
+    {
+     "w": "diary,",
+     "s": 266.16,
+     "e": 266.43
+    },
+    {
+     "w": "records",
+     "s": 266.55,
+     "e": 266.9
+    },
+    {
+     "w": "every",
+     "s": 266.9,
+     "e": 267.13
+    },
+    {
+     "w": "reservation.",
+     "s": 267.13,
+     "e": 267.53
+    }
+   ]
+  },
+  {
+   "para": 33,
+   "text": "It is a control tool that discourages fraud.",
+   "s": 267.74,
+   "e": 269.34,
+   "words": [
+    {
+     "w": "It",
+     "s": 267.74,
+     "e": 267.8
+    },
+    {
+     "w": "is",
+     "s": 267.8,
+     "e": 267.94
+    },
+    {
+     "w": "a",
+     "s": 267.94,
+     "e": 267.97
+    },
+    {
+     "w": "control",
+     "s": 267.97,
+     "e": 268.3
+    },
+    {
+     "w": "tool",
+     "s": 268.3,
+     "e": 268.53
+    },
+    {
+     "w": "that",
+     "s": 268.53,
+     "e": 268.67
+    },
+    {
+     "w": "discourages",
+     "s": 268.67,
+     "e": 269.03
+    },
+    {
+     "w": "fraud.",
+     "s": 269.03,
+     "e": 269.34
+    }
+   ]
+  },
+  {
+   "para": 33,
+   "text": "It contains the guest's name, date of booking, rate, length of stay, type of room, number of rooms, number of pax, mode of reservation, and special remarks.",
+   "s": 269.63,
+   "e": 276.09,
+   "words": [
+    {
+     "w": "It",
+     "s": 269.63,
+     "e": 269.7
+    },
+    {
+     "w": "contains",
+     "s": 269.7,
+     "e": 269.96
+    },
+    {
+     "w": "the",
+     "s": 269.96,
+     "e": 270.02
+    },
+    {
+     "w": "guest's",
+     "s": 270.02,
+     "e": 270.26
+    },
+    {
+     "w": "name,",
+     "s": 270.26,
+     "e": 270.55
+    },
+    {
+     "w": "date",
+     "s": 270.66,
+     "e": 270.8
+    },
+    {
+     "w": "of",
+     "s": 270.8,
+     "e": 270.87
+    },
+    {
+     "w": "booking,",
+     "s": 270.87,
+     "e": 271.13
+    },
+    {
+     "w": "rate,",
+     "s": 271.25,
+     "e": 271.5
+    },
+    {
+     "w": "length",
+     "s": 271.71,
+     "e": 271.88
+    },
+    {
+     "w": "of",
+     "s": 271.88,
+     "e": 271.96
+    },
+    {
+     "w": "stay,",
+     "s": 271.96,
+     "e": 272.28
+    },
+    {
+     "w": "type",
+     "s": 272.4,
+     "e": 272.55
+    },
+    {
+     "w": "of",
+     "s": 272.55,
+     "e": 272.63
+    },
+    {
+     "w": "room,",
+     "s": 272.63,
+     "e": 273.0
+    },
+    {
+     "w": "number",
+     "s": 273.0,
+     "e": 273.26
+    },
+    {
+     "w": "of",
+     "s": 273.26,
+     "e": 273.35
+    },
+    {
+     "w": "rooms,",
+     "s": 273.35,
+     "e": 273.74
+    },
+    {
+     "w": "number",
+     "s": 273.74,
+     "e": 273.94
+    },
+    {
+     "w": "of",
+     "s": 273.94,
+     "e": 274.0
+    },
+    {
+     "w": "pax,",
+     "s": 274.0,
+     "e": 274.35
+    },
+    {
+     "w": "mode",
+     "s": 274.48,
+     "e": 274.72
+    },
+    {
+     "w": "of",
+     "s": 274.72,
+     "e": 274.79
+    },
+    {
+     "w": "reservation,",
+     "s": 274.79,
+     "e": 275.21
+    },
+    {
+     "w": "and",
+     "s": 275.21,
+     "e": 275.45
+    },
+    {
+     "w": "special",
+     "s": 275.45,
+     "e": 275.71
+    },
+    {
+     "w": "remarks.",
+     "s": 275.71,
+     "e": 276.09
+    }
+   ]
+  },
+  {
+   "para": 34,
+   "text": "Lesson 3: Front Office Personnel and the Guest Cycle.",
+   "s": 276.56,
+   "e": 278.92,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 276.56,
+     "e": 276.81
+    },
+    {
+     "w": "3:",
+     "s": 276.81,
+     "e": 277.09
+    },
+    {
+     "w": "Front",
+     "s": 277.3,
+     "e": 277.48
+    },
+    {
+     "w": "Office",
+     "s": 277.48,
+     "e": 277.7
+    },
+    {
+     "w": "Personnel",
+     "s": 277.7,
+     "e": 278.16
+    },
+    {
+     "w": "and",
+     "s": 278.16,
+     "e": 278.33
+    },
+    {
+     "w": "the",
+     "s": 278.33,
+     "e": 278.39
+    },
+    {
+     "w": "Guest",
+     "s": 278.39,
+     "e": 278.61
+    },
+    {
+     "w": "Cycle.",
+     "s": 278.61,
+     "e": 278.92
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Front Office Manager: leads the department, hires, trains, and prepares the budget.",
+   "s": 279.48,
+   "e": 282.48,
+   "words": [
+    {
+     "w": "Front",
+     "s": 279.48,
+     "e": 279.64
+    },
+    {
+     "w": "Office",
+     "s": 279.64,
+     "e": 279.82
+    },
+    {
+     "w": "Manager:",
+     "s": 279.82,
+     "e": 280.14
+    },
+    {
+     "w": "leads",
+     "s": 280.34,
+     "e": 280.57
+    },
+    {
+     "w": "the",
+     "s": 280.57,
+     "e": 280.63
+    },
+    {
+     "w": "department,",
+     "s": 280.63,
+     "e": 281.11
+    },
+    {
+     "w": "hires,",
+     "s": 281.11,
+     "e": 281.45
+    },
+    {
+     "w": "trains,",
+     "s": 281.45,
+     "e": 281.86
+    },
+    {
+     "w": "and",
+     "s": 281.86,
+     "e": 281.95
+    },
+    {
+     "w": "prepares",
+     "s": 281.95,
+     "e": 282.19
+    },
+    {
+     "w": "the",
+     "s": 282.19,
+     "e": 282.25
+    },
+    {
+     "w": "budget.",
+     "s": 282.25,
+     "e": 282.48
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Assistant Front Office Manager: runs daily operations and handles complaints.",
+   "s": 282.89,
+   "e": 285.6,
+   "words": [
+    {
+     "w": "Assistant",
+     "s": 282.89,
+     "e": 283.21
+    },
+    {
+     "w": "Front",
+     "s": 283.21,
+     "e": 283.38
+    },
+    {
+     "w": "Office",
+     "s": 283.38,
+     "e": 283.57
+    },
+    {
+     "w": "Manager:",
+     "s": 283.57,
+     "e": 283.85
+    },
+    {
+     "w": "runs",
+     "s": 284.01,
+     "e": 284.24
+    },
+    {
+     "w": "daily",
+     "s": 284.24,
+     "e": 284.43
+    },
+    {
+     "w": "operations",
+     "s": 284.43,
+     "e": 284.89
+    },
+    {
+     "w": "and",
+     "s": 284.89,
+     "e": 284.99
+    },
+    {
+     "w": "handles",
+     "s": 284.99,
+     "e": 285.22
+    },
+    {
+     "w": "complaints.",
+     "s": 285.22,
+     "e": 285.6
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Reservation Manager: supervises reservation agents and records.",
+   "s": 285.98,
+   "e": 288.34,
+   "words": [
+    {
+     "w": "Reservation",
+     "s": 285.98,
+     "e": 286.37
+    },
+    {
+     "w": "Manager:",
+     "s": 286.37,
+     "e": 286.7
+    },
+    {
+     "w": "supervises",
+     "s": 286.87,
+     "e": 287.26
+    },
+    {
+     "w": "reservation",
+     "s": 287.26,
+     "e": 287.64
+    },
+    {
+     "w": "agents",
+     "s": 287.64,
+     "e": 287.93
+    },
+    {
+     "w": "and",
+     "s": 287.93,
+     "e": 288.04
+    },
+    {
+     "w": "records.",
+     "s": 288.04,
+     "e": 288.34
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Cashier: processes check-outs and payments.",
+   "s": 288.65,
+   "e": 290.37,
+   "words": [
+    {
+     "w": "Cashier:",
+     "s": 288.65,
+     "e": 289.09
+    },
+    {
+     "w": "processes",
+     "s": 289.09,
+     "e": 289.58
+    },
+    {
+     "w": "check-outs",
+     "s": 289.58,
+     "e": 289.94
+    },
+    {
+     "w": "and",
+     "s": 289.94,
+     "e": 290.05
+    },
+    {
+     "w": "payments.",
+     "s": 290.05,
+     "e": 290.37
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Lobby Manager: in charge of the lobby and coordinates with security.",
+   "s": 290.63,
+   "e": 292.92,
+   "words": [
+    {
+     "w": "Lobby",
+     "s": 290.63,
+     "e": 290.86
+    },
+    {
+     "w": "Manager:",
+     "s": 290.86,
+     "e": 291.14
+    },
+    {
+     "w": "in",
+     "s": 291.33,
+     "e": 291.43
+    },
+    {
+     "w": "charge",
+     "s": 291.43,
+     "e": 291.65
+    },
+    {
+     "w": "of",
+     "s": 291.65,
+     "e": 291.71
+    },
+    {
+     "w": "the",
+     "s": 291.71,
+     "e": 291.77
+    },
+    {
+     "w": "lobby",
+     "s": 291.77,
+     "e": 292.0
+    },
+    {
+     "w": "and",
+     "s": 292.0,
+     "e": 292.1
+    },
+    {
+     "w": "coordinates",
+     "s": 292.1,
+     "e": 292.44
+    },
+    {
+     "w": "with",
+     "s": 292.44,
+     "e": 292.54
+    },
+    {
+     "w": "security.",
+     "s": 292.54,
+     "e": 292.92
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Front Office Assistant, or receptionist: welcomes and registers guests.",
+   "s": 293.24,
+   "e": 295.79,
+   "words": [
+    {
+     "w": "Front",
+     "s": 293.24,
+     "e": 293.4
+    },
+    {
+     "w": "Office",
+     "s": 293.4,
+     "e": 293.59
+    },
+    {
+     "w": "Assistant,",
+     "s": 293.59,
+     "e": 293.97
+    },
+    {
+     "w": "or",
+     "s": 293.97,
+     "e": 294.14
+    },
+    {
+     "w": "receptionist:",
+     "s": 294.14,
+     "e": 294.72
+    },
+    {
+     "w": "welcomes",
+     "s": 294.72,
+     "e": 295.07
+    },
+    {
+     "w": "and",
+     "s": 295.07,
+     "e": 295.16
+    },
+    {
+     "w": "registers",
+     "s": 295.16,
+     "e": 295.48
+    },
+    {
+     "w": "guests.",
+     "s": 295.48,
+     "e": 295.79
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Telephone Operator: manages the switchboard and wake-up calls.",
+   "s": 296.16,
+   "e": 298.3,
+   "words": [
+    {
+     "w": "Telephone",
+     "s": 296.16,
+     "e": 296.45
+    },
+    {
+     "w": "Operator:",
+     "s": 296.45,
+     "e": 296.77
+    },
+    {
+     "w": "manages",
+     "s": 296.94,
+     "e": 297.22
+    },
+    {
+     "w": "the",
+     "s": 297.22,
+     "e": 297.28
+    },
+    {
+     "w": "switchboard",
+     "s": 297.28,
+     "e": 297.69
+    },
+    {
+     "w": "and",
+     "s": 297.69,
+     "e": 297.8
+    },
+    {
+     "w": "wake-up",
+     "s": 297.8,
+     "e": 297.98
+    },
+    {
+     "w": "calls.",
+     "s": 297.98,
+     "e": 298.3
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Night Manager: supervises the hotel overnight and keeps the lost and found.",
+   "s": 298.69,
+   "e": 301.37,
+   "words": [
+    {
+     "w": "Night",
+     "s": 298.69,
+     "e": 298.88
+    },
+    {
+     "w": "Manager:",
+     "s": 298.88,
+     "e": 299.2
+    },
+    {
+     "w": "supervises",
+     "s": 299.41,
+     "e": 299.77
+    },
+    {
+     "w": "the",
+     "s": 299.77,
+     "e": 299.83
+    },
+    {
+     "w": "hotel",
+     "s": 299.83,
+     "e": 300.08
+    },
+    {
+     "w": "overnight",
+     "s": 300.08,
+     "e": 300.53
+    },
+    {
+     "w": "and",
+     "s": 300.53,
+     "e": 300.62
+    },
+    {
+     "w": "keeps",
+     "s": 300.62,
+     "e": 300.78
+    },
+    {
+     "w": "the",
+     "s": 300.78,
+     "e": 300.84
+    },
+    {
+     "w": "lost",
+     "s": 300.84,
+     "e": 301.01
+    },
+    {
+     "w": "and",
+     "s": 301.01,
+     "e": 301.1
+    },
+    {
+     "w": "found.",
+     "s": 301.1,
+     "e": 301.37
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Night Clerk: registers guests at night and handles key control.",
+   "s": 301.87,
+   "e": 303.97,
+   "words": [
+    {
+     "w": "Night",
+     "s": 301.87,
+     "e": 302.04
+    },
+    {
+     "w": "Clerk:",
+     "s": 302.04,
+     "e": 302.46
+    },
+    {
+     "w": "registers",
+     "s": 302.46,
+     "e": 302.77
+    },
+    {
+     "w": "guests",
+     "s": 302.77,
+     "e": 302.99
+    },
+    {
+     "w": "at",
+     "s": 302.99,
+     "e": 303.06
+    },
+    {
+     "w": "night",
+     "s": 303.06,
+     "e": 303.29
+    },
+    {
+     "w": "and",
+     "s": 303.29,
+     "e": 303.4
+    },
+    {
+     "w": "handles",
+     "s": 303.4,
+     "e": 303.62
+    },
+    {
+     "w": "key",
+     "s": 303.62,
+     "e": 303.71
+    },
+    {
+     "w": "control.",
+     "s": 303.71,
+     "e": 303.97
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Bell Captain: supervises lobby services.",
+   "s": 304.17,
+   "e": 306.04,
+   "words": [
+    {
+     "w": "Bell",
+     "s": 304.17,
+     "e": 304.58
+    },
+    {
+     "w": "Captain:",
+     "s": 304.58,
+     "e": 304.86
+    },
+    {
+     "w": "supervises",
+     "s": 305.03,
+     "e": 305.45
+    },
+    {
+     "w": "lobby",
+     "s": 305.45,
+     "e": 305.63
+    },
+    {
+     "w": "services.",
+     "s": 305.63,
+     "e": 306.04
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Page Boy: opens doors and pages guests.",
+   "s": 306.39,
+   "e": 308.16,
+   "words": [
+    {
+     "w": "Page",
+     "s": 306.39,
+     "e": 306.61
+    },
+    {
+     "w": "Boy:",
+     "s": 306.61,
+     "e": 306.85
+    },
+    {
+     "w": "opens",
+     "s": 307.02,
+     "e": 307.23
+    },
+    {
+     "w": "doors",
+     "s": 307.23,
+     "e": 307.55
+    },
+    {
+     "w": "and",
+     "s": 307.55,
+     "e": 307.64
+    },
+    {
+     "w": "pages",
+     "s": 307.64,
+     "e": 307.84
+    },
+    {
+     "w": "guests.",
+     "s": 307.84,
+     "e": 308.16
+    }
+   ]
+  },
+  {
+   "para": 35,
+   "text": "Bell Boy and Night Porter: carry luggage and escort guests to their rooms.",
+   "s": 308.36,
+   "e": 310.95,
+   "words": [
+    {
+     "w": "Bell",
+     "s": 308.36,
+     "e": 308.56
+    },
+    {
+     "w": "Boy",
+     "s": 308.56,
+     "e": 308.76
+    },
+    {
+     "w": "and",
+     "s": 308.76,
+     "e": 308.89
+    },
+    {
+     "w": "Night",
+     "s": 308.89,
+     "e": 309.02
+    },
+    {
+     "w": "Porter:",
+     "s": 309.02,
+     "e": 309.37
+    },
+    {
+     "w": "carry",
+     "s": 309.37,
+     "e": 309.58
+    },
+    {
+     "w": "luggage",
+     "s": 309.58,
+     "e": 309.84
+    },
+    {
+     "w": "and",
+     "s": 309.84,
+     "e": 309.94
+    },
+    {
+     "w": "escort",
+     "s": 309.94,
+     "e": 310.18
+    },
+    {
+     "w": "guests",
+     "s": 310.18,
+     "e": 310.47
+    },
+    {
+     "w": "to",
+     "s": 310.47,
+     "e": 310.54
+    },
+    {
+     "w": "their",
+     "s": 310.54,
+     "e": 310.63
+    },
+    {
+     "w": "rooms.",
+     "s": 310.63,
+     "e": 310.95
+    }
+   ]
+  },
+  {
+   "para": 36,
+   "text": "The six attributes of front office personnel: courtesy, patience, positive attitude, neatness and grooming, empathy, and dependability.",
+   "s": 311.33,
+   "e": 317.49,
+   "words": [
+    {
+     "w": "The",
+     "s": 311.33,
+     "e": 311.4
+    },
+    {
+     "w": "six",
+     "s": 311.4,
+     "e": 311.61
+    },
+    {
+     "w": "attributes",
+     "s": 311.61,
+     "e": 312.0
+    },
+    {
+     "w": "of",
+     "s": 312.0,
+     "e": 312.07
+    },
+    {
+     "w": "front",
+     "s": 312.07,
+     "e": 312.22
+    },
+    {
+     "w": "office",
+     "s": 312.22,
+     "e": 312.41
+    },
+    {
+     "w": "personnel:",
+     "s": 312.41,
+     "e": 312.83
+    },
+    {
+     "w": "courtesy,",
+     "s": 313.04,
+     "e": 313.45
+    },
+    {
+     "w": "patience,",
+     "s": 313.7,
+     "e": 314.1
+    },
+    {
+     "w": "positive",
+     "s": 314.1,
+     "e": 314.6
+    },
+    {
+     "w": "attitude,",
+     "s": 314.6,
+     "e": 315.24
+    },
+    {
+     "w": "neatness",
+     "s": 315.24,
+     "e": 315.57
+    },
+    {
+     "w": "and",
+     "s": 315.57,
+     "e": 315.66
+    },
+    {
+     "w": "grooming,",
+     "s": 315.66,
+     "e": 315.97
+    },
+    {
+     "w": "empathy,",
+     "s": 316.2,
+     "e": 316.47
+    },
+    {
+     "w": "and",
+     "s": 316.69,
+     "e": 316.94
+    },
+    {
+     "w": "dependability.",
+     "s": 316.94,
+     "e": 317.49
+    }
+   ]
+  },
+  {
+   "para": 37,
+   "text": "The hotel guest cycle.",
+   "s": 317.79,
+   "e": 318.74,
+   "words": [
+    {
+     "w": "The",
+     "s": 317.79,
+     "e": 318.03
+    },
+    {
+     "w": "hotel",
+     "s": 318.03,
+     "e": 318.28
+    },
+    {
+     "w": "guest",
+     "s": 318.28,
+     "e": 318.45
+    },
+    {
+     "w": "cycle.",
+     "s": 318.45,
+     "e": 318.74
+    }
+   ]
+  },
+  {
+   "para": 37,
+   "text": "Pre-arrival: the booking is made and confirmed.",
+   "s": 319.1,
+   "e": 320.66,
+   "words": [
+    {
+     "w": "Pre-arrival:",
+     "s": 319.1,
+     "e": 319.55
+    },
+    {
+     "w": "the",
+     "s": 319.69,
+     "e": 319.76
+    },
+    {
+     "w": "booking",
+     "s": 319.76,
+     "e": 319.93
+    },
+    {
+     "w": "is",
+     "s": 319.93,
+     "e": 320.01
+    },
+    {
+     "w": "made",
+     "s": 320.01,
+     "e": 320.17
+    },
+    {
+     "w": "and",
+     "s": 320.17,
+     "e": 320.26
+    },
+    {
+     "w": "confirmed.",
+     "s": 320.26,
+     "e": 320.66
+    }
+   ]
+  },
+  {
+   "para": 37,
+   "text": "Arrival: registration, room assignment, and key.",
+   "s": 320.98,
+   "e": 323.02,
+   "words": [
+    {
+     "w": "Arrival:",
+     "s": 320.98,
+     "e": 321.32
+    },
+    {
+     "w": "registration,",
+     "s": 321.5,
+     "e": 322.09
+    },
+    {
+     "w": "room",
+     "s": 322.09,
+     "e": 322.26
+    },
+    {
+     "w": "assignment,",
+     "s": 322.26,
+     "e": 322.68
+    },
+    {
+     "w": "and",
+     "s": 322.68,
+     "e": 322.77
+    },
+    {
+     "w": "key.",
+     "s": 322.77,
+     "e": 323.02
+    }
+   ]
+  },
+  {
+   "para": 37,
+   "text": "Occupancy: the stay, with requests and services.",
+   "s": 323.4,
+   "e": 325.32,
+   "words": [
+    {
+     "w": "Occupancy:",
+     "s": 323.4,
+     "e": 323.9
+    },
+    {
+     "w": "the",
+     "s": 324.03,
+     "e": 324.1
+    },
+    {
+     "w": "stay,",
+     "s": 324.1,
+     "e": 324.42
+    },
+    {
+     "w": "with",
+     "s": 324.42,
+     "e": 324.52
+    },
+    {
+     "w": "requests",
+     "s": 324.52,
+     "e": 324.84
+    },
+    {
+     "w": "and",
+     "s": 324.84,
+     "e": 324.93
+    },
+    {
+     "w": "services.",
+     "s": 324.93,
+     "e": 325.32
+    }
+   ]
+  },
+  {
+   "para": 37,
+   "text": "Departure: final bill, payment, and check-out.",
+   "s": 325.56,
+   "e": 327.5,
+   "words": [
+    {
+     "w": "Departure:",
+     "s": 325.56,
+     "e": 325.95
+    },
+    {
+     "w": "final",
+     "s": 326.14,
+     "e": 326.39
+    },
+    {
+     "w": "bill,",
+     "s": 326.39,
+     "e": 326.6
+    },
+    {
+     "w": "payment,",
+     "s": 326.6,
+     "e": 327.1
+    },
+    {
+     "w": "and",
+     "s": 327.1,
+     "e": 327.21
+    },
+    {
+     "w": "check-out.",
+     "s": 327.21,
+     "e": 327.5
+    }
+   ]
+  },
+  {
+   "para": 38,
+   "text": "Lesson 4: Occupational Safety and Health, or OSH.",
+   "s": 328.0,
+   "e": 330.5,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 328.0,
+     "e": 328.345
+    },
+    {
+     "w": "4:",
+     "s": 328.345,
+     "e": 328.517
+    },
+    {
+     "w": "Occupational",
+     "s": 328.517,
+     "e": 329.121
+    },
+    {
+     "w": "Safety",
+     "s": 329.121,
+     "e": 329.466
+    },
+    {
+     "w": "and",
+     "s": 329.466,
+     "e": 329.681
+    },
+    {
+     "w": "Health,",
+     "s": 329.681,
+     "e": 330.069
+    },
+    {
+     "w": "or",
+     "s": 330.069,
+     "e": 330.241
+    },
+    {
+     "w": "OSH.",
+     "s": 330.241,
+     "e": 330.5
+    }
+   ]
+  },
+  {
+   "para": 39,
+   "text": "OSH is the rules and practices that protect employees and guests from accidents, injuries, and illnesses.",
+   "s": 331.01,
+   "e": 334.25,
+   "words": [
+    {
+     "w": "OSH",
+     "s": 331.01,
+     "e": 331.2
+    },
+    {
+     "w": "is",
+     "s": 331.2,
+     "e": 331.29
+    },
+    {
+     "w": "the",
+     "s": 331.29,
+     "e": 331.35
+    },
+    {
+     "w": "rules",
+     "s": 331.35,
+     "e": 331.58
+    },
+    {
+     "w": "and",
+     "s": 331.58,
+     "e": 331.67
+    },
+    {
+     "w": "practices",
+     "s": 331.67,
+     "e": 331.97
+    },
+    {
+     "w": "that",
+     "s": 331.97,
+     "e": 332.06
+    },
+    {
+     "w": "protect",
+     "s": 332.06,
+     "e": 332.27
+    },
+    {
+     "w": "employees",
+     "s": 332.27,
+     "e": 332.58
+    },
+    {
+     "w": "and",
+     "s": 332.58,
+     "e": 332.67
+    },
+    {
+     "w": "guests",
+     "s": 332.67,
+     "e": 332.9
+    },
+    {
+     "w": "from",
+     "s": 332.9,
+     "e": 333.07
+    },
+    {
+     "w": "accidents,",
+     "s": 333.07,
+     "e": 333.43
+    },
+    {
+     "w": "injuries,",
+     "s": 333.43,
+     "e": 333.82
+    },
+    {
+     "w": "and",
+     "s": 333.82,
+     "e": 333.92
+    },
+    {
+     "w": "illnesses.",
+     "s": 333.92,
+     "e": 334.25
+    }
+   ]
+  },
+  {
+   "para": 39,
+   "text": "It prevents accidents, protects employees and guests, prevents illnesses, improves productivity, keeps the hotel clean, and ensures legal compliance.",
+   "s": 334.58,
+   "e": 340.1,
+   "words": [
+    {
+     "w": "It",
+     "s": 334.58,
+     "e": 334.65
+    },
+    {
+     "w": "prevents",
+     "s": 334.65,
+     "e": 334.89
+    },
+    {
+     "w": "accidents,",
+     "s": 334.89,
+     "e": 335.29
+    },
+    {
+     "w": "protects",
+     "s": 335.29,
+     "e": 335.67
+    },
+    {
+     "w": "employees",
+     "s": 335.67,
+     "e": 336.01
+    },
+    {
+     "w": "and",
+     "s": 336.01,
+     "e": 336.1
+    },
+    {
+     "w": "guests,",
+     "s": 336.1,
+     "e": 336.35
+    },
+    {
+     "w": "prevents",
+     "s": 336.35,
+     "e": 336.75
+    },
+    {
+     "w": "illnesses,",
+     "s": 336.75,
+     "e": 337.24
+    },
+    {
+     "w": "improves",
+     "s": 337.24,
+     "e": 337.59
+    },
+    {
+     "w": "productivity,",
+     "s": 337.59,
+     "e": 338.2
+    },
+    {
+     "w": "keeps",
+     "s": 338.2,
+     "e": 338.37
+    },
+    {
+     "w": "the",
+     "s": 338.37,
+     "e": 338.43
+    },
+    {
+     "w": "hotel",
+     "s": 338.43,
+     "e": 338.64
+    },
+    {
+     "w": "clean,",
+     "s": 338.64,
+     "e": 338.91
+    },
+    {
+     "w": "and",
+     "s": 338.91,
+     "e": 339.2
+    },
+    {
+     "w": "ensures",
+     "s": 339.2,
+     "e": 339.53
+    },
+    {
+     "w": "legal",
+     "s": 339.53,
+     "e": 339.69
+    },
+    {
+     "w": "compliance.",
+     "s": 339.69,
+     "e": 340.1
+    }
+   ]
+  },
+  {
+   "para": 40,
+   "text": "A hazard is anything that can cause injury, illness, or damage.",
+   "s": 340.59,
+   "e": 343.65,
+   "words": [
+    {
+     "w": "A",
+     "s": 340.59,
+     "e": 340.67
+    },
+    {
+     "w": "hazard",
+     "s": 340.67,
+     "e": 341.17
+    },
+    {
+     "w": "is",
+     "s": 341.17,
+     "e": 341.3
+    },
+    {
+     "w": "anything",
+     "s": 341.3,
+     "e": 341.63
+    },
+    {
+     "w": "that",
+     "s": 341.63,
+     "e": 341.73
+    },
+    {
+     "w": "can",
+     "s": 341.73,
+     "e": 341.84
+    },
+    {
+     "w": "cause",
+     "s": 341.84,
+     "e": 342.15
+    },
+    {
+     "w": "injury,",
+     "s": 342.15,
+     "e": 342.7
+    },
+    {
+     "w": "illness,",
+     "s": 342.7,
+     "e": 343.08
+    },
+    {
+     "w": "or",
+     "s": 343.08,
+     "e": 343.22
+    },
+    {
+     "w": "damage.",
+     "s": 343.22,
+     "e": 343.65
+    }
+   ]
+  },
+  {
+   "para": 40,
+   "text": "Risk is the possibility that the harm will happen.",
+   "s": 343.96,
+   "e": 346.1,
+   "words": [
+    {
+     "w": "Risk",
+     "s": 343.96,
+     "e": 344.47
+    },
+    {
+     "w": "is",
+     "s": 344.47,
+     "e": 344.59
+    },
+    {
+     "w": "the",
+     "s": 344.59,
+     "e": 344.66
+    },
+    {
+     "w": "possibility",
+     "s": 344.66,
+     "e": 345.17
+    },
+    {
+     "w": "that",
+     "s": 345.17,
+     "e": 345.28
+    },
+    {
+     "w": "the",
+     "s": 345.28,
+     "e": 345.34
+    },
+    {
+     "w": "harm",
+     "s": 345.34,
+     "e": 345.64
+    },
+    {
+     "w": "will",
+     "s": 345.64,
+     "e": 345.76
+    },
+    {
+     "w": "happen.",
+     "s": 345.76,
+     "e": 346.1
+    }
+   ]
+  },
+  {
+   "para": 41,
+   "text": "The five hazards.",
+   "s": 346.59,
+   "e": 347.64,
+   "words": [
+    {
+     "w": "The",
+     "s": 346.59,
+     "e": 346.68
+    },
+    {
+     "w": "five",
+     "s": 346.68,
+     "e": 346.99
+    },
+    {
+     "w": "hazards.",
+     "s": 346.99,
+     "e": 347.64
+    }
+   ]
+  },
+  {
+   "para": 41,
+   "text": "Physical: wet floors, noise, hot surfaces, poor lighting, electricity, and falling objects.",
+   "s": 347.64,
+   "e": 351.8,
+   "words": [
+    {
+     "w": "Physical:",
+     "s": 347.64,
+     "e": 348.02
+    },
+    {
+     "w": "wet",
+     "s": 348.2,
+     "e": 348.32
+    },
+    {
+     "w": "floors,",
+     "s": 348.32,
+     "e": 348.82
+    },
+    {
+     "w": "noise,",
+     "s": 348.82,
+     "e": 349.26
+    },
+    {
+     "w": "hot",
+     "s": 349.26,
+     "e": 349.43
+    },
+    {
+     "w": "surfaces,",
+     "s": 349.43,
+     "e": 349.95
+    },
+    {
+     "w": "poor",
+     "s": 349.95,
+     "e": 350.15
+    },
+    {
+     "w": "lighting,",
+     "s": 350.15,
+     "e": 350.43
+    },
+    {
+     "w": "electricity,",
+     "s": 350.43,
+     "e": 350.99
+    },
+    {
+     "w": "and",
+     "s": 350.99,
+     "e": 351.15
+    },
+    {
+     "w": "falling",
+     "s": 351.15,
+     "e": 351.39
+    },
+    {
+     "w": "objects.",
+     "s": 351.39,
+     "e": 351.8
+    }
+   ]
+  },
+  {
+   "para": 41,
+   "text": "Chemical: bleach, disinfectants, toilet cleaners, glass cleaners, and detergents.",
+   "s": 352.14,
+   "e": 355.53,
+   "words": [
+    {
+     "w": "Chemical:",
+     "s": 352.14,
+     "e": 352.53
+    },
+    {
+     "w": "bleach,",
+     "s": 352.71,
+     "e": 353.12
+    },
+    {
+     "w": "disinfectants,",
+     "s": 353.12,
+     "e": 353.68
+    },
+    {
+     "w": "toilet",
+     "s": 353.68,
+     "e": 354.01
+    },
+    {
+     "w": "cleaners,",
+     "s": 354.01,
+     "e": 354.36
+    },
+    {
+     "w": "glass",
+     "s": 354.36,
+     "e": 354.61
+    },
+    {
+     "w": "cleaners,",
+     "s": 354.61,
+     "e": 354.97
+    },
+    {
+     "w": "and",
+     "s": 354.97,
+     "e": 355.08
+    },
+    {
+     "w": "detergents.",
+     "s": 355.08,
+     "e": 355.53
+    }
+   ]
+  },
+  {
+   "para": 41,
+   "text": "Biological: contaminated food, bodily fluids, used needles, bacteria, viruses, and mold.",
+   "s": 355.99,
+   "e": 360.48,
+   "words": [
+    {
+     "w": "Biological:",
+     "s": 355.99,
+     "e": 356.56
+    },
+    {
+     "w": "contaminated",
+     "s": 356.56,
+     "e": 357.2
+    },
+    {
+     "w": "food,",
+     "s": 357.2,
+     "e": 357.58
+    },
+    {
+     "w": "bodily",
+     "s": 357.58,
+     "e": 357.86
+    },
+    {
+     "w": "fluids,",
+     "s": 357.86,
+     "e": 358.35
+    },
+    {
+     "w": "used",
+     "s": 358.35,
+     "e": 358.59
+    },
+    {
+     "w": "needles,",
+     "s": 358.59,
+     "e": 358.99
+    },
+    {
+     "w": "bacteria,",
+     "s": 358.99,
+     "e": 359.58
+    },
+    {
+     "w": "viruses,",
+     "s": 359.58,
+     "e": 360.01
+    },
+    {
+     "w": "and",
+     "s": 360.01,
+     "e": 360.11
+    },
+    {
+     "w": "mold.",
+     "s": 360.11,
+     "e": 360.48
+    }
+   ]
+  },
+  {
+   "para": 41,
+   "text": "Ergonomic: lifting luggage, carrying laundry bags, pushing carts, bending, and standing for long periods.",
+   "s": 360.76,
+   "e": 365.13,
+   "words": [
+    {
+     "w": "Ergonomic:",
+     "s": 360.76,
+     "e": 361.49
+    },
+    {
+     "w": "lifting",
+     "s": 361.49,
+     "e": 361.74
+    },
+    {
+     "w": "luggage,",
+     "s": 361.74,
+     "e": 362.06
+    },
+    {
+     "w": "carrying",
+     "s": 362.06,
+     "e": 362.4
+    },
+    {
+     "w": "laundry",
+     "s": 362.4,
+     "e": 362.66
+    },
+    {
+     "w": "bags,",
+     "s": 362.66,
+     "e": 362.99
+    },
+    {
+     "w": "pushing",
+     "s": 362.99,
+     "e": 363.21
+    },
+    {
+     "w": "carts,",
+     "s": 363.21,
+     "e": 363.64
+    },
+    {
+     "w": "bending,",
+     "s": 363.64,
+     "e": 363.99
+    },
+    {
+     "w": "and",
+     "s": 363.99,
+     "e": 364.08
+    },
+    {
+     "w": "standing",
+     "s": 364.08,
+     "e": 364.42
+    },
+    {
+     "w": "for",
+     "s": 364.42,
+     "e": 364.5
+    },
+    {
+     "w": "long",
+     "s": 364.5,
+     "e": 364.73
+    },
+    {
+     "w": "periods.",
+     "s": 364.73,
+     "e": 365.13
+    }
+   ]
+  },
+  {
+   "para": 41,
+   "text": "Psychosocial: heavy workload, long hours, bullying, harassment, and stress from difficult guests.",
+   "s": 365.51,
+   "e": 369.64,
+   "words": [
+    {
+     "w": "Psychosocial:",
+     "s": 365.51,
+     "e": 366.14
+    },
+    {
+     "w": "heavy",
+     "s": 366.33,
+     "e": 366.49
+    },
+    {
+     "w": "workload,",
+     "s": 366.49,
+     "e": 366.94
+    },
+    {
+     "w": "long",
+     "s": 366.94,
+     "e": 367.16
+    },
+    {
+     "w": "hours,",
+     "s": 367.16,
+     "e": 367.51
+    },
+    {
+     "w": "bullying,",
+     "s": 367.51,
+     "e": 367.88
+    },
+    {
+     "w": "harassment,",
+     "s": 367.88,
+     "e": 368.44
+    },
+    {
+     "w": "and",
+     "s": 368.44,
+     "e": 368.54
+    },
+    {
+     "w": "stress",
+     "s": 368.54,
+     "e": 368.88
+    },
+    {
+     "w": "from",
+     "s": 368.88,
+     "e": 369.01
+    },
+    {
+     "w": "difficult",
+     "s": 369.01,
+     "e": 369.28
+    },
+    {
+     "w": "guests.",
+     "s": 369.28,
+     "e": 369.64
+    }
+   ]
+  },
+  {
+   "para": 42,
+   "text": "PPE, or Personal Protective Equipment, is gear worn to protect workers from hazards: apron, face mask, gloves, hair net, safety goggles, earplugs and earmuffs, and hard hats.",
+   "s": 369.94,
+   "e": 377.97,
+   "words": [
+    {
+     "w": "PPE,",
+     "s": 369.94,
+     "e": 370.63
+    },
+    {
+     "w": "or",
+     "s": 370.63,
+     "e": 370.77
+    },
+    {
+     "w": "Personal",
+     "s": 370.77,
+     "e": 371.06
+    },
+    {
+     "w": "Protective",
+     "s": 371.06,
+     "e": 371.37
+    },
+    {
+     "w": "Equipment,",
+     "s": 371.37,
+     "e": 371.81
+    },
+    {
+     "w": "is",
+     "s": 371.81,
+     "e": 371.92
+    },
+    {
+     "w": "gear",
+     "s": 371.92,
+     "e": 372.08
+    },
+    {
+     "w": "worn",
+     "s": 372.08,
+     "e": 372.34
+    },
+    {
+     "w": "to",
+     "s": 372.34,
+     "e": 372.4
+    },
+    {
+     "w": "protect",
+     "s": 372.4,
+     "e": 372.66
+    },
+    {
+     "w": "workers",
+     "s": 372.66,
+     "e": 372.93
+    },
+    {
+     "w": "from",
+     "s": 372.93,
+     "e": 373.05
+    },
+    {
+     "w": "hazards:",
+     "s": 373.05,
+     "e": 373.46
+    },
+    {
+     "w": "apron,",
+     "s": 373.71,
+     "e": 374.14
+    },
+    {
+     "w": "face",
+     "s": 374.14,
+     "e": 374.34
+    },
+    {
+     "w": "mask,",
+     "s": 374.34,
+     "e": 374.62
+    },
+    {
+     "w": "gloves,",
+     "s": 374.62,
+     "e": 375.06
+    },
+    {
+     "w": "hair",
+     "s": 375.06,
+     "e": 375.29
+    },
+    {
+     "w": "net,",
+     "s": 375.29,
+     "e": 375.65
+    },
+    {
+     "w": "safety",
+     "s": 375.65,
+     "e": 375.91
+    },
+    {
+     "w": "goggles,",
+     "s": 375.91,
+     "e": 376.32
+    },
+    {
+     "w": "earplugs",
+     "s": 376.32,
+     "e": 376.81
+    },
+    {
+     "w": "and",
+     "s": 376.81,
+     "e": 376.9
+    },
+    {
+     "w": "earmuffs,",
+     "s": 376.9,
+     "e": 377.39
+    },
+    {
+     "w": "and",
+     "s": 377.39,
+     "e": 377.51
+    },
+    {
+     "w": "hard",
+     "s": 377.51,
+     "e": 377.68
+    },
+    {
+     "w": "hats.",
+     "s": 377.68,
+     "e": 377.97
+    }
+   ]
+  },
+  {
+   "para": 43,
+   "text": "Lesson 5: Hotel Reservations and Processes.",
+   "s": 378.44,
+   "e": 380.49,
+   "words": [
+    {
+     "w": "Lesson",
+     "s": 378.44,
+     "e": 378.66
+    },
+    {
+     "w": "5:",
+     "s": 378.66,
+     "e": 379.0
+    },
+    {
+     "w": "Hotel",
+     "s": 379.0,
+     "e": 379.43
+    },
+    {
+     "w": "Reservations",
+     "s": 379.43,
+     "e": 379.91
+    },
+    {
+     "w": "and",
+     "s": 379.91,
+     "e": 380.02
+    },
+    {
+     "w": "Processes.",
+     "s": 380.02,
+     "e": 380.49
+    }
+   ]
+  },
+  {
+   "para": 44,
+   "text": "A hotel reservation is booking a room in advance.",
+   "s": 380.83,
+   "e": 382.58,
+   "words": [
+    {
+     "w": "A",
+     "s": 380.83,
+     "e": 380.89
+    },
+    {
+     "w": "hotel",
+     "s": 380.89,
+     "e": 381.17
+    },
+    {
+     "w": "reservation",
+     "s": 381.17,
+     "e": 381.57
+    },
+    {
+     "w": "is",
+     "s": 381.57,
+     "e": 381.69
+    },
+    {
+     "w": "booking",
+     "s": 381.69,
+     "e": 381.87
+    },
+    {
+     "w": "a",
+     "s": 381.87,
+     "e": 381.95
+    },
+    {
+     "w": "room",
+     "s": 381.95,
+     "e": 382.11
+    },
+    {
+     "w": "in",
+     "s": 382.11,
+     "e": 382.17
+    },
+    {
+     "w": "advance.",
+     "s": 382.17,
+     "e": 382.58
+    }
+   ]
+  },
+  {
+   "para": 45,
+   "text": "Guaranteed reservation: secured by a credit card, advance payment, travel agency, or company guarantee.",
+   "s": 382.83,
+   "e": 386.83,
+   "words": [
+    {
+     "w": "Guaranteed",
+     "s": 382.83,
+     "e": 383.3
+    },
+    {
+     "w": "reservation:",
+     "s": 383.3,
+     "e": 383.69
+    },
+    {
+     "w": "secured",
+     "s": 383.84,
+     "e": 384.14
+    },
+    {
+     "w": "by",
+     "s": 384.14,
+     "e": 384.23
+    },
+    {
+     "w": "a",
+     "s": 384.23,
+     "e": 384.26
+    },
+    {
+     "w": "credit",
+     "s": 384.26,
+     "e": 384.5
+    },
+    {
+     "w": "card,",
+     "s": 384.5,
+     "e": 384.81
+    },
+    {
+     "w": "advance",
+     "s": 384.81,
+     "e": 385.08
+    },
+    {
+     "w": "payment,",
+     "s": 385.08,
+     "e": 385.43
+    },
+    {
+     "w": "travel",
+     "s": 385.43,
+     "e": 385.67
+    },
+    {
+     "w": "agency,",
+     "s": 385.67,
+     "e": 385.97
+    },
+    {
+     "w": "or",
+     "s": 385.97,
+     "e": 386.1
+    },
+    {
+     "w": "company",
+     "s": 386.1,
+     "e": 386.34
+    },
+    {
+     "w": "guarantee.",
+     "s": 386.34,
+     "e": 386.83
+    }
+   ]
+  },
+  {
+   "para": 45,
+   "text": "Non-guaranteed reservation: not secured, so the room is held only until the cut-off time.",
+   "s": 387.11,
+   "e": 390.34,
+   "words": [
+    {
+     "w": "Non-guaranteed",
+     "s": 387.11,
+     "e": 387.72
+    },
+    {
+     "w": "reservation:",
+     "s": 387.72,
+     "e": 388.26
+    },
+    {
+     "w": "not",
+     "s": 388.26,
+     "e": 388.42
+    },
+    {
+     "w": "secured,",
+     "s": 388.42,
+     "e": 388.81
+    },
+    {
+     "w": "so",
+     "s": 388.81,
+     "e": 388.9
+    },
+    {
+     "w": "the",
+     "s": 388.9,
+     "e": 388.96
+    },
+    {
+     "w": "room",
+     "s": 388.96,
+     "e": 389.09
+    },
+    {
+     "w": "is",
+     "s": 389.09,
+     "e": 389.18
+    },
+    {
+     "w": "held",
+     "s": 389.18,
+     "e": 389.35
+    },
+    {
+     "w": "only",
+     "s": 389.35,
+     "e": 389.61
+    },
+    {
+     "w": "until",
+     "s": 389.61,
+     "e": 389.81
+    },
+    {
+     "w": "the",
+     "s": 389.81,
+     "e": 389.87
+    },
+    {
+     "w": "cut-off",
+     "s": 389.87,
+     "e": 390.12
+    },
+    {
+     "w": "time.",
+     "s": 390.12,
+     "e": 390.34
+    }
+   ]
+  },
+  {
+   "para": 46,
+   "text": "The four reservation systems: manual, computerized, Central Reservation System or CRS, and Global Distribution System or GDS, which connects travel agencies with hotels, airlines, and car rentals.",
+   "s": 390.72,
+   "e": 398.85,
+   "words": [
+    {
+     "w": "The",
+     "s": 390.72,
+     "e": 390.84
+    },
+    {
+     "w": "four",
+     "s": 390.84,
+     "e": 391.09
+    },
+    {
+     "w": "reservation",
+     "s": 391.09,
+     "e": 391.44
+    },
+    {
+     "w": "systems:",
+     "s": 391.44,
+     "e": 391.93
+    },
+    {
+     "w": "manual,",
+     "s": 391.93,
+     "e": 392.33
+    },
+    {
+     "w": "computerized,",
+     "s": 392.33,
+     "e": 393.14
+    },
+    {
+     "w": "Central",
+     "s": 393.14,
+     "e": 393.4
+    },
+    {
+     "w": "Reservation",
+     "s": 393.4,
+     "e": 393.73
+    },
+    {
+     "w": "System",
+     "s": 393.73,
+     "e": 394.0
+    },
+    {
+     "w": "or",
+     "s": 394.0,
+     "e": 394.09
+    },
+    {
+     "w": "CRS,",
+     "s": 394.09,
+     "e": 394.56
+    },
+    {
+     "w": "and",
+     "s": 394.56,
+     "e": 394.8
+    },
+    {
+     "w": "Global",
+     "s": 394.8,
+     "e": 395.05
+    },
+    {
+     "w": "Distribution",
+     "s": 395.05,
+     "e": 395.47
+    },
+    {
+     "w": "System",
+     "s": 395.47,
+     "e": 395.74
+    },
+    {
+     "w": "or",
+     "s": 395.74,
+     "e": 395.89
+    },
+    {
+     "w": "GDS,",
+     "s": 395.89,
+     "e": 396.32
+    },
+    {
+     "w": "which",
+     "s": 396.32,
+     "e": 396.52
+    },
+    {
+     "w": "connects",
+     "s": 396.52,
+     "e": 396.73
+    },
+    {
+     "w": "travel",
+     "s": 396.73,
+     "e": 396.97
+    },
+    {
+     "w": "agencies",
+     "s": 396.97,
+     "e": 397.3
+    },
+    {
+     "w": "with",
+     "s": 397.3,
+     "e": 397.39
+    },
+    {
+     "w": "hotels,",
+     "s": 397.39,
+     "e": 397.87
+    },
+    {
+     "w": "airlines,",
+     "s": 397.87,
+     "e": 398.3
+    },
+    {
+     "w": "and",
+     "s": 398.3,
+     "e": 398.39
+    },
+    {
+     "w": "car",
+     "s": 398.39,
+     "e": 398.55
+    },
+    {
+     "w": "rentals.",
+     "s": 398.55,
+     "e": 398.85
+    }
+   ]
+  },
+  {
+   "para": 47,
+   "text": "Sources of reservations: direct, booking with the hotel itself, and indirect, booking through a third party.",
+   "s": 399.26,
+   "e": 403.25,
+   "words": [
+    {
+     "w": "Sources",
+     "s": 399.26,
+     "e": 399.6
+    },
+    {
+     "w": "of",
+     "s": 399.6,
+     "e": 399.66
+    },
+    {
+     "w": "reservations:",
+     "s": 399.66,
+     "e": 400.3
+    },
+    {
+     "w": "direct,",
+     "s": 400.3,
+     "e": 400.66
+    },
+    {
+     "w": "booking",
+     "s": 400.66,
+     "e": 400.94
+    },
+    {
+     "w": "with",
+     "s": 400.94,
+     "e": 401.03
+    },
+    {
+     "w": "the",
+     "s": 401.03,
+     "e": 401.09
+    },
+    {
+     "w": "hotel",
+     "s": 401.09,
+     "e": 401.3
+    },
+    {
+     "w": "itself,",
+     "s": 401.3,
+     "e": 401.6
+    },
+    {
+     "w": "and",
+     "s": 401.6,
+     "e": 401.92
+    },
+    {
+     "w": "indirect,",
+     "s": 401.92,
+     "e": 402.36
+    },
+    {
+     "w": "booking",
+     "s": 402.36,
+     "e": 402.59
+    },
+    {
+     "w": "through",
+     "s": 402.59,
+     "e": 402.73
+    },
+    {
+     "w": "a",
+     "s": 402.73,
+     "e": 402.76
+    },
+    {
+     "w": "third",
+     "s": 402.76,
+     "e": 402.96
+    },
+    {
+     "w": "party.",
+     "s": 402.96,
+     "e": 403.25
+    }
+   ]
+  },
+  {
+   "para": 48,
+   "text": "The ten steps: receive the inquiry, greet the guest, identify their needs, check availability, offer rooms and rates, collect guest information, confirm the details, secure the reservation, record it, and send the confirmation.",
+   "s": 403.65,
+   "e": 412.88,
+   "words": [
+    {
+     "w": "The",
+     "s": 403.65,
+     "e": 403.74
+    },
+    {
+     "w": "ten",
+     "s": 403.74,
+     "e": 403.93
+    },
+    {
+     "w": "steps:",
+     "s": 403.93,
+     "e": 404.25
+    },
+    {
+     "w": "receive",
+     "s": 404.5,
+     "e": 404.76
+    },
+    {
+     "w": "the",
+     "s": 404.76,
+     "e": 404.85
+    },
+    {
+     "w": "inquiry,",
+     "s": 404.85,
+     "e": 405.11
+    },
+    {
+     "w": "greet",
+     "s": 405.11,
+     "e": 405.42
+    },
+    {
+     "w": "the",
+     "s": 405.42,
+     "e": 405.48
+    },
+    {
+     "w": "guest,",
+     "s": 405.48,
+     "e": 405.86
+    },
+    {
+     "w": "identify",
+     "s": 405.86,
+     "e": 406.26
+    },
+    {
+     "w": "their",
+     "s": 406.26,
+     "e": 406.37
+    },
+    {
+     "w": "needs,",
+     "s": 406.37,
+     "e": 406.7
+    },
+    {
+     "w": "check",
+     "s": 406.7,
+     "e": 406.92
+    },
+    {
+     "w": "availability,",
+     "s": 406.92,
+     "e": 407.4
+    },
+    {
+     "w": "offer",
+     "s": 407.6,
+     "e": 407.76
+    },
+    {
+     "w": "rooms",
+     "s": 407.76,
+     "e": 408.05
+    },
+    {
+     "w": "and",
+     "s": 408.05,
+     "e": 408.14
+    },
+    {
+     "w": "rates,",
+     "s": 408.14,
+     "e": 408.39
+    },
+    {
+     "w": "collect",
+     "s": 408.39,
+     "e": 408.81
+    },
+    {
+     "w": "guest",
+     "s": 408.81,
+     "e": 408.99
+    },
+    {
+     "w": "information,",
+     "s": 408.99,
+     "e": 409.42
+    },
+    {
+     "w": "confirm",
+     "s": 409.64,
+     "e": 409.93
+    },
+    {
+     "w": "the",
+     "s": 409.93,
+     "e": 409.99
+    },
+    {
+     "w": "details,",
+     "s": 409.99,
+     "e": 410.58
+    },
+    {
+     "w": "secure",
+     "s": 410.58,
+     "e": 410.87
+    },
+    {
+     "w": "the",
+     "s": 410.87,
+     "e": 410.93
+    },
+    {
+     "w": "reservation,",
+     "s": 410.93,
+     "e": 411.32
+    },
+    {
+     "w": "record",
+     "s": 411.53,
+     "e": 411.83
+    },
+    {
+     "w": "it,",
+     "s": 411.83,
+     "e": 412.03
+    },
+    {
+     "w": "and",
+     "s": 412.03,
+     "e": 412.15
+    },
+    {
+     "w": "send",
+     "s": 412.15,
+     "e": 412.35
+    },
+    {
+     "w": "the",
+     "s": 412.35,
+     "e": 412.41
+    },
+    {
+     "w": "confirmation.",
+     "s": 412.41,
+     "e": 412.88
+    }
+   ]
+  },
+  {
+   "para": 49,
+   "text": "A reservation may be denied because of no availability, a fully booked hotel, invalid payment, unmet requirements, or operational problems.",
+   "s": 412.88,
+   "e": 418.76,
+   "words": [
+    {
+     "w": "A",
+     "s": 412.88,
+     "e": 412.93
+    },
+    {
+     "w": "reservation",
+     "s": 413.57,
+     "e": 413.9
+    },
+    {
+     "w": "may",
+     "s": 413.9,
+     "e": 413.99
+    },
+    {
+     "w": "be",
+     "s": 413.99,
+     "e": 414.05
+    },
+    {
+     "w": "denied",
+     "s": 414.05,
+     "e": 414.37
+    },
+    {
+     "w": "because",
+     "s": 414.37,
+     "e": 414.56
+    },
+    {
+     "w": "of",
+     "s": 414.56,
+     "e": 414.68
+    },
+    {
+     "w": "no",
+     "s": 414.68,
+     "e": 414.86
+    },
+    {
+     "w": "availability,",
+     "s": 414.86,
+     "e": 415.33
+    },
+    {
+     "w": "a",
+     "s": 415.43,
+     "e": 415.48
+    },
+    {
+     "w": "fully",
+     "s": 415.48,
+     "e": 415.69
+    },
+    {
+     "w": "booked",
+     "s": 415.69,
+     "e": 415.82
+    },
+    {
+     "w": "hotel,",
+     "s": 415.82,
+     "e": 416.17
+    },
+    {
+     "w": "invalid",
+     "s": 416.33,
+     "e": 416.61
+    },
+    {
+     "w": "payment,",
+     "s": 416.61,
+     "e": 417.13
+    },
+    {
+     "w": "unmet",
+     "s": 417.13,
+     "e": 417.34
+    },
+    {
+     "w": "requirements,",
+     "s": 417.34,
+     "e": 417.82
+    },
+    {
+     "w": "or",
+     "s": 417.82,
+     "e": 417.95
+    },
+    {
+     "w": "operational",
+     "s": 417.95,
+     "e": 418.35
+    },
+    {
+     "w": "problems.",
+     "s": 418.35,
+     "e": 418.76
+    }
+   ]
+  },
+  {
+   "para": 49,
+   "text": "Apologize, explain politely, don't argue, and offer alternatives.",
+   "s": 419.01,
+   "e": 421.78,
+   "words": [
+    {
+     "w": "Apologize,",
+     "s": 419.01,
+     "e": 419.64
+    },
+    {
+     "w": "explain",
+     "s": 419.64,
+     "e": 419.96
+    },
+    {
+     "w": "politely,",
+     "s": 419.96,
+     "e": 420.42
+    },
+    {
+     "w": "don't",
+     "s": 420.42,
+     "e": 420.59
+    },
+    {
+     "w": "argue,",
+     "s": 420.59,
+     "e": 420.85
+    },
+    {
+     "w": "and",
+     "s": 421.0,
+     "e": 421.1
+    },
+    {
+     "w": "offer",
+     "s": 421.1,
+     "e": 421.3
+    },
+    {
+     "w": "alternatives.",
+     "s": 421.3,
+     "e": 421.78
+    }
+   ]
+  },
+  {
+   "para": 50,
+   "text": "Cancellations are either guest-initiated, when the guest cancels, or hotel-initiated, when the hotel must cancel.",
+   "s": 422.18,
+   "e": 426.31,
+   "words": [
+    {
+     "w": "Cancellations",
+     "s": 422.18,
+     "e": 422.81
+    },
+    {
+     "w": "are",
+     "s": 422.81,
+     "e": 422.94
+    },
+    {
+     "w": "either",
+     "s": 422.94,
+     "e": 423.07
+    },
+    {
+     "w": "guest-initiated,",
+     "s": 423.07,
+     "e": 423.68
+    },
+    {
+     "w": "when",
+     "s": 423.68,
+     "e": 423.9
+    },
+    {
+     "w": "the",
+     "s": 423.9,
+     "e": 423.96
+    },
+    {
+     "w": "guest",
+     "s": 423.96,
+     "e": 424.08
+    },
+    {
+     "w": "cancels,",
+     "s": 424.08,
+     "e": 424.6
+    },
+    {
+     "w": "or",
+     "s": 424.6,
+     "e": 424.74
+    },
+    {
+     "w": "hotel-initiated,",
+     "s": 424.74,
+     "e": 425.49
+    },
+    {
+     "w": "when",
+     "s": 425.49,
+     "e": 425.59
+    },
+    {
+     "w": "the",
+     "s": 425.59,
+     "e": 425.67
+    },
+    {
+     "w": "hotel",
+     "s": 425.67,
+     "e": 425.89
+    },
+    {
+     "w": "must",
+     "s": 425.89,
+     "e": 426.03
+    },
+    {
+     "w": "cancel.",
+     "s": 426.03,
+     "e": 426.31
+    }
+   ]
+  },
+  {
+   "para": 51,
+   "text": "That's Term 2.",
+   "s": 426.73,
+   "e": 427.43,
+   "words": [
+    {
+     "w": "That's",
+     "s": 426.73,
+     "e": 427.02
+    },
+    {
+     "w": "Term",
+     "s": 427.02,
+     "e": 427.23
+    },
+    {
+     "w": "2.",
+     "s": 427.23,
+     "e": 427.43
+    }
+   ]
+  }
+ ]
+}

@@ -18,9 +18,13 @@
   },
   "homepage": "https://github.com/gheddoey/Vids#readme",
   "dependencies": {
+    "@fontsource/cabin-sketch": "^5.3.1",
+    "@fontsource/kalam": "^5.3.1",
+    "@fontsource/patrick-hand": "^5.3.1",
     "@react-three/fiber": "^9.8.2",
     "@remotion/cli": "^4.0.545",
     "@remotion/three": "^4.0.545",
+    "lucide": "^1.89.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remotion": "^4.0.545",
