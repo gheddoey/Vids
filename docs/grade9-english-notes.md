@@ -56,3 +56,61 @@ Reference material for possible lesson videos. More screenshots to come.
   Ex: The teacher explains the lesson.
 - **Compound**: two+ independent clauses joined by a coordinating conjunction (FANBOYS: for, and, nor,
   but, or, yet, so).
+
+## 4. Techniques in Argumentation / Argumentative Essay (36 slides; seen from slide 11)
+- Techniques: **analogy, comparison-contrast, definition, analysis**.
+- **Analysis**: takes a part from the whole and scrutinizes it to prove the point. Ex (career choice):
+  personal interest determines career choice because it is one's natural response to life (apart from
+  skills, resources, etc.).
+- Practice drills (answers):
+  - Washington, DC vs London (London 2,000+ years, Roman "Londinium", centre of the British Empire;
+    DC only since the late 18th century) = **compare & contrast**.
+  - Korn & Shaffer: gambling = risking something of value on an outcome where winning is less than
+    assured; existed in ancient times, Romans under Caesar = **definition**.
+  - Discovery/invention and cloning (opened doors for discoveries but distressed religious communities;
+    still debated whether ethical) = **analysis**.
+  - "Democracy does not work in a family; parents should have the final say... best government is one where
+    leaders are more like parents" = **analogy**.
+- Key structural elements: **claim; reasons behind the claim; evidence supporting the claim**.
+- Parts of the argumentative essay:
+  1. **Introduction**: introduces the problem, gives background and the **thesis statement**, sets style,
+     tone and significance. Drill: pick the main idea, e.g. "Exercise is essential for physical health";
+     "The rise of electric cars is transforming the automobile industry".
+  2. **Body**: the reasons, one per paragraph; reason in the topic sentence, backed by examples, statistics,
+     personal experiences or quotations. "State your case" (clarify the issue, background, define terms);
+     "Proposition" (central proposition, open to debate, forecast the sub-points).
+     Model essay (cell phones in school): supporting point -> evidence (quote) -> how evidence is persuasive;
+     counter-argument (cheating, fights, truancy) -> **rebuttal** (those existed before phones).
+  3. **Conclusion**: state your conviction strongly, review main points, call to action, resolve the
+     points from the intro; "So what?" (why it matters to readers).
+- Key terms: topic sentence (main idea/reason), pros (your view), cons (opposing view), refutations
+  (counter the opposing points), conclusion (summary, call to action).
+- Patterns:
+  - **Pattern 1**: topic sentence -> pros -> cons + refutations -> conclusion.
+  - **Pattern 2**: topic sentence -> cons + refutations -> pros -> conclusion.
+  - **Pattern 3** (simplest): topic sentence -> cons + refutations only -> conclusion (justify the main
+    argument by justifying the refutations).
+
+## 5. Persuasive Text (19 slides)
+- **Persuasion**: convincing others of ideas, actions or behaviours you think right/desirable; goal is to
+  change thinking, attitude, belief, motivation or behaviour through effective messages. Also: presenting
+  ideas to influence the audience or convince them to act.
+- **Rhetoric**: the art of speaking/writing effectively to persuade. Aristotle's three modes of persuasion
+  (slide typo says "photos" for pathos):
+  - **Ethos** = credibility/authority/character of the speaker. Shown by correct language and grammar, fair
+    judgments, introducing expertise, enthusiasm and commitment. Ex: "My three decades of experience in
+    public service... make me the ideal candidate for your mayor."
+  - **Pathos** = audience emotions (love, pity, sympathy, fear, anger, disgust). Ex: "There's no price that
+    can be placed on peace of mind. Our advanced security systems will protect your family so you can sleep
+    soundly at night."
+  - **Logos** = logic/reasoning: a claim plus evidence (expert testimony, facts, statistics, historical data,
+    analogies). Ex: "The data is perfectly clear: this investment has consistently turned a profit
+    year-over-year..."
+- Persuasive texts use more powerful language to move the audience; using all three modes is most convincing.
+- Practice: three-time Olympic gold medalist vouching for an energy drink (ethos); "I love every building,
+  business and hardworking member of this town" (pathos); "absolute power corrupts absolutely" (logos);
+  lead in the atmosphere explaining 1960s-90s crime rise (logos); "we need more mental health instruction"
+  (pathos, per slide).
+- Summary: Logic = logos, Emotions = pathos, Credibility = ethos.
+- NOTE: "I think we need to provide more mental health instruction" is labelled PATHOS but has no real
+  emotional appeal; it's a weak example. Flag before using.
