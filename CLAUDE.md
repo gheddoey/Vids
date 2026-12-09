@@ -13,6 +13,7 @@ YouTube Shorts in a blocky, Roblox-like R6 style, animated with Remotion + Three
 | `LeBronShort` | `src/lebron/LeBronShort.tsx` | 41 s vertical biography short (first attempt; user found it "bland") |
 | `IcedTea` | `src/IcedTea.tsx` | 22 s 16:9 homage of an anime bar scene |
 | `LastSlice` | `src/LastSlice.tsx` | 22 s 16:9 original comedy short (pizza slice) |
+| `AP9` | `src/ap9/AP9.tsx` | ~15:42 16:9 Tagalog chalkboard + motion-design school explainer (AP 9 economics) |
 | `GroupA/GroupB/Heads/Base` stills | `src/Lineup.tsx` | character line-ups for checking designs |
 
 Shorts format: **1080×1920 (9:16), 30 fps**. Older 16:9 pieces are 1920×1080, 24 fps.
@@ -196,3 +197,18 @@ ffmpeg -i out/<name>.mp4 -vf "fps=1,scale=150:-1,tile=12x5" -frames:v 1 out/chec
 - Biography shorts about real people are fine; keep them respectful and factual, flag facts to verify.
 - No team/league logos or trademarks on shirts (colours + numbers only); generic magazine/sign names.
 - Homages of existing scenes: build our own characters/designs and audio; no copied dialogue/audio.
+
+## Chalkboard explainer pipeline (AP9, 16:9 2D — no Three.js)
+
+- Long VO from ElevenLabs may be too fast: slow with rubberband keeping pitch
+  (`ffmpeg -af rubberband=tempo=0.8:pitch=1`), cut any spoken headings, then align.
+- Word timings: faster-whisper (`small`, int8, `language='tl'`, word_timestamps; feed a numpy
+  float32 array decoded by ffmpeg — av decoding crashes). `tools/align_vo.py <script.md> <asr.json> <out.json>`
+  aligns script sentences to ASR words (difflib), then `prep_vo.py` removes dead air and keeps per-word times.
+- Scenes are timed by spoken phrases: `c('phrase', occ)` per paragraph (`src/ap9/cues.ts`).
+  Elements auto-clamp so they finish before the scene erases (`useAt` in `chalk.tsx`).
+- Chalk kit in `src/ap9/chalk.tsx` (write-on text `W`, `Frac`, `Graph`, `Table`, rough strokes, grain mask)
+  and `src/ap9/icons.tsx` (line icons + stick figures). Fonts: Kalam + Cabin Sketch (OFL, `public/fonts`).
+- SFX/music: `tools/ap9_events.tsx` walks the scene trees → `tools/scripts/ap9_events.json`;
+  `python3 tools/make_ap9_audio.py` synthesizes chalk/erase/chapter SFX + a lo-fi bed (mp3 in `public/ap9`).
+  Mix: VO −16 LUFS, bed ≈ −36, SFX ≈ −30. Commit audio as mp3 (wav of 15 min = 80 MB).

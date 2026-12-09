@@ -101,6 +101,11 @@ def main(src, script_path, name):
     res = []
     for l in lines:
         ns, ne = remap(l['s']), remap(l['e'])
+        if 'words' in l:  # measured per-word times (tools/align_vo.py)
+            ws = [{'w': w['w'], 's': round(remap(w['s']), 3), 'e': round(remap(w['e']), 3)} for w in l['words']]
+            extra = {k: l[k] for k in ('para', 'sec') if k in l}
+            res.append({'text': l['text'], 's': round(ns, 3), 'e': round(ne, 3), **extra, 'words': ws})
+            continue
         words = re.findall(r"[\w'\-]+[.,?!\"]*", l['text'].replace('"', ''))
         weights = [len(w.strip('.,?!')) + 2 for w in words]
         tot = sum(weights)
