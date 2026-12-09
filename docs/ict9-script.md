@@ -1,65 +1,92 @@
-# Term 2 Review: ICT 9 + H.E. (explainer) — script + plan
+# Term 2 Review: ICT 9 + H.E. — script (specific, full coverage)
 
-Sources:
-- **ICT 9 (Telecommunications):** L2 jargon + computer literacy, L3 inbound vs outbound,
-  L4 duties/skills/attributes of a contact center employee, L5 phone etiquette.
-- **H.E. (Hotel services):** L1 hotel departments, L2 front office functions + hotel diary,
-  L3 front office personnel + guest cycle, L4 OSH in hotels, L5 hotel reservations.
+Sources: ICT 9 L2–L5 (contact center), H.E. L1–L5 (hotel services).
 
-**Length:** 436 words ≈ 150 s raw → ≈ 135 s after dead-air removal (voice ~2.9 words/s).
-**Voice:** ElevenLabs "Mike – Animation Explainers, Gaming". Paste as-is (no break tags).
+**Length:** 1371 words ≈ 8 min raw → ≈ 7 min after dead-air removal.
+**Voice:** ElevenLabs "Mike – Animation Explainers, Gaming". No break tags.
+Split in two parts so each fits ElevenLabs' 5,000-character limit. Generate both, send both mp3s.
 
-## Script (paste into ElevenLabs)
+## Part 1 — ICT (4801 characters)
 
-Two subjects. Nine lessons. One quick review. Let's go.
+ICT 9 and H.E. Term 2 review.
 
-Part one: ICT, the call center.
+ICT 9: Contact Center.
 
-First, jargon. Workplace words that make talk faster. Hold means wait a moment. Transfer means pass the call. Escalate means send it higher up. AHT is average handle time, and FCR means fixing it on the first call. Agents also need computer skills: fast typing, email, spreadsheets, and multitasking.
+Lesson 2: Contact Center Jargon and Computer Literacy.
+Jargon is the specialized words, abbreviations, and phrases used by Contact Center employees. It makes communication faster, clearer, and more professional, and it helps teams coordinate.
+Agent: the employee who assists customers. Customer or caller: the person asking for help. Inbound call: a call received from a customer. Outbound call: a call made by an agent to a customer. Hold: pausing the call while checking information. Transfer: moving the call to another agent or department. Escalation: referring the concern to someone with higher authority. Script: a prepared guide for what to say. Ticket: a recorded concern that needs to be tracked. AHT: Average Handle Time. FCR: First Call Resolution, solving the concern on the first contact. QA: Quality Assurance, checking the agent's work. KPI: Key Performance Indicator, a measure of performance. CSAT: Customer Satisfaction. Upselling: offering a higher-priced upgrade. Cross-selling: offering related products. Wrap-up and ACW, After-Call Work: tasks done after the call, like documenting it. Login: entering a username and password. CRM: Customer Relationship Management, the system that stores customer information.
+The ten computer literacy skills: keyboarding, mouse and touchpad, file management, word processing, internet browsing, email, basic spreadsheets, online chat, multitasking, and basic troubleshooting. Multitasking means you listen, speak, type, search, record, and respond.
 
-Next, inbound versus outbound. Inbound: the customer calls you, like Maria reporting that her internet is down. That's tech support. Outbound: you call the customer, like John offering a new product. That's sales.
+Lesson 3: Inbound versus Outbound Calls.
+Inbound: the customer calls the Contact Center. Inbound services are customer service, technical support, billing assistance, product information, complaint handling, and order support.
+Outbound: the Contact Center calls the customer. Outbound services are telemarketing, sales, customer surveys, appointment setting, follow-up calls, payment reminders, and customer retention.
+The ten services offered in Contact Centers: customer service, technical support, sales, telemarketing, billing and account assistance, order taking and support, complaint handling, appointment setting, customer surveys, and follow-up services.
+Every call has a call type and a service type. A customer calls because the internet is down: inbound, technical support. An agent calls to offer a new plan: outbound, sales.
 
-So what makes a good agent? Duties are the tasks: answer, listen, solve, record, and protect customer info. Skills are what you can do, like communication. Attributes are how you behave, like patience and empathy.
+Lesson 4: Duties, Responsibilities, Skills, and Attributes.
+A Contact Center employee assists customers through phone, email, live chat, social media, and online messaging. Examples are customer service representatives, technical support representatives, sales representatives, quality analysts, team leaders, and trainers.
+The seven duties: answer calls and messages, listen to concerns, provide information, solve problems, record interactions, follow company procedures, and protect customer information.
+A duty is the task. A responsibility is the obligation to do it properly. The five responsibilities: give accurate information, stay professional, meet performance standards, maintain customer satisfaction, and protect confidential information.
+Customer satisfaction is how pleased a customer is with the service. Good communication shows empathy, professionalism, respect, and willingness to help.
+The eight skills: communication, active listening, computer literacy, problem solving, adaptability, teamwork, multitasking, and time management.
+An attribute is a personal quality that affects how you behave at work. The nine attributes: patience, empathy, responsibility, respectfulness, self-control, positive attitude, confidence, honesty, and willingness to learn.
+Skills are what you can do. Attributes are how you behave.
 
-And phone etiquette. Customers can't see your face, so your voice is everything. Answer with a greeting, the company, your name, and an offer to help. Speak clearly, stay calm, and listen. Say "Let me check what options are available," not "We can't do that." Ask before putting someone on hold, confirm their concern, and close with "Is there anything else I can help you with?"
+Lesson 5: Phone Etiquette in Handling Calls.
+Phone etiquette is the proper, professional way of communicating with customers over the phone. The customer can't see you, so your voice, words, and tone create their impression of the company.
+One: answer promptly. Two: use a professional greeting. Greeting, company, name, and offer of assistance. "Good afternoon! Thank you for calling Bright Telecom. My name is Axle. How may I assist you today?" Three: speak clearly. No mumbling, rushing, shouting, or slang. Four: use a polite, friendly tone. Calm, patient, respectful, helpful, and confident. Five: listen actively. "I understand." "May I clarify a few details?" Six: use polite language. Not "We can't do that," but "Let me check what options are available for you." Seven: avoid slang, insults, sarcasm, and arguing. Eight: ask permission before placing a customer on hold, and thank them for waiting. Nine: confirm the concern before giving a solution. Ten: end the call professionally. Ask if there's anything else, thank the customer, and say goodbye.
 
-Part two: H.E., the hotel.
+## Part 2 — H.E. (4982 characters)
 
-Every hotel is a team. The General Manager runs it all. Housekeeping cleans. Food and Beverage feeds. Sales brings guests in, HR hires, Accounting handles the money, Engineering fixes, and Security protects. No department wins alone.
+H.E.: Hotel Services.
 
-At the center is the Front Office, the face of the hotel. It handles reservations, check-in, room status, guest records, and the final bill. Every booking goes into the hotel diary: who's coming, how many, which room, and how long. The Front Office Manager leads. The receptionist welcomes and registers. The cashier checks guests out. The bell boy carries the bags. And the night manager runs the hotel after dark. Every guest follows one cycle: pre-arrival, arrival, occupancy, departure.
+Lesson 1: Hotel Organizational Structure.
+A hotel is a service organization where departments work together to give guests a safe, comfortable stay. The organizational structure shows the chain of command, responsibilities, and relationships.
+At the top is the General Manager, who runs the whole hotel, supervises department heads, sets policies, and monitors finances.
+Front Office: the face of the hotel. Reservations, check-in, check-out, and guest requests.
+Housekeeping: cleans guest rooms and public areas, changes linens, and handles laundry.
+Food and Beverage: restaurants, bars, room service, menus, and banquets.
+Sales and Marketing: advertising, promotions, social media, and bookings.
+Human Resources: hiring, training, employee records, and workplace policies.
+Accounting: budgets, payroll, payments, and financial reports.
+Engineering and Maintenance: repairs, electrical, plumbing, air-conditioning, and preventive maintenance.
+Security: monitors the premises, controls access, and responds to emergencies.
 
-Then safety, or OSH. A hazard is anything that can hurt you. Risk is how likely it is to happen. There are five kinds: physical, like wet floors. Chemical, like bleach. Biological, like germs. Ergonomic, like heavy luggage. And psychosocial, like stress. Your shield is PPE: gloves, masks, aprons, hair nets, and goggles.
+Lesson 2: Front Office Functions.
+The nine functions of the Front Office: reservation, registration, guest history, guest database, updating room status, telephone, including wake-up calls, postage and parcels, finance and foreign exchange, and inquiry.
+The hotel diary, or booking diary, records every reservation. It is a control tool that discourages fraud. It contains the guest's name, date of booking, rate, length of stay, type of room, number of rooms, number of pax, mode of reservation, and special remarks.
 
-Last, reservations. Guaranteed means it's secured with a card or a deposit. Non-guaranteed means the room is held only until the cut-off time. The steps: greet, ask their needs, check availability, offer rates, take details, confirm, secure, record, and send the confirmation. Fully booked? Apologize, and offer another option.
+Lesson 3: Front Office Personnel and the Guest Cycle.
+Front Office Manager: leads the department, hires, trains, and prepares the budget. Assistant Front Office Manager: runs daily operations and handles complaints. Reservation Manager: supervises reservation agents and records. Cashier: processes check-outs and payments. Lobby Manager: in charge of the lobby and coordinates with security. Front Office Assistant, or receptionist: welcomes and registers guests. Telephone Operator: manages the switchboard and wake-up calls. Night Manager: supervises the hotel overnight and keeps the lost and found. Night Clerk: registers guests at night and handles key control. Bell Captain: supervises lobby services. Page Boy: opens doors and pages guests. Bell Boy and Night Porter: carry luggage and escort guests to their rooms.
+The six attributes of front office personnel: courtesy, patience, positive attitude, neatness and grooming, empathy, and dependability.
+The hotel guest cycle. Pre-arrival: the booking is made and confirmed. Arrival: registration, room assignment, and key. Occupancy: the stay, with requests and services. Departure: final bill, payment, and check-out.
 
-Call center or hotel, the goal is the same: treat people well. Now go ace Term 2.
+Lesson 4: Occupational Safety and Health, or OSH.
+OSH is the rules and practices that protect employees and guests from accidents, injuries, and illnesses. It prevents accidents, protects employees and guests, prevents illnesses, improves productivity, keeps the hotel clean, and ensures legal compliance.
+A hazard is anything that can cause injury, illness, or damage. Risk is the possibility that the harm will happen.
+The five hazards. Physical: wet floors, noise, hot surfaces, poor lighting, electricity, and falling objects. Chemical: bleach, disinfectants, toilet cleaners, glass cleaners, and detergents. Biological: contaminated food, bodily fluids, used needles, bacteria, viruses, and mold. Ergonomic: lifting luggage, carrying laundry bags, pushing carts, bending, and standing for long periods. Psychosocial: heavy workload, long hours, bullying, harassment, and stress from difficult guests.
+PPE, or Personal Protective Equipment, is gear worn to protect workers from hazards: apron, face mask, gloves, hair net, safety goggles, earplugs and earmuffs, and hard hats.
 
-## Fact notes
+Lesson 5: Hotel Reservations and Processes.
+A hotel reservation is booking a room in advance.
+Guaranteed reservation: secured by a credit card, advance payment, travel agency, or company guarantee. Non-guaranteed reservation: not secured, so the room is held only until the cut-off time.
+The four reservation systems: manual, computerized, Central Reservation System or CRS, and Global Distribution System or GDS, which connects travel agencies with hotels, airlines, and car rentals.
+Sources of reservations: direct, booking with the hotel itself, and indirect, booking through a third party.
+The ten steps: receive the inquiry, greet the guest, identify their needs, check availability, offer rooms and rates, collect guest information, confirm the details, secure the reservation, record it, and send the confirmation.
+A reservation may be denied because of no availability, a fully booked hotel, invalid payment, unmet requirements, or operational problems. Apologize, explain politely, don't argue, and offer alternatives.
+Cancellations are either guest-initiated, when the guest cancels, or hotel-initiated, when the hotel must cancel.
 
-- H.E. L1 department names were images in the PDF; inferred from the listed duties. Check with the slides.
-- Not received: ICT Lesson 1.
-- Front Office staff named: FOM, receptionist, cashier, bell boy, night manager (of 12 listed in H.E. L3).
-- Left out to keep it short: full jargon list (CRM, KPI, QA, CSAT, ACW, upselling…), the 10 call center
-  services, reservation systems (manual, computerized, CRS, GDS), direct vs indirect sources, cancellation types.
-- Reservation steps: slides have 10; "receive the inquiry" is folded into "greet".
+That's Term 2.
 
-## Video plan ("easy to render")
+## Notes
 
-1080×1920, 30 fps, blocky style kept light: one host + 3D BlockText cards, one small set per lesson,
-no crowds, simple 3-light rigs, slow camera pushes, ~30 shots.
+- H.E. L1 department names were images in the PDF; taken from the listed duties. Check with the slides.
+- ICT L5 slides list 11 standards, but 8 and 9 are the same (hold); the script numbers 10.
+- ICT Lesson 1 not received.
+- Left out: H.E. L2 diary purposes, OSH slide on "average" (image), long per-role duty lists.
 
-| Part | Set + props | Action | 3D text cards |
-|---|---|---|---|
-| Hook | Split: call desk ↔ hotel front | Host points left/right | ICT / H.E. |
-| ICT jargon | Call desk: monitor, headset, keyboard, tickets | Words fly out of screen | HOLD / TRANSFER / ESCALATE / AHT / FCR |
-| ICT in vs out | Maria's living room ↔ call desk | Big 3D arrow flips | INBOUND / OUTBOUND |
-| ICT good agent | Call desk, upset caller on a phone | Agent calm; checklist ticks | SKILLS = DO / ATTRIBUTES = BEHAVE |
-| ICT etiquette | Call desk close-up | ❌ vs ✔ phrases as 3D blocks | GREETING + COMPANY + NAME + HELP |
-| H.E. team | Lobby: desk, bell, key rack, luggage cart | Host walks past 8 staff (chef hat, mop, toolbox…) | dept names |
-| H.E. front office | Front desk, hotel diary, key rack, bell cart | Staff pop in one by one; guest walks the 4-stage cycle | DIARY / PRE-ARRIVAL → DEPARTURE |
-| H.E. OSH | Hotel corridor: wet-floor cone, bleach, luggage | Host slips, then suits up in PPE | 5 hazard blocks + PPE |
-| H.E. reservations | Front desk, calendar, card | Steps tick on a 3D checklist | GUARANTEED / NON-GUARANTEED |
-| Outro | Both sets side by side | Thumbs up | TREAT PEOPLE WELL |
+## Video plan
 
-One-word captions; synthesized SFX (phone ring, ding, whoosh, slip, tick); light music bed.
+Mostly **3D term cards** (BlockText: term + short definition, lists stacking as they are spoken) over
+small blocky sets per lesson (call desk, lobby, front desk, corridor), one host, simple lights.
+At ~7 min, 16:9 suits class viewing; vertical also possible. Render ≈ 3 h, so keep sets light.
