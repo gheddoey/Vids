@@ -1,17 +1,13 @@
-Chapter one: what's in outer space.
+Chapter one: outer space.
 
-Outer space is the area outside Earth's atmosphere, in between all the celestial bodies. And it's not empty. It's a nearly perfect vacuum, with a really thin plasma of hydrogen and helium, plus dust, radiation, magnetic fields, neutrinos and cosmic rays. And it's home to comets, meteoroids, asteroids and dwarf planets.
+Outer space is the area outside Earth's atmosphere, between celestial bodies. It's not empty. It's a nearly perfect vacuum, with a thin plasma of hydrogen and helium, plus dust, radiation, magnetic fields, neutrinos and cosmic rays. And it's home to comets, meteoroids, asteroids and dwarf planets.
 
-Let's start with comets. A comet is an icy body orbiting the Sun, made of rock, dust and ice. Comets come in lots of sizes and shapes. They formed way back in the early solar system, so they hold some of the oldest, most primordial material we've got.
+A comet is an icy body orbiting the Sun, made of rock, dust and ice. Comets come in all sizes and shapes, and they formed in the early solar system, so they hold its oldest material. Every comet has three parts: nucleus, coma and tail.
 
-Every comet has three main parts. Nucleus, coma and tail.
+The nucleus is the solid, icy core, made of frozen gases, dust and rock, usually just a few kilometers wide. Far from the Sun, it's the only part you can see.
 
-The nucleus is the solid, icy core, made of frozen gases, dust and rock. Usually only a few kilometers wide. And when the comet is far from the Sun, the nucleus is the only part you can see.
+Near the Sun, the ice turns straight into gas, without melting. That's sublimation. The gas and dust form a fuzzy cloud around the nucleus called the coma, from the Greek word for hair. It can be several hundred thousand kilometers across.
 
-As the comet gets closer to the Sun, its ice heats up and turns straight into gas, without melting first. That's called sublimation. The gas and dust form a cloud around the nucleus called the coma. Coma comes from the Greek word for hair, and it's what makes a comet look fuzzy. It can be several hundred thousand kilometers across.
-
-Then the tails. A comet has two. The ion tail is bluish and straight, made of electrically charged gas called ions, and it always points away from the Sun. The dust tail is whitish or yellowish, made of tiny dust particles. It also points away from the Sun, but it curves, because it follows the comet's path.
-
-Some diagrams also show a huge hydrogen envelope around the coma, and the solar wind and radiation from the Sun pushing the tails back.
+And there are two tails. The ion tail is bluish and straight, made of charged gas called ions, and it always points away from the Sun. The dust tail is whitish or yellowish, made of tiny dust particles. It points away from the Sun too, but it curves along the comet's path.
 
 Exam tip: blue and straight, ion tail. Curved and yellowish, dust tail.
