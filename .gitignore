@@ -1,2 +1,5 @@
 node_modules/
 out/
+public/vo/science.wav
+stills.tmp.mjs
+tools/__pycache__/

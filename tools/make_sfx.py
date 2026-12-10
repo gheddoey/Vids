@@ -472,6 +472,52 @@ def bed_messi():
     return out * g
 
 
+# ======================= Science review (long-form) =======================
+def bed_study():
+    """Calm study loop, 48 s (16 bars at 80 bpm), seamless: soft maj7 pads, light kick/hat, a few plucks."""
+    bpm = 80
+    beat = 60 / bpm
+    bar = beat * 4
+    dur = bar * 16
+    n = int(SR * dur)
+    out = np.zeros(n)
+
+    def wplace(x, at):
+        i = int(SR * at) % n
+        k = min(len(x), n - i)
+        out[i:i + k] += x[:k]
+        if k < len(x):
+            out[: len(x) - k] += x[k:]
+
+    chords = [(174.6, 220.0, 261.6, 329.6), (164.8, 196.0, 246.9, 293.7), (146.8, 174.6, 220.0, 261.6), (130.8, 164.8, 196.0, 246.9)]
+    for i in range(8):
+        c = chords[i % 4]
+        L = bar * 2 + 0.6
+        tt = t_axis(L)
+        tone = sum(np.sin(2 * np.pi * f * tt) * 0.8 + 0.18 * np.sin(2 * np.pi * f * 2.001 * tt) for f in c)
+        tone += 0.5 * np.sin(2 * np.pi * c[0] / 2 * tt)
+        tone *= np.clip(tt / 0.6, 0, 1) * np.clip((L - tt) / 0.6, 0, 1) * 0.06
+        wplace(tone, i * bar * 2)
+    scale = [523.3, 587.3, 659.3, 784.0, 880.0]
+    r = np.random.default_rng(3)
+    for k in range(64):
+        at = k * beat
+        wplace((sweep(100, 48, 0.25, 0.3) * env(0.25, 0.001, 0.06)) * (0.4 if k % 2 == 0 else 0.18), at)
+        wplace(band(noise(0.04), 6000, 12000) * env(0.04, 0.0005, 0.01) * 0.12, at + beat / 2)
+        if k % 2 == 1:
+            wplace(band(noise(0.1), 1200, 5000) * env(0.1, 0.001, 0.03) * 0.12, at)
+        if r.random() < 0.35:
+            f = scale[r.integers(0, 5)]
+            d = 0.8
+            wplace(np.sin(2 * np.pi * f * t_axis(d)) * env(d, 0.003, 0.18) * 0.07, at + beat * 0.5 * r.integers(0, 2))
+    return out
+
+
+def pop():
+    d = 0.12
+    return sweep(500, 1100, d, 0.5) * env(d, 0.002, 0.03)
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     save('ambience', ambience(), 0.5)
@@ -499,4 +545,6 @@ if __name__ == '__main__':
         save(n, globals()[n](), 0.8)
     for n in ('crowd', 'buzzer', 'netswish', 'bounce', 'shutter', 'riser', 'boom', 'alarm', 'bed'):
         save(n, globals()[n](), 0.8)
+    save('bed_study', bed_study(), 0.8)
+    save('pop', pop(), 0.6)
     print('wrote', sorted(os.listdir(OUT)))

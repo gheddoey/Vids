@@ -101,6 +101,10 @@ def main(src, script_path, name):
     res = []
     for l in lines:
         ns, ne = remap(l['s']), remap(l['e'])
+        if 'wt' in l:  # measured per-word times
+            ws = [{'w': w, 's': round(remap(a), 3), 'e': round(remap(b), 3)} for w, a, b in l['wt']]
+            res.append({'text': l['text'], 's': round(ns, 3), 'e': round(ne, 3), 'words': ws})
+            continue
         words = re.findall(r"[\w'\-]+[.,?!\"]*", l['text'].replace('"', ''))
         weights = [len(w.strip('.,?!')) + 2 for w in words]
         tot = sum(weights)
