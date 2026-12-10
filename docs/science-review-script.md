@@ -1,103 +1,115 @@
-# Science 9 review: the whole term in one video (long-form script, ~10 min)
+# Science 9 review: the whole term in one video (long-form, casual, ~10–11 min)
 
-Six lessons. Comets, space rocks, the inside of our planet, the telescopes that see the edge of the universe, the variety of life, and the ecosystems of the Philippines. By the end of this video, you'll understand all of it.
+Okay, six science lessons. Comets, space rocks, the inside of the Earth, crazy telescopes, extinction, and the ecosystems of the Philippines. It's a lot. So let's just go through all of it together.
 
 Chapter one: outer space.
 
-Outer space is everything beyond Earth's atmosphere. It feels empty, but it isn't. It's a nearly perfect vacuum, with a thin spread of hydrogen and helium, dust, radiation and cosmic rays. And it's home to some interesting travelers.
+So, outer space is everything past Earth's atmosphere. And it's not totally empty. It's a nearly perfect vacuum, with a bit of hydrogen and helium, dust, radiation and cosmic rays. And out there you've got comets, meteoroids, asteroids and dwarf planets.
 
-Start with comets. A comet is an icy body that orbits the Sun, made of rock, dust and ice. Comets are leftovers from when the solar system formed, and every comet has three parts.
+Comets first. A comet is basically a dirty snowball. Rock, dust and ice, orbiting the Sun. And they're ancient, left over from when the solar system formed.
 
-The nucleus is the solid center, usually just a few kilometers wide. Far from the Sun, it's the only part you can see.
+Every comet has three parts. The nucleus is the solid center, just a few kilometers wide. When the comet's far from the Sun, that's the only part you can see.
 
-But as the comet swings closer to the Sun, its ice turns straight into gas, skipping the liquid stage. That's sublimation. The gas and dust form a huge fuzzy cloud around the nucleus called the coma, from the Greek word for hair.
+But when it gets close to the Sun, the ice turns straight into gas. No melting, no liquid. That's sublimation. The gas and dust puff out into a giant fuzzy cloud called the coma, from the Greek word for hair. It can be hundreds of thousands of kilometers wide.
 
-Then come the tails. The ion tail is bluish, made of electrically charged gas. The dust tail is curved and whitish or yellowish, made of tiny grains of dust.
+And then the tails. Yep, two of them. The ion tail is bluish, made of charged gas called ions. The dust tail is curved and whitish or yellowish, made of tiny bits of dust.
 
 Chapter two: space rocks.
 
-What's the difference between a meteoroid, a meteor and a meteorite? It's the same rock, at three different moments.
+Okay, classic quiz trap. Meteoroid, meteor, meteorite. Here's the trick: it's the same rock, at different moments.
 
-Floating through space, it's a meteoroid, a small rocky or metallic chunk, often a piece of an asteroid or comet. When it plunges into our atmosphere, it heats the air and leaves a bright streak of light. That streak is a meteor, a shooting star that isn't a star at all. And if a piece survives and lands on the ground, it's a meteorite.
+Floating in space, it's a meteoroid, a small rocky or metal chunk, usually from an asteroid or comet. When it hits our atmosphere, it heats the air and makes a bright streak of light. That streak is the meteor. People call it a shooting star, but it's not a star. And if a piece survives and lands? That's a meteorite.
 
-When Earth passes through a trail of debris left by a comet, the sky fills with meteors. That's a meteor shower, and they return every year: the Quadrantids in January, the Lyrids in April, the Eta Aquariids in May, the Perseids in August, the Orionids in October, the Leonids in November, and the Geminids and Ursids in December.
+When Earth passes through a trail of junk left by a comet, you get tons of meteors in one night. That's a meteor shower, and they come back every year. Quadrantids in January. Lyrids in April. Eta Aquariids in May. Perseids in August. Orionids in October. Leonids in November. And the Geminids and Ursids in December.
 
-Asteroids are small rocky or metallic objects that orbit the Sun, leftovers from 4.6 billion years ago. Most live in the asteroid belt between Mars and Jupiter. Near-Earth asteroids pass close to our orbit, and Trojan asteroids share a planet's orbit, especially Jupiter's.
+Next, asteroids. Rocky or metal objects orbiting the Sun, leftover building material from 4.6 billion years ago. Most hang out in the asteroid belt between Mars and Jupiter. Near-Earth asteroids swing close to us. And Trojan asteroids share a planet's orbit, mostly Jupiter's.
 
-The biggest object in the belt is Ceres, discovered by Giuseppe Piazzi in 1801. Today it's called a dwarf planet.
+The biggest thing in the belt is Ceres, found by Italian astronomer Giuseppe Piazzi in 1801. Now it counts as a dwarf planet.
 
-So what makes a planet? In 2006, astronomers set three rules. It must orbit the Sun. It must be round. And it must clear its neighborhood of other objects. Pluto orbits the Sun, and it's round, but it shares its zone with countless icy bodies in the Kuiper Belt. So Pluto became a dwarf planet, alongside Eris, Haumea, Makemake and Ceres.
+Which brings us to poor Pluto. In 2006, the International Astronomical Union said a planet has to do three things. Orbit the Sun. Be round from its own gravity. And clear its neighborhood. Pluto orbits the Sun? Check. Round? Check. But it shares its space with a ton of icy objects in the Kuiper Belt, past Neptune. Fail. So Pluto's a dwarf planet now, with Eris, Haumea, Makemake and Ceres.
 
 Chapter three: layer by layer.
 
-Now let's dig straight down into Earth.
+Alright, now straight down into the Earth.
 
-The top layer is the crust, the thinnest layer, only 5 to 75 kilometers deep. Oceanic crust, under the seas, is only 5 to 7 kilometers thick. Continental crust, under the land, is 10 to 75 kilometers thick, and lighter.
+Why care about the layers? Because they keep us alive. The mantle moves heat around. The outer core makes a magnetic field that shields us from the Sun. And the crust and mantle give us building materials, oil and gas.
 
-In 1909, a Croatian scientist named Andrija Mohorovičić studied earthquake records and noticed the waves suddenly sped up at a certain depth. He had found the border between the crust and the mantle. We call it the Moho. It sits about 7 kilometers under the ocean floor, and about 35 kilometers under the continents.
+The crust is the top layer and the thinnest, 5 to 75 kilometers deep, mostly solid silicate rock. Oceanic crust, under the sea, is just 5 to 7 kilometers. Continental crust, under the land, is 10 to 75, thicker but less dense, made of volcanic, metamorphic and sedimentary rocks.
 
-Below it is the mantle, the thickest layer, about 2,900 kilometers thick, making up 84 percent of Earth's volume. In the upper mantle there's a soft, partly melted zone called the asthenosphere. Earth's plates slowly slide over it, causing earthquakes, volcanoes and new mountains. Heat moves through the mantle in slow loops called convection currents.
+Right under the crust is a border called the Moho. In 1909, a Croatian scientist named Andrija Mohorovičić studied earthquake records from the Kupa Valley, and noticed earthquake waves suddenly sped up at a certain depth. He'd found the boundary between the crust and the mantle. It's about 7 kilometers under the ocean floor, and 35 under the continents.
 
-At the Gutenberg discontinuity, the mantle ends and the core begins.
+Then the mantle. Huge. About 2,900 kilometers thick, around 84 percent of Earth's volume. Thickest layer, easy. It's mostly solid rock, split into upper and lower mantle. In the upper mantle, about 100 to 410 kilometers down, there's a soft, partly melted zone called the asthenosphere. Earth's plates slide on top of it, and that's what causes earthquakes, volcanoes, mountains and drifting continents. Heat moves through the mantle in slow loops called convection currents.
 
-The outer core is liquid iron and nickel, as hot as 5,500 degrees Celsius. As that liquid iron moves, it creates Earth's magnetic field, the shield that protects us from the Sun's radiation.
+About 2,900 kilometers down, you hit the Gutenberg discontinuity. That's where the mantle stops and the core starts.
 
-And at the center is the inner core, about 6,000 degrees, the hottest place on Earth. So why is it solid? Pressure. The weight of the whole planet squeezes it too hard to melt.
+The outer core is liquid. A sea of melted iron and nickel, up to 5,500 degrees Celsius. And as that liquid iron moves, it makes Earth's magnetic field.
 
-Chapter four: how do we know?
+And the inner core, the very center, is the hottest place on Earth, about 6,000 degrees. So why isn't it liquid? Pressure. The whole planet presses down so hard it can't melt.
 
-Nobody has ever drilled to the core. So how do we know? Earthquakes.
+Chapter four: but how do we know?
 
-Earthquakes send out seismic waves. Body waves travel through Earth. Surface waves travel along the top.
+Nobody's ever been down there. So how do we know? Earthquakes.
 
-P waves, or primary waves, are the fastest. They push and pull like a spring, and they pass through solids and liquids. S waves, or secondary waves, are slower, and they can only travel through solids. When an earthquake happens, S waves can never cross the outer core. That's how we know it's liquid.
+Earthquakes send out seismic waves, and they change speed depending on what they move through. Body waves go through the inside of the Earth. Surface waves move along the top.
 
-On the surface, Love waves shake the ground side to side, and Rayleigh waves roll like ocean waves.
+P waves, or primary waves, are the fastest, so they arrive first. They squeeze and stretch like a spring, and they go through solids and liquids. S waves, or secondary waves, are slower. They shake things up and down and side to side. And here's the key: S waves only go through solids. So S waves can never cross the outer core. They just stop. That's how we know it's liquid.
 
-Scientists record these waves all over the world and build a model of Earth's interior, like a CT scan of the planet. That's seismic tomography.
+Surface waves. Love waves shake the ground side to side and can wreck building foundations. Rayleigh waves roll like ocean waves, lifting and dropping the ground. Super destructive.
+
+Scientists record when these waves arrive, all over the world, and build a computer model of the inside of the Earth. Basically a CT scan of the planet. That's seismic tomography.
 
 Chapter five: space through the lens.
 
-The James Webb Space Telescope launched in December 2021. It sees in infrared, so it looks straight through dust and gas. And because light takes time to travel, when Webb looks at distant galaxies, it looks back in time, billions of years, to the first stars and galaxies.
+From the center of the Earth to the edge of the universe.
 
-Telescopes on the ground have a problem: our air blurs the view. Adaptive optics cancels that blur.
+The James Webb Space Telescope launched in December 2021. It sees in infrared, so it looks right through dust and gas at stuff that was hidden before. And light takes time to travel, so when Webb looks at super far galaxies, it's seeing them as they were billions of years ago. It's looking back in time at the first stars and galaxies.
 
-Black holes are places where gravity is so strong that not even light escapes. Astronomers linked telescopes around the world into the Event Horizon Telescope and captured the first image of one.
+Ground telescopes have a problem. Our air makes everything blurry. So they use adaptive optics, which cancels out the blur.
 
-Space probes are robots sent out without a crew. In 2015, New Horizons flew past Pluto and sent back the first detailed photos. Since 2012, the Curiosity rover has been measuring rocks right on Mars. That's in-situ analysis.
+Black holes are places where gravity is so strong, not even light escapes. So astronomers linked telescopes around the world into the Event Horizon Telescope, and got the first ever image of one.
 
-Exoplanets are planets around other stars, and we've found thousands. Astronomers watch a star dim as a planet passes in front, that's transit photometry. They measure the star's wobble, that's radial velocity. Or they photograph the planet directly. Kepler and TESS have found many of them.
+Space probes are robots we send out with no crew. In 2015, New Horizons flew past Pluto and sent back the first detailed photos. And since 2012, the Curiosity rover has been studying Mars's rocks and climate right where they are. Measuring on the spot like that is in-situ analysis.
 
-And it all began with lenses. Magnifying glasses, microscopes, binoculars and telescopes help us see what our eyes alone can't.
+Exoplanets are planets orbiting other stars. We've found thousands. When a planet passes in front of its star, the star dims a tiny bit, that's transit photometry. The planet makes its star wobble, that's radial velocity. Or we just take a picture, direct imaging. Kepler and TESS have found loads of them.
+
+And it all started with lenses. Magnifying glasses, compound microscopes, binoculars and telescopes. Different tools, same goal: see what your eyes can't.
 
 Chapter six: biodiversity.
 
-Biodiversity is the variety of all living things. Scientists measure it two ways.
+Biodiversity is the variety of life. Plants, animals, fungi, microorganisms. And there are two ways to measure it.
 
-Species richness is how many kinds live in an area. Species evenness is how balanced their numbers are. Picture two forests with four kinds of trees. In one, each kind has 25 trees. In the other, one kind has 70 and the rest have 10. Same richness, but the first is far more even. And high biodiversity makes an ecosystem stronger when hard times come.
+Species richness is how many kinds live in an area. Forest A has five kinds of trees, three of birds and two of insects. Forest B has three, two and one. Forest A is richer.
 
-A species is extinct when its last individual dies. Extinction is actually natural. The species alive today are only about 2 to 4 percent of all that have ever lived. But humans are speeding it up. The dodo was wiped out by hunting and by animals people brought to its island. The passenger pigeon was hunted out of existence. The thylacine, or Tasmanian tiger, was hunted down by people. And the woolly mammoth vanished with climate change and human hunting.
+Species evenness is how balanced the numbers are. Two forests, four kinds of trees each. In one, every kind has 25 trees. In the other, one kind has 70 and the rest have 10. Same richness, way less even. And the more diverse an ecosystem is, the better it survives hard times.
 
-Extinct in the wild means a species survives only in zoos or breeding centers. Local extinction means it's gone from one place but lives elsewhere, like the Visayan warty pig. Ecological extinction means a few are left, but too few to do their job in the ecosystem. The IUCN tracks species as vulnerable, endangered, critically endangered, or extinct.
+Okay, extinction. A species is extinct when the very last one dies. And extinction is natural. Everything alive today is only 2 to 4 percent of all species that ever existed. But humans are speeding it way up. The dodo, wiped out by hunting and animals people brought to its island. The passenger pigeon, hunted until there were none. The thylacine, the Tasmanian tiger, hunted down by people. And the woolly mammoth, gone with climate change and hunting.
 
-The biggest threat is habitat destruction: forests cleared, mountains mined, and habitats broken into pieces. Then pollution, acid rain, illegal fishing with explosives and cyanide, and invasive species pushing out native ones. Nature adds threats too. Climate change shifts the heat and rain animals depend on, and diseases like white-nose syndrome have killed millions of bats in North America. And 66 million years ago, an asteroid helped wipe out the dinosaurs.
+There are different kinds of extinct. Extinct in the wild means it only survives in zoos or breeding centers. Local extinction, or extirpation, means gone from one area but alive somewhere else, like the Visayan warty pig, gone from some islands but still hanging on in parts of the Visayas. And ecological extinction means a few are left, but too few to do their job in the ecosystem.
 
-How do we fight back? With camera traps, GPS tracking, population counts and bird surveys. With laws like Republic Act 9147, which protects Philippine wildlife, and CITES, a treaty that controls trade in endangered species. And by protecting whole habitats. Scientists estimate 8.7 million species exist, but only 1.2 million have been described. Save the habitat, and you save species we haven't even met yet.
+The IUCN, the International Union for Conservation of Nature, sorts species into categories: extinct, extinct in the wild, critically endangered, endangered and vulnerable. And some scientists are even trying de-extinction, using cloning and genetic engineering to bring animals back.
+
+So what's causing all this? Mostly us. Number one is habitat destruction. Forests cleared, mountains mined, and big habitats chopped into small pieces, that's habitat fragmentation. Then pollution, like fertilizer washing into rivers. Acid rain, from factory and car fumes. Illegal fishing, like blast fishing with explosives, or cyanide fishing with poison, which wrecks coral reefs. And invasive species that steal food from native animals, eat them, or spread disease.
+
+Nature does damage too. White-nose syndrome has killed millions of bats in North America. Climate change shifts the heat and rain animals need. And 66 million years ago, an asteroid blocked out the sun and helped wipe out the dinosaurs.
+
+How do we fight back? We keep watch, with camera traps, GPS collars, population counts and bird surveys. We make laws, like Republic Act 9147, the Wildlife Resources Conservation and Protection Act, and CITES, a treaty that controls trade in endangered species. And we protect whole habitats. There are maybe 8.7 million species on Earth, but we've only described 1.2 million, mostly insects. So save a habitat, and you save species we haven't even met yet.
 
 Chapter seven: ecosystems of the Philippines.
 
-Think of Earth like a house. Every room has a purpose. Earth's rooms are called ecosystems, and a biome is a large area with its own climate and living things.
+Last one. Think of Earth like a house. Kitchen, bedroom, bathroom, every room has a different job. Earth's rooms are called ecosystems. And a biome is a big area with its own climate and living things.
 
-First, the tropical rainforest. It's warm and wet, about 25 degrees in January and 28 in May, with heavy rain and plenty of sunlight. It's packed with orchids, ferns and giant dipterocarp trees, and animals like the tarsier, the Philippine eagle, the Palawan peacock-pheasant and the Visayan spotted deer. But here's the surprise: rainforest soil is poor, because the heavy rain washes the nutrients away.
+First, the tropical rainforest. Warm, around 25 degrees in January and 28 in May. Tons of rain, lots of sun. And packed with life. Vines, ferns, orchids, palms, giant dipterocarp trees. Plus the tarsier, the Philippine eagle, the Palawan peacock-pheasant, the Philippine warty pig and the Visayan spotted deer.
 
-The Sierra Madre, the backbone of Luzon, is covered in forest. It's home to many endemic species, and it shields us by weakening typhoons as they make landfall.
+But here's a quiz twist. Rainforest soil is actually poor. Dead stuff breaks down fast, the nutrients get used up right away, and the heavy rain washes the rest out. So if a question says rainforest soil is rich? False.
 
-Swamps are land filled with water. Freshwater swamps sit inland. Saltwater swamps are on the coast, full of mangroves. Swamps soak up extra rain, store water, and protect the coast.
+Then the Sierra Madre, the backbone of Luzon. It's covered in forest, full of animals found nowhere else, and it's like a giant wall that weakens typhoons as they make landfall. That's why mining there is such a big deal.
 
-Estuaries are where rivers meet the sea. Fresh and salt water mix into brackish water. They're full of food, so fish, crabs and oysters raise their young there. That's why they're called the nurseries of the sea.
+Next, wetlands, where water covers the land. A swamp is land filled with water, near rivers or lakes, with trees and bushes, and soil that drains really slowly. Freshwater swamps are inland and don't connect to the ocean. Saltwater swamps are on the coast, with mangroves. Swamps soak up rain like a sponge, store water, protect the coast from storm surges, and give homes to tons of plants and animals.
 
-Mangroves stand on prop roots that anchor them in the mud and take in oxygen from the air. Their leaves even push out extra salt. They block waves, stop erosion and shelter young sea life.
+Estuaries are where a river meets the sea. Fresh and salt water mix into brackish water, less salty than the ocean. Rivers dump nutrient-rich mud there, so there's food everywhere. Fish, mollusks, crabs and oysters raise their babies there. That's why they're the nurseries of the sea.
 
-And coral reefs are built by tiny coral polyps. Inside them live algae called zooxanthellae. The algae make food from sunlight and share it, and the coral gives them a home. Reefs hold so much life they're called the rainforests of the sea.
+Mangroves are trees that grow right in salty coastal water. They stand on prop roots that anchor them in the mud and take in oxygen from the air. Their leaves push out extra salt. They shelter fish, crabs and shrimp, trap mud, stop erosion, and block storm surges. And people use them for building, pulp and charcoal.
 
-From a comet's tail to a coral reef, it's all one story. Space rocks shaped life. Earth's layers built our islands. And the forests, mangroves and reefs of the Philippines are some of the richest rooms on the planet. Protecting them is up to us. Good luck on your quiz.
+And finally, coral reefs, built by tiny animals called coral polyps. Living inside them are algae called zooxanthellae. The algae make food and oxygen for the coral, and the coral gives them a home. A team-up. Fun fact, deep-sea corals don't have these algae. They eat plankton instead. Reefs give fish shelter, food and a place to raise their young. That's why they're the rainforests of the sea.
+
+And that's the whole term. From a comet's tail to a coral reef, it's all one story. Space rocks shaped life on Earth. The layers under our feet built our islands. And the forests, mangroves and reefs of the Philippines are some of the richest places on the planet. Taking care of them? That's on us. Good luck on your quiz. You've got this.
