@@ -4,7 +4,7 @@ Here's the thing. Nobody has ever dug to the core. So how do we know what's down
 
 Seismic waves are made by earthquakes, volcanic eruptions and explosions. How fast they move depends on how dense the material is and what it's made of. There are two main types: surface waves, which move along Earth's surface, and body waves, which move through Earth's layers.
 
-Body waves first. P waves, or primary waves, are the fastest, so they arrive first at seismograph stations. They're longitudinal waves. They compress and stretch like a spring. And they can pass through solids and liquids.
+Body waves first. P waves, or primary waves, are the fastest, so they arrive first at seismograph stations. They're longitudinal waves. They compress and stretch like a spring. And they can pass through solids and liquids, making the ground buckle and fracture.
 
 S waves, or secondary waves, are transverse waves. They move with a rise-and-fall motion, perpendicular to the direction the wave travels. They're slower than P waves, and they can only pass through solids. They shake the ground up and down and side to side.
 

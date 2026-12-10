@@ -28,21 +28,23 @@ Here's the easy way to tell them apart. Ask three questions. Is there any left a
 
 Exam tip: global versus local. Global, gone from Earth, like the dodo. Local, gone from one area, like the Visayan warty pig.
 
+So what causes extinction? Five main factors. One, habitat destruction. When forests, oceans and other habitats are destroyed, organisms lose their homes, food and places to reproduce. Like deforestation destroying the homes of forest animals. Two, overhunting and overfishing, taking animals faster than they can reproduce. Three, pollution. Chemicals and plastics make organisms sick or kill them, like water pollution threatening fish. Four, climate change. Changes in temperature and rainfall make places unsuitable, like rising ocean temperatures threatening coral reefs. And five, diseases spreading through a population.
+
 Some famous extinct animals. The dodo, a flightless bird, wiped out by hunting and introduced animals. The woolly mammoth, linked to climate change and human hunting. The thylacine, or Tasmanian tiger, wiped out by human persecution. And the passenger pigeon, mainly from excessive commercial hunting and habitat loss.
 
 What makes an animal vulnerable to extinction? Its characteristics and its environment, like the size of the species and how likely it is to produce offspring. And animals with commercial or economic value become targets for humans.
 
-To keep track, there's the IUCN, the International Union for Conservation of Nature and Natural Resources. It's an international agency that monitors biodiversity and sorts species into categories.
+To keep track, there's the IUCN, the International Union for Conservation of Nature and Natural Resources. It's an international agency that keeps track of biodiversity. According to your lesson, it checks the status of species populations every five years to look for threats, and sorts species into categories.
 
 Extinct, EX: no individuals left. The last one died.
 
-Extinct in the wild, EW: only survives in captivity or cultivation, like zoos and breeding centers.
+Extinct in the wild, EW: only survives in captivity or cultivation, outside its past range, like zoos and breeding centers.
 
 Critically endangered, CR: extremely high risk of extinction in the wild. At least a 50 percent chance within 10 years or three generations.
 
-Endangered, EN: very high risk of extinction in the wild. At least 20 percent.
+Endangered, EN: very high risk of extinction in the wild. Your lesson says at least 20 percent within 10 years or three generations.
 
-Vulnerable, VU: high risk of extinction in the wild. At least 10 percent.
+Vulnerable, VU: high risk of extinction in its natural habitat. At least 10 percent.
 
 Exam tip: from least to most at risk: vulnerable, endangered, critically endangered, extinct in the wild, extinct.
 
@@ -50,9 +52,9 @@ And can extinct animals come back? That's de-extinction, using science like gene
 
 Now, the threats. There are two kinds: human causes, called anthropogenic causes, and natural causes.
 
-Human causes first. As the human population grows, we need more food, shelter, clothes and transportation, and we use up more natural resources. The major threat is habitat destruction. Forests and plains get cleared for farms, buildings and roads. Mountains get mined. Oceans get overfished. And when a big forest gets broken into small pieces, that's habitat fragmentation.
+Human causes first. As the human population grows, we need more food, shelter, clothes and transportation, and we use up more natural resources. Plants and animals get hunted for food, or sold for their commercial value. The major threat is habitat destruction. Forests and plains get cleared for farms, buildings and roads. Mountains get mined. Oceans get overfished. And when a big forest gets broken into small pieces, that's habitat fragmentation.
 
-Pollution damages land, water and air. The substances that cause it are called pollutants. For example, too many pesticides and fertilizers wash into the water and release chemicals like phosphates and nitrates.
+Pollution damages land, water and air. The substances that cause it are called pollutants. They can harm a whole ecosystem, contaminate water and air, and seep into the soil and change its chemistry. For example, too many pesticides and fertilizers wash into the water and release chemicals like phosphates and nitrates.
 
 Acid rain happens when gases from factories, vehicles and power plants mix with water in the air. It damages trees, and makes lakes and rivers too acidic for fish.
 
@@ -66,6 +68,6 @@ So how do we protect biodiversity? Three big ways.
 
 One, species monitoring. Regularly observing and recording plants and animals, to check population size, health, behavior and where they live. Examples: camera traps in forests, animal tracking with GPS collars, population counting, and bird watching and recording.
 
-Two, laws and treaties. In the Philippines, Republic Act 9147, the Wildlife Resources Conservation and Protection Act, protects animals from illegal trade, abuse and destruction. And CITES, the Convention on International Trade in Endangered Species, is a treaty signed by many countries, including the Philippines, that regulates the trade of species at risk.
+Two, laws and treaties. In the Philippines, Republic Act 9147, the Wildlife Resources Conservation and Protection Act, protects animals from illegal trade, abuse and destruction. This law also helps keep the environment sustainable, so plants and animals can grow in peace. And CITES, the Convention on International Trade in Endangered Species, is a treaty signed by more than 150 countries, including the Philippines, that regulates the trade of species at risk.
 
-Three, preservation and habitat protection. Scientists estimate there are 8.7 million species of plants and animals, but only about 1.2 million have been identified, and most of those are insects. Protecting habitats is the key to saving threatened species. And when you protect the whole ecosystem, you save the endangered species and everything that depends on them.
+Three, preservation and habitat protection. Scientists estimate there are 8.7 million species of plants and animals, but only about 1.2 million have been identified, and most of those are insects. We should preserve species and their habitats so we can study their traits, behaviors and benefits to the ecosystem. Protecting habitats is the key to saving threatened species. And when you protect the whole ecosystem, you save the endangered species and everything that depends on them.

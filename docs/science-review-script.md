@@ -6,15 +6,17 @@ Chapter one: what's in outer space.
 
 Outer space is the area outside Earth's atmosphere, in between all the celestial bodies. And it's not empty. It's a nearly perfect vacuum, with a really thin plasma of hydrogen and helium, plus dust, radiation, magnetic fields, neutrinos and cosmic rays. And it's home to comets, meteoroids, asteroids and dwarf planets.
 
-Let's start with comets. A comet is an icy body orbiting the Sun, made of rock, dust and ice. Comets formed way back in the early solar system, so they hold some of the oldest material we've got.
+Let's start with comets. A comet is an icy body orbiting the Sun, made of rock, dust and ice. Comets come in lots of sizes and shapes. They formed way back in the early solar system, so they hold some of the oldest, most primordial material we've got.
 
 Every comet has three main parts. Nucleus, coma and tail.
 
-The nucleus is the solid, icy core. Usually only a few kilometers wide. And when the comet is far from the Sun, the nucleus is the only part you can see.
+The nucleus is the solid, icy core, made of frozen gases, dust and rock. Usually only a few kilometers wide. And when the comet is far from the Sun, the nucleus is the only part you can see.
 
 As the comet gets closer to the Sun, its ice heats up and turns straight into gas, without melting first. That's called sublimation. The gas and dust form a cloud around the nucleus called the coma. Coma comes from the Greek word for hair, and it's what makes a comet look fuzzy. It can be several hundred thousand kilometers across.
 
 Then the tails. A comet has two. The ion tail is bluish and straight, made of electrically charged gas called ions, and it always points away from the Sun. The dust tail is whitish or yellowish, made of tiny dust particles. It also points away from the Sun, but it curves, because it follows the comet's path.
+
+Some diagrams also show a huge hydrogen envelope around the coma, and the solar wind and radiation from the Sun pushing the tails back.
 
 Exam tip: blue and straight, ion tail. Curved and yellowish, dust tail.
 
@@ -52,9 +54,11 @@ Under the crust is a boundary called the Mohorovičić discontinuity, or the Moh
 
 It's named after Andrija Mohorovičić, a Croatian geophysicist and meteorologist, born in 1857, died in 1936. In 1909, he studied earthquake records from the Kupa Valley in Croatia, and noticed that seismic waves traveled at different speeds through different layers. That's how he figured out there's a boundary between the crust and the mantle.
 
-Layer two, the mantle. It's the thickest layer, about 2,900 kilometers thick, and it makes up about 84 percent of Earth's volume. It's mostly solid rock, between the crust and the outer core, and it's split into the upper mantle and the lower mantle. Convection currents happen in the upper mantle.
+His discovery helped scientists understand Earth's internal structure, and it was a big deal for seismology, the study of earthquakes.
 
-In the upper mantle there's the asthenosphere, a weak, soft layer about 100 to 410 kilometers below the surface. It's so hot and under so much pressure that some rock becomes soft and partly melted. The lithospheric plates slowly move over it, and that movement causes earthquakes, volcanoes, mountain formation and continental drift. Magma from volcanoes can come from partly melted mantle rock.
+Layer two, the mantle. It's the thickest layer, about 2,900 kilometers thick, and it makes up about 84 percent of Earth's volume. It's mostly solid rock, between the crust and the outer core, and it's split into the upper mantle and the lower mantle. Convection currents happen in the upper mantle. Your lesson says that's because the upper mantle is more viscous than the lower mantle.
+
+In the upper mantle there's the asthenosphere, a weak, soft layer about 100 to 410 kilometers below the surface. It's so hot and under so much pressure that some rock becomes soft and partly melted. The lithospheric plates slowly move over it, and that movement causes earthquakes, volcanoes, mountain formation and continental drift. Magma from volcanoes can come from partly melted mantle rock, but magma isn't simply the asthenosphere itself.
 
 At about 2,900 kilometers down is the Gutenberg discontinuity, also called the Wiechert-Gutenberg discontinuity. That's the boundary between the mantle and the outer core.
 
@@ -70,7 +74,7 @@ Here's the thing. Nobody has ever dug to the core. So how do we know what's down
 
 Seismic waves are made by earthquakes, volcanic eruptions and explosions. How fast they move depends on how dense the material is and what it's made of. There are two main types: surface waves, which move along Earth's surface, and body waves, which move through Earth's layers.
 
-Body waves first. P waves, or primary waves, are the fastest, so they arrive first at seismograph stations. They're longitudinal waves. They compress and stretch like a spring. And they can pass through solids and liquids.
+Body waves first. P waves, or primary waves, are the fastest, so they arrive first at seismograph stations. They're longitudinal waves. They compress and stretch like a spring. And they can pass through solids and liquids, making the ground buckle and fracture.
 
 S waves, or secondary waves, are transverse waves. They move with a rise-and-fall motion, perpendicular to the direction the wave travels. They're slower than P waves, and they can only pass through solids. They shake the ground up and down and side to side.
 
@@ -94,13 +98,13 @@ Black holes are areas in space where gravity is so strong that no light can esca
 
 New tech also lets us study the early universe. The James Webb Space Telescope can see objects so far away that their light has been traveling for billions of years. So by looking at them, scientists can study how the first stars and galaxies formed.
 
-Space probes are unpiloted devices sent to explore space. They can visit planets, moons and comets, and send back photos and data way more detailed than what we get from Earth. The New Horizons spacecraft passed by Pluto in 2015 and gave us the first detailed photos of it.
+Space probes are unpiloted devices sent to explore space. They can visit planets, moons and comets, and send back photos and data way more detailed than what we get from Earth. The New Horizons spacecraft passed by Pluto in 2015 and gave us the first detailed photos of this minor planet.
 
 In-situ analysis means taking measurements directly from the object being studied. Like the Mars Curiosity rover, which has been exploring Mars since 2012, studying its geology and climate.
 
 Exoplanets are planets that revolve around stars other than the Sun. Thousands have been found. The methods: transit photometry, where a star's light dims when a planet passes in front of it. Radial velocity, where the planet makes its star wobble. And direct imaging, where you actually take a picture of the planet. Space tech that helped: the Kepler Space Telescope and TESS, the Transiting Exoplanet Survey Satellite.
 
-And finally, seeing through the lens. Optical devices let us see more detail than the unaided eye. A magnifying glass enlarges an object so details are easier to see. A compound microscope looks at very small specimens on a glass slide. Binoculars and telescopes help us see distant objects. Each one is used depending on the size, distance and detail of what you're looking at.
+And finally, seeing through the lens. Optical devices let us see more detail than the unaided eye. A magnifying glass enlarges an object so details are easier to see. A compound microscope looks at very small specimens on a glass slide. Binoculars and telescopes help us see distant objects. Each one is used depending on the size, distance and detail of what you're looking at. And these devices have improved observation and research, helping scientists study things that would otherwise be really hard to examine.
 
 Chapter six: biodiversity and species.
 
@@ -132,21 +136,23 @@ Here's the easy way to tell them apart. Ask three questions. Is there any left a
 
 Exam tip: global versus local. Global, gone from Earth, like the dodo. Local, gone from one area, like the Visayan warty pig.
 
+So what causes extinction? Five main factors. One, habitat destruction. When forests, oceans and other habitats are destroyed, organisms lose their homes, food and places to reproduce. Like deforestation destroying the homes of forest animals. Two, overhunting and overfishing, taking animals faster than they can reproduce. Three, pollution. Chemicals and plastics make organisms sick or kill them, like water pollution threatening fish. Four, climate change. Changes in temperature and rainfall make places unsuitable, like rising ocean temperatures threatening coral reefs. And five, diseases spreading through a population.
+
 Some famous extinct animals. The dodo, a flightless bird, wiped out by hunting and introduced animals. The woolly mammoth, linked to climate change and human hunting. The thylacine, or Tasmanian tiger, wiped out by human persecution. And the passenger pigeon, mainly from excessive commercial hunting and habitat loss.
 
 What makes an animal vulnerable to extinction? Its characteristics and its environment, like the size of the species and how likely it is to produce offspring. And animals with commercial or economic value become targets for humans.
 
-To keep track, there's the IUCN, the International Union for Conservation of Nature and Natural Resources. It's an international agency that monitors biodiversity and sorts species into categories.
+To keep track, there's the IUCN, the International Union for Conservation of Nature and Natural Resources. It's an international agency that keeps track of biodiversity. According to your lesson, it checks the status of species populations every five years to look for threats, and sorts species into categories.
 
 Extinct, EX: no individuals left. The last one died.
 
-Extinct in the wild, EW: only survives in captivity or cultivation, like zoos and breeding centers.
+Extinct in the wild, EW: only survives in captivity or cultivation, outside its past range, like zoos and breeding centers.
 
 Critically endangered, CR: extremely high risk of extinction in the wild. At least a 50 percent chance within 10 years or three generations.
 
-Endangered, EN: very high risk of extinction in the wild. At least 20 percent.
+Endangered, EN: very high risk of extinction in the wild. Your lesson says at least 20 percent within 10 years or three generations.
 
-Vulnerable, VU: high risk of extinction in the wild. At least 10 percent.
+Vulnerable, VU: high risk of extinction in its natural habitat. At least 10 percent.
 
 Exam tip: from least to most at risk: vulnerable, endangered, critically endangered, extinct in the wild, extinct.
 
@@ -154,9 +160,9 @@ And can extinct animals come back? That's de-extinction, using science like gene
 
 Now, the threats. There are two kinds: human causes, called anthropogenic causes, and natural causes.
 
-Human causes first. As the human population grows, we need more food, shelter, clothes and transportation, and we use up more natural resources. The major threat is habitat destruction. Forests and plains get cleared for farms, buildings and roads. Mountains get mined. Oceans get overfished. And when a big forest gets broken into small pieces, that's habitat fragmentation.
+Human causes first. As the human population grows, we need more food, shelter, clothes and transportation, and we use up more natural resources. Plants and animals get hunted for food, or sold for their commercial value. The major threat is habitat destruction. Forests and plains get cleared for farms, buildings and roads. Mountains get mined. Oceans get overfished. And when a big forest gets broken into small pieces, that's habitat fragmentation.
 
-Pollution damages land, water and air. The substances that cause it are called pollutants. For example, too many pesticides and fertilizers wash into the water and release chemicals like phosphates and nitrates.
+Pollution damages land, water and air. The substances that cause it are called pollutants. They can harm a whole ecosystem, contaminate water and air, and seep into the soil and change its chemistry. For example, too many pesticides and fertilizers wash into the water and release chemicals like phosphates and nitrates.
 
 Acid rain happens when gases from factories, vehicles and power plants mix with water in the air. It damages trees, and makes lakes and rivers too acidic for fish.
 
@@ -170,13 +176,15 @@ So how do we protect biodiversity? Three big ways.
 
 One, species monitoring. Regularly observing and recording plants and animals, to check population size, health, behavior and where they live. Examples: camera traps in forests, animal tracking with GPS collars, population counting, and bird watching and recording.
 
-Two, laws and treaties. In the Philippines, Republic Act 9147, the Wildlife Resources Conservation and Protection Act, protects animals from illegal trade, abuse and destruction. And CITES, the Convention on International Trade in Endangered Species, is a treaty signed by many countries, including the Philippines, that regulates the trade of species at risk.
+Two, laws and treaties. In the Philippines, Republic Act 9147, the Wildlife Resources Conservation and Protection Act, protects animals from illegal trade, abuse and destruction. This law also helps keep the environment sustainable, so plants and animals can grow in peace. And CITES, the Convention on International Trade in Endangered Species, is a treaty signed by more than 150 countries, including the Philippines, that regulates the trade of species at risk.
 
-Three, preservation and habitat protection. Scientists estimate there are 8.7 million species of plants and animals, but only about 1.2 million have been identified, and most of those are insects. Protecting habitats is the key to saving threatened species. And when you protect the whole ecosystem, you save the endangered species and everything that depends on them.
+Three, preservation and habitat protection. Scientists estimate there are 8.7 million species of plants and animals, but only about 1.2 million have been identified, and most of those are insects. We should preserve species and their habitats so we can study their traits, behaviors and benefits to the ecosystem. Protecting habitats is the key to saving threatened species. And when you protect the whole ecosystem, you save the endangered species and everything that depends on them.
 
 Chapter seven: ecosystems of the Philippines.
 
-Last chapter. Think of your house. Living room, kitchen, bedroom, bathroom. Every room has its own purpose, right? Earth is the same. It has different rooms, called ecosystems. What lives in each one depends on the land and water there, and each region's mix of climate and topography.
+Last chapter. By the end of it, you should be able to describe tropical rainforests, swamps, estuaries, mangrove forests and coral reefs, explain why they matter, and think of real things you can do to protect them.
+
+Think of your house. Living room, kitchen, bedroom, bathroom. Every room has its own purpose, right? And if every room had the same design, the house wouldn't work. Earth is the same. It has different rooms, called ecosystems. Different places support different kinds of life. What lives in each one depends on the land and water there, and each region's mix of climate and topography.
 
 A biome is a large area with specific environmental conditions and living organisms. In the Philippines, these include tropical rainforests, swamps, estuaries, mangrove forests and coral reefs.
 
@@ -188,7 +196,7 @@ Now, why is rainforest soil poor if there are so many plants? Leaves, animal was
 
 Exam tip: rainforest soil is poor, not rich.
 
-Then there's the Sierra Madre, called the backbone of Luzon. It's home to many endemic animals, found only in the Philippines. And it acts as a barrier against tropical storms, weakening them as they make landfall. That's why mining in the Sierra Madre is such a big problem. It damages the forest, the wildlife, and the communities nearby.
+Then there's the Sierra Madre, called the backbone of Luzon. It's home to many endemic animals, found only in the Philippines. And it acts as a barrier against tropical storms, weakening them as they make landfall. That's why mining in the Sierra Madre is such a big problem. When parts of it are mined, trees are cut down, animals lose their homes, rivers get muddy, and the mountain becomes a weaker shield against storms. That puts nearby communities at risk of floods and landslides.
 
 Next, wetlands. A wetland is an area where fresh water or salt water covers the land. A swamp is land filled with water. Swamps are found near rivers or lakes, they're covered with water, they come in different sizes and types, they usually have trees and bushes, their soil drains slowly, and some parts of the soil are rich in nutrients.
 
@@ -200,9 +208,9 @@ Exam tip: mangroves go with saltwater swamps, not freshwater swamps.
 
 Next, estuaries. An estuary is a shallow area where water from rivers or lakes meets ocean water. It's usually near the mouth of a river. The fresh water and salt water mix and make brackish water, which is less salty than seawater. Rivers carry nutrient-rich sediments that settle at the bottom. You'll find fishes, mollusks, crustaceans and oysters there. Estuaries are called the nurseries of the sea, because animals stay there to raise their young before going back to the ocean. Your lesson gives the Puerto Princesa Underground River in Palawan as an example.
 
-Now, mangroves. A mangrove tree is a medium-sized plant with roots coming out of its stem that anchor it to the sand. Mangroves grow in coastal areas, can handle the saltiness of seawater, and have a complex filtration system. They have prop roots, a series of roots growing out from the trunk. Their leaves push out salt, and their roots take in oxygen from the air.
+Now, mangroves. A mangrove tree is a medium-sized plant with a thin body, and roots coming out of its stem that anchor it to the sand. Mangroves grow in coastal areas, can handle the saltiness of seawater, and have a complex filtration system. They have prop roots, a series of roots growing out from the trunk. Their leaves push out salt, and their roots take in oxygen from the air.
 
-Why are mangroves important? They're homes for fish, crabs and shrimp. They're egg-laying and nursing sites for fish. They trap sediment from rivers. They prevent coastal erosion. And they protect coastal areas from big waves and storm surges. Communities also use mature mangroves for construction, pulp and charcoal.
+Why are mangroves important? They're homes for fish, crabs and shrimp. They're egg-laying and nursing sites for fish. They trap sediment from rivers. They prevent coastal erosion. And they protect coastal areas from big waves and storm surges. Communities also use mature mangroves for construction, pulp and charcoal. And according to your lesson, around 46 percent of mangrove trees are found in the Philippines.
 
 And last, coral reefs. A coral reef is a marine ecosystem made of corals of different colors, shapes and sizes. A coral is an organism on the ocean floor. Reefs are formed by coral polyps, and they can be single organisms or huge reef structures. They hold lots of different marine life, with high biodiversity. That's why coral reefs are called the rainforests of the sea. Reefs give fish shelter, feeding areas, nesting areas, and places to care for their young.
 
@@ -210,20 +218,32 @@ How do corals grow? In shallow water, corals build reefs with help from photosyn
 
 Quick recap of the five. Tropical rainforest: warm, wet, lots of rain and biodiversity. Swamp: land filled with water, trees and bushes. Estuary: fresh and salt water mix. Mangrove forest: salt-tolerant trees with prop roots. Coral reef: marine ecosystem built by coral polyps.
 
-Okay, lightning round. True or false?
+Okay, lightning round. True or false? Say your answer before I do.
+
+A biome is a large area with specific environmental conditions and organisms. True.
+
+Rainforest soil is rich because heavy rain doesn't wash nutrients away. False. It's poor, and the rain does wash nutrients away.
+
+The Sierra Madre helps reduce the impact of incoming tropical storms. True.
+
+Freshwater swamps are connected to the ocean and contain mangroves. False. That's saltwater swamps.
+
+Swamps can store water and help protect coastal areas. True.
+
+Brackish water forms when fresh water and salt water mix. True.
+
+Mangrove prop roots help anchor the trees and absorb oxygen from the air. True.
+
+Coral reefs are called the rainforests of the sea because of their biodiversity. True.
 
 A meteor is a rock that lands on the ground. False. That's a meteorite.
 
 S waves can pass through the outer core. False. Solids only.
 
-Pluto is a dwarf planet because it hasn't cleared its orbit. True.
+The Visayan warty pig is an example of global extinction. False. It's local extinction.
 
 An animal that only survives in zoos is extinct in the wild. True.
 
-The Visayan warty pig is an example of global extinction. False. It's local extinction.
-
-Rainforest soil is rich because rain doesn't wash away nutrients. False. It's poor.
-
-Brackish water forms when fresh water and salt water mix. True.
+So what can you actually do? Make your own pledge. Don't buy or keep wild animals. Cut down on plastic and never litter near rivers or beaches. Don't buy fish caught with dynamite or cyanide. Plant trees, and join coastal and mangrove clean-ups. And tell people why these places matter.
 
 And that's the whole term. From comets to coral reefs, it's all connected. Space rocks shaped the history of life. The layers under our feet built our islands. And the forests, mangroves and reefs of the Philippines are some of the richest places on the planet. Protecting them is on us. Good luck on your exam. You've got this.

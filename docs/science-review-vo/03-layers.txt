@@ -10,9 +10,11 @@ Under the crust is a boundary called the Mohorovičić discontinuity, or the Moh
 
 It's named after Andrija Mohorovičić, a Croatian geophysicist and meteorologist, born in 1857, died in 1936. In 1909, he studied earthquake records from the Kupa Valley in Croatia, and noticed that seismic waves traveled at different speeds through different layers. That's how he figured out there's a boundary between the crust and the mantle.
 
-Layer two, the mantle. It's the thickest layer, about 2,900 kilometers thick, and it makes up about 84 percent of Earth's volume. It's mostly solid rock, between the crust and the outer core, and it's split into the upper mantle and the lower mantle. Convection currents happen in the upper mantle.
+His discovery helped scientists understand Earth's internal structure, and it was a big deal for seismology, the study of earthquakes.
 
-In the upper mantle there's the asthenosphere, a weak, soft layer about 100 to 410 kilometers below the surface. It's so hot and under so much pressure that some rock becomes soft and partly melted. The lithospheric plates slowly move over it, and that movement causes earthquakes, volcanoes, mountain formation and continental drift. Magma from volcanoes can come from partly melted mantle rock.
+Layer two, the mantle. It's the thickest layer, about 2,900 kilometers thick, and it makes up about 84 percent of Earth's volume. It's mostly solid rock, between the crust and the outer core, and it's split into the upper mantle and the lower mantle. Convection currents happen in the upper mantle. Your lesson says that's because the upper mantle is more viscous than the lower mantle.
+
+In the upper mantle there's the asthenosphere, a weak, soft layer about 100 to 410 kilometers below the surface. It's so hot and under so much pressure that some rock becomes soft and partly melted. The lithospheric plates slowly move over it, and that movement causes earthquakes, volcanoes, mountain formation and continental drift. Magma from volcanoes can come from partly melted mantle rock, but magma isn't simply the asthenosphere itself.
 
 At about 2,900 kilometers down is the Gutenberg discontinuity, also called the Wiechert-Gutenberg discontinuity. That's the boundary between the mantle and the outer core.
 
