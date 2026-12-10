@@ -1,0 +1,19 @@
+Chapter five: space through the lens.
+
+Okay, from inside the Earth to the edge of the universe. New space technology, like telescopes and space probes, lets astronomers observe distant objects, collect detailed information, and study parts of the universe that are hard to study from Earth.
+
+The James Webb Space Telescope launched in December 2021. It has powerful infrared instruments that see through dust and gas, so it can capture objects that were hidden before.
+
+Telescopes on the ground have a problem: Earth's atmosphere blurs the image. Adaptive optics fixes that, making clearer images. It's especially important for ground-based telescopes.
+
+Black holes are areas in space where gravity is so strong that no light can escape. Here's how one forms. A very massive star burns its fuel for millions of years. When it runs out, it expands into a red giant. Then its outer layers blow up in a supernova. The core collapses into something super dense, crushed into a tiny point called a singularity. Around it forms a boundary called the event horizon, where nothing can escape. And that's a black hole. Astronomers captured the first image of a black hole using new telescopes, like the Event Horizon Telescope.
+
+New tech also lets us study the early universe. The James Webb Space Telescope can see objects so far away that their light has been traveling for billions of years. So by looking at them, scientists can study how the first stars and galaxies formed.
+
+Space probes are unpiloted devices sent to explore space. They can visit planets, moons and comets, and send back photos and data way more detailed than what we get from Earth. The New Horizons spacecraft passed by Pluto in 2015 and gave us the first detailed photos of it.
+
+In-situ analysis means taking measurements directly from the object being studied. Like the Mars Curiosity rover, which has been exploring Mars since 2012, studying its geology and climate.
+
+Exoplanets are planets that revolve around stars other than the Sun. Thousands have been found. The methods: transit photometry, where a star's light dims when a planet passes in front of it. Radial velocity, where the planet makes its star wobble. And direct imaging, where you actually take a picture of the planet. Space tech that helped: the Kepler Space Telescope and TESS, the Transiting Exoplanet Survey Satellite.
+
+And finally, seeing through the lens. Optical devices let us see more detail than the unaided eye. A magnifying glass enlarges an object so details are easier to see. A compound microscope looks at very small specimens on a glass slide. Binoculars and telescopes help us see distant objects. Each one is used depending on the size, distance and detail of what you're looking at.

@@ -1,0 +1,17 @@
+Chapter four: seismic waves.
+
+Here's the thing. Nobody has ever dug to the core. So how do we know what's down there? Seismic waves.
+
+Seismic waves are made by earthquakes, volcanic eruptions and explosions. How fast they move depends on how dense the material is and what it's made of. There are two main types: surface waves, which move along Earth's surface, and body waves, which move through Earth's layers.
+
+Body waves first. P waves, or primary waves, are the fastest, so they arrive first at seismograph stations. They're longitudinal waves. They compress and stretch like a spring. And they can pass through solids and liquids.
+
+S waves, or secondary waves, are transverse waves. They move with a rise-and-fall motion, perpendicular to the direction the wave travels. They're slower than P waves, and they can only pass through solids. They shake the ground up and down and side to side.
+
+And that's the big clue. S waves can't pass through the outer core. That's how we know the outer core is liquid.
+
+Now surface waves. Love waves move the ground side to side, horizontally, like S waves. They can damage building foundations, and they only form when S waves reach the surface. Rayleigh waves have a rolling, elliptical motion, like ocean waves. That lifting and dropping can be really destructive.
+
+Exam tip: P waves, fastest, solids and liquids. S waves, slower, solids only. Love, side to side. Rayleigh, rolling.
+
+So how do scientists turn waves into a picture? Seismic tomography. It's like a CT scan. A CT scan uses X-rays to see inside your body. Seismic tomography uses seismic waves to see inside the Earth. Seismologists record the arrival times and strength of seismic waves at stations, and keep adjusting a computer model of Earth's interior until it explains how the waves traveled.

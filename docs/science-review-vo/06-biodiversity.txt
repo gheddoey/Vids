@@ -1,0 +1,71 @@
+Chapter six: biodiversity and species.
+
+Biodiversity is the variety of all organisms on Earth: plants, animals, fungi and microorganisms. It's measured two ways.
+
+Species richness is the number of different species in an area. The more species, the higher the richness. It's about how many kinds, not how many individuals. Example: Forest A has 5 tree species, 3 bird species and 2 insect species. Forest B has 3, 2 and 1. Forest A has higher species richness.
+
+Species evenness is how equally the individuals are spread out among the species. It tells you how balanced the population is. Example: Forest A has four tree species with 25 trees each. Forest B has four species too, but it's 70, 10, 10 and 10. Same richness, but Forest A is more even.
+
+Exam tip: richness counts the kinds. Evenness checks the balance.
+
+And why does it matter? High biodiversity means populations are more likely to survive bad conditions. More diversity, more stable ecosystem.
+
+Now, extinction. This part is super important, so listen up.
+
+A species becomes extinct when the last living individual of that species dies. And extinction is actually a natural process. Scientists think the living things on Earth today are only about 2 to 4 percent of everything that has ever lived, and most species last up to about 10 million years.
+
+But there are different types of extinction, and you need to tell them apart.
+
+Global extinction: the species is completely gone from Earth. No living individuals anywhere. Example: the dodo bird.
+
+Extinct in the wild: the species is gone from its natural habitat, but it still survives in captivity, like zoos or breeding centers, where people take care of it. Your lesson also calls this functionally extinct.
+
+Local extinction, also called extirpation: the species disappears from one particular area, but still survives in other places in the wild. Example: the Visayan warty pig. It used to live on several islands in the Visayas. Because of habitat destruction and hunting, it's gone from some areas, but it still survives in certain parts of the Visayas, and conservation programs protect it.
+
+Ecological extinction: there are still some individuals alive, but the population is so small it can't do its job in the ecosystem anymore. It can't interact with other organisms the way it used to.
+
+Here's the easy way to tell them apart. Ask three questions. Is there any left alive, anywhere? If no, it's global extinction. If yes, are they only in zoos or breeding centers? Then it's extinct in the wild. Are they gone from one place, but still wild somewhere else? That's local extinction. And if they're still around, but too few to matter to the ecosystem? That's ecological extinction.
+
+Exam tip: global versus local. Global, gone from Earth, like the dodo. Local, gone from one area, like the Visayan warty pig.
+
+Some famous extinct animals. The dodo, a flightless bird, wiped out by hunting and introduced animals. The woolly mammoth, linked to climate change and human hunting. The thylacine, or Tasmanian tiger, wiped out by human persecution. And the passenger pigeon, mainly from excessive commercial hunting and habitat loss.
+
+What makes an animal vulnerable to extinction? Its characteristics and its environment, like the size of the species and how likely it is to produce offspring. And animals with commercial or economic value become targets for humans.
+
+To keep track, there's the IUCN, the International Union for Conservation of Nature and Natural Resources. It's an international agency that monitors biodiversity and sorts species into categories.
+
+Extinct, EX: no individuals left. The last one died.
+
+Extinct in the wild, EW: only survives in captivity or cultivation, like zoos and breeding centers.
+
+Critically endangered, CR: extremely high risk of extinction in the wild. At least a 50 percent chance within 10 years or three generations.
+
+Endangered, EN: very high risk of extinction in the wild. At least 20 percent.
+
+Vulnerable, VU: high risk of extinction in the wild. At least 10 percent.
+
+Exam tip: from least to most at risk: vulnerable, endangered, critically endangered, extinct in the wild, extinct.
+
+And can extinct animals come back? That's de-extinction, using science like genetic engineering and cloning to try to bring back an extinct species, or make an organism with a lot of its traits.
+
+Now, the threats. There are two kinds: human causes, called anthropogenic causes, and natural causes.
+
+Human causes first. As the human population grows, we need more food, shelter, clothes and transportation, and we use up more natural resources. The major threat is habitat destruction. Forests and plains get cleared for farms, buildings and roads. Mountains get mined. Oceans get overfished. And when a big forest gets broken into small pieces, that's habitat fragmentation.
+
+Pollution damages land, water and air. The substances that cause it are called pollutants. For example, too many pesticides and fertilizers wash into the water and release chemicals like phosphates and nitrates.
+
+Acid rain happens when gases from factories, vehicles and power plants mix with water in the air. It damages trees, and makes lakes and rivers too acidic for fish.
+
+Illegal fishing means catching fish with banned methods, or in restricted areas. Like blast fishing, using explosives, and cyanide fishing, using poison. These destroy coral reefs and kill marine life.
+
+Invasive species are organisms brought to places they don't naturally live, where they cause harm. They compete with native species for food and shelter, prey on them, or spread diseases.
+
+Now natural causes. An asteroid impact causes heat, explosions, earthquakes and tsunamis, and throws dust into the air that blocks sunlight and changes the climate. The asteroid impact about 66 million years ago helped wipe out the non-avian dinosaurs. Climate change, from natural causes like volcanic eruptions and changes in the Sun's energy, affects food, water and habitats. And diseases from viruses, bacteria, fungi and parasites can wipe out populations. Example: white-nose syndrome, a fungal disease that has killed millions of bats in North America.
+
+So how do we protect biodiversity? Three big ways.
+
+One, species monitoring. Regularly observing and recording plants and animals, to check population size, health, behavior and where they live. Examples: camera traps in forests, animal tracking with GPS collars, population counting, and bird watching and recording.
+
+Two, laws and treaties. In the Philippines, Republic Act 9147, the Wildlife Resources Conservation and Protection Act, protects animals from illegal trade, abuse and destruction. And CITES, the Convention on International Trade in Endangered Species, is a treaty signed by many countries, including the Philippines, that regulates the trade of species at risk.
+
+Three, preservation and habitat protection. Scientists estimate there are 8.7 million species of plants and animals, but only about 1.2 million have been identified, and most of those are insects. Protecting habitats is the key to saving threatened species. And when you protect the whole ecosystem, you save the endangered species and everything that depends on them.
